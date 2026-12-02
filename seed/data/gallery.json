@@ -1,0 +1,207 @@
+[
+  {
+    "key": "life-at-llc-1",
+    "album": "life-at-llc",
+    "type": "photo",
+    "src": "/images/home/life-1.jpg",
+    "alt": "LLC student at the University of Sunderland in London",
+    "order": 1,
+    "isPublished": true
+  },
+  {
+    "key": "life-at-llc-2",
+    "album": "life-at-llc",
+    "type": "photo",
+    "src": "/images/home/life-2.jpg",
+    "alt": "LLC students at enrolment",
+    "order": 2,
+    "isPublished": true
+  },
+  {
+    "key": "life-at-llc-3",
+    "album": "life-at-llc",
+    "type": "photo",
+    "src": "/images/home/life-3.jpg",
+    "alt": "LLC students at a group workshop",
+    "order": 3,
+    "isPublished": true
+  },
+  {
+    "key": "life-at-llc-4",
+    "album": "life-at-llc",
+    "type": "photo",
+    "src": "/images/home/life-4.jpg",
+    "alt": "LLC students outside a partner university",
+    "order": 4,
+    "isPublished": true
+  },
+  {
+    "key": "life-at-llc-5",
+    "album": "life-at-llc",
+    "type": "photo",
+    "src": "/images/home/life-5.jpg",
+    "alt": "LLC students together on campus",
+    "order": 5,
+    "isPublished": true
+  },
+  {
+    "key": "life-at-llc-6",
+    "album": "life-at-llc",
+    "type": "photo",
+    "src": "/images/home/life-6.jpg",
+    "alt": "LLC study room",
+    "order": 6,
+    "isPublished": true
+  },
+  {
+    "key": "life-at-llc-7",
+    "album": "life-at-llc",
+    "type": "photo",
+    "src": "/images/home/life-7.jpg",
+    "alt": "LLC student at a partner university",
+    "order": 7,
+    "isPublished": true
+  },
+  {
+    "key": "life-at-llc-8",
+    "album": "life-at-llc",
+    "type": "photo",
+    "src": "/images/home/life-8.jpg",
+    "alt": "LLC student on enrolment day",
+    "order": 8,
+    "isPublished": true
+  },
+  {
+    "key": "life-at-llc-9",
+    "album": "life-at-llc",
+    "type": "photo",
+    "src": "/images/home/life-9.jpg",
+    "alt": "LLC student classroom",
+    "order": 9,
+    "isPublished": true
+  },
+  {
+    "key": "life-at-llc-10",
+    "album": "life-at-llc",
+    "type": "photo",
+    "src": "/images/home/life-10.jpg",
+    "alt": "LLC student with her student ID",
+    "order": 10,
+    "isPublished": true
+  },
+  {
+    "key": "life-at-llc-11",
+    "album": "life-at-llc",
+    "type": "photo",
+    "src": "/images/home/life-11.jpg",
+    "alt": "LLC student with his student ID",
+    "order": 11,
+    "isPublished": true
+  },
+  {
+    "key": "life-at-llc-12",
+    "album": "life-at-llc",
+    "type": "photo",
+    "src": "/images/home/life-12.jpg",
+    "alt": "LLC student at Arden University",
+    "order": 12,
+    "isPublished": true
+  },
+  {
+    "key": "life-at-llc-13",
+    "album": "life-at-llc",
+    "type": "photo",
+    "src": "/images/home/life-13.jpg",
+    "alt": "LLC student at a partner campus",
+    "order": 13,
+    "isPublished": true
+  },
+  {
+    "key": "life-at-llc-14",
+    "album": "life-at-llc",
+    "type": "photo",
+    "src": "/images/home/life-14.jpg",
+    "alt": "LLC student at London College of Contemporary Arts",
+    "order": 14,
+    "isPublished": true
+  },
+  {
+    "key": "life-at-llc-15",
+    "album": "life-at-llc",
+    "type": "photo",
+    "src": "/images/home/life-15.jpg",
+    "alt": "LLC students with their student IDs",
+    "order": 15,
+    "isPublished": true
+  },
+  {
+    "key": "life-at-llc-16",
+    "album": "life-at-llc",
+    "type": "photo",
+    "src": "/images/home/life-16.jpg",
+    "alt": "LLC student with his student ID card",
+    "order": 16,
+    "isPublished": true
+  },
+  {
+    "key": "life-at-llc-17",
+    "album": "life-at-llc",
+    "type": "photo",
+    "src": "/images/home/life-17.jpg",
+    "alt": "LLC students at Arden University welcome event",
+    "order": 17,
+    "isPublished": true
+  },
+  {
+    "key": "video-short-1",
+    "album": "video-shorts",
+    "type": "video",
+    "src": "https://www.youtube.com/shorts/2X8yLzsykM4",
+    "youtubeId": "2X8yLzsykM4",
+    "poster": "/images/home/short-1.jpg",
+    "alt": "London Language Club YouTube short 1",
+    "title": "Untitled #shorts",
+    "caption": "At London Language Club",
+    "order": 1,
+    "isPublished": true
+  },
+  {
+    "key": "video-short-2",
+    "album": "video-shorts",
+    "type": "video",
+    "src": "https://www.youtube.com/shorts/zEUDJqqEM2k",
+    "youtubeId": "zEUDJqqEM2k",
+    "poster": "/images/home/short-2.jpg",
+    "alt": "London Language Club YouTube short 2",
+    "title": "Untitled #shorts",
+    "caption": "Free University Support",
+    "order": 2,
+    "isPublished": true
+  },
+  {
+    "key": "video-short-3",
+    "album": "video-shorts",
+    "type": "video",
+    "src": "https://www.youtube.com/shorts/myzUHwbelPg",
+    "youtubeId": "myzUHwbelPg",
+    "poster": "/images/home/short-3.jpg",
+    "alt": "London Language Club YouTube short 3",
+    "title": "Want to study with us?",
+    "caption": "Apply With Confidence",
+    "order": 3,
+    "isPublished": true
+  },
+  {
+    "key": "video-short-4",
+    "album": "video-shorts",
+    "type": "video",
+    "src": "https://www.youtube.com/shorts/XWkdnKk0A0c",
+    "youtubeId": "XWkdnKk0A0c",
+    "poster": "/images/home/short-4.jpg",
+    "alt": "London Language Club YouTube short 4",
+    "title": "Calling All Mums",
+    "caption": "Flexible Schedules",
+    "order": 4,
+    "isPublished": true
+  }
+]

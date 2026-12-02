@@ -1,0 +1,158 @@
+[
+  {
+    "name": "Business & Management",
+    "slug": "business-and-management",
+    "order": 1,
+    "showOnHome": true,
+    "homeOrder": 1,
+    "isActive": true,
+    "description": "Explore 63 Business & Management courses at UK universities and colleges. London Language Club offers free, expert guidance to choose the right course and apply with confidence.",
+    "seo": {
+      "metaTitle": "Business & Management Courses | London Language Club",
+      "metaDescription": "Explore 63 Business & Management courses at UK universities and colleges. London Language Club offers free, expert guidance to choose the right course and apply with confidence.",
+      "canonicalUrl": "/courses/category/business-and-management",
+      "ogImageUrl": "/images/shared/graduate.webp",
+      "robotsIndex": true
+    }
+  },
+  {
+    "name": "Computing & Technology",
+    "slug": "computing-and-technology",
+    "order": 2,
+    "showOnHome": true,
+    "homeOrder": 2,
+    "isActive": true,
+    "description": "Explore 17 Computing & Technology courses at UK universities and colleges. London Language Club offers free, expert guidance to choose the right course and apply with confidence.",
+    "seo": {
+      "metaTitle": "Computing & Technology Courses | London Language Club",
+      "metaDescription": "Explore 17 Computing & Technology courses at UK universities and colleges. London Language Club offers free, expert guidance to choose the right course and apply with confidence.",
+      "canonicalUrl": "/courses/category/computing-and-technology",
+      "ogImageUrl": "/images/shared/graduate.webp",
+      "robotsIndex": true
+    }
+  },
+  {
+    "name": "Health & Social Care",
+    "slug": "health-and-social-care",
+    "order": 3,
+    "showOnHome": true,
+    "homeOrder": 3,
+    "isActive": true,
+    "description": "Explore 26 Health & Social Care courses at UK universities and colleges. London Language Club offers free, expert guidance to choose the right course and apply with confidence.",
+    "seo": {
+      "metaTitle": "Health & Social Care Courses | London Language Club",
+      "metaDescription": "Explore 26 Health & Social Care courses at UK universities and colleges. London Language Club offers free, expert guidance to choose the right course and apply with confidence.",
+      "canonicalUrl": "/courses/category/health-and-social-care",
+      "ogImageUrl": "/images/shared/graduate.webp",
+      "robotsIndex": true
+    }
+  },
+  {
+    "name": "Psychology",
+    "slug": "psychology",
+    "order": 4,
+    "showOnHome": true,
+    "homeOrder": 4,
+    "isActive": true,
+    "description": "Explore 12 Psychology courses at UK universities and colleges. London Language Club offers free, expert guidance to choose the right course and apply with confidence.",
+    "seo": {
+      "metaTitle": "Psychology Courses | London Language Club",
+      "metaDescription": "Explore 12 Psychology courses at UK universities and colleges. London Language Club offers free, expert guidance to choose the right course and apply with confidence.",
+      "canonicalUrl": "/courses/category/psychology",
+      "ogImageUrl": "/images/shared/graduate.webp",
+      "robotsIndex": true
+    }
+  },
+  {
+    "name": "Fashion & Creative Arts",
+    "slug": "fashion-and-creative-arts",
+    "order": 5,
+    "showOnHome": true,
+    "homeOrder": 5,
+    "isActive": true,
+    "description": "Explore 5 Fashion & Creative Arts courses at UK universities and colleges. London Language Club offers free, expert guidance to choose the right course and apply with confidence.",
+    "seo": {
+      "metaTitle": "Fashion & Creative Arts Courses | London Language Club",
+      "metaDescription": "Explore 5 Fashion & Creative Arts courses at UK universities and colleges. London Language Club offers free, expert guidance to choose the right course and apply with confidence.",
+      "canonicalUrl": "/courses/category/fashion-and-creative-arts",
+      "ogImageUrl": "/images/shared/graduate.webp",
+      "robotsIndex": true
+    }
+  },
+  {
+    "name": "Music and Performing Arts",
+    "slug": "music-and-performing-arts",
+    "order": 6,
+    "showOnHome": true,
+    "homeOrder": 6,
+    "isActive": true,
+    "description": "Explore 7 Music and Performing Arts courses at UK universities and colleges. London Language Club offers free, expert guidance to choose the right course and apply with confidence.",
+    "seo": {
+      "metaTitle": "Music and Performing Arts Courses | London Language Club",
+      "metaDescription": "Explore 7 Music and Performing Arts courses at UK universities and colleges. London Language Club offers free, expert guidance to choose the right course and apply with confidence.",
+      "canonicalUrl": "/courses/category/music-and-performing-arts",
+      "ogImageUrl": "/images/shared/graduate.webp",
+      "robotsIndex": true
+    }
+  },
+  {
+    "name": "Hospitality & Tourism",
+    "slug": "hospitality-and-tourism",
+    "order": 7,
+    "showOnHome": false,
+    "isActive": true,
+    "description": "Explore 16 Hospitality & Tourism courses at UK universities and colleges. London Language Club offers free, expert guidance to choose the right course and apply with confidence.",
+    "seo": {
+      "metaTitle": "Hospitality & Tourism Courses | London Language Club",
+      "metaDescription": "Explore 16 Hospitality & Tourism courses at UK universities and colleges. London Language Club offers free, expert guidance to choose the right course and apply with confidence.",
+      "canonicalUrl": "/courses/category/hospitality-and-tourism",
+      "ogImageUrl": "/images/shared/graduate.webp",
+      "robotsIndex": true
+    }
+  },
+  {
+    "name": "Law",
+    "slug": "law",
+    "order": 8,
+    "showOnHome": false,
+    "isActive": true,
+    "description": "Explore 40 Law courses at UK universities and colleges. London Language Club offers free, expert guidance to choose the right course and apply with confidence.",
+    "seo": {
+      "metaTitle": "Law Courses | London Language Club",
+      "metaDescription": "Explore 40 Law courses at UK universities and colleges. London Language Club offers free, expert guidance to choose the right course and apply with confidence.",
+      "canonicalUrl": "/courses/category/law",
+      "ogImageUrl": "/images/shared/graduate.webp",
+      "robotsIndex": true
+    }
+  },
+  {
+    "name": "Construction & Built Environment",
+    "slug": "construction-and-built-environment",
+    "order": 9,
+    "showOnHome": false,
+    "isActive": true,
+    "description": "Explore 3 Construction & Built Environment courses at UK universities and colleges. London Language Club offers free, expert guidance to choose the right course and apply with confidence.",
+    "seo": {
+      "metaTitle": "Construction & Built Environment Courses | London Language Club",
+      "metaDescription": "Explore 3 Construction & Built Environment courses at UK universities and colleges. London Language Club offers free, expert guidance to choose the right course and apply with confidence.",
+      "canonicalUrl": "/courses/category/construction-and-built-environment",
+      "ogImageUrl": "/images/shared/graduate.webp",
+      "robotsIndex": true
+    }
+  },
+  {
+    "name": "Foundation & Pathways",
+    "slug": "foundation-and-pathways",
+    "order": 10,
+    "showOnHome": false,
+    "isActive": true,
+    "description": "Explore 2 Foundation & Pathways courses at UK universities and colleges. London Language Club offers free, expert guidance to choose the right course and apply with confidence.",
+    "seo": {
+      "metaTitle": "Foundation & Pathways Courses | London Language Club",
+      "metaDescription": "Explore 2 Foundation & Pathways courses at UK universities and colleges. London Language Club offers free, expert guidance to choose the right course and apply with confidence.",
+      "canonicalUrl": "/courses/category/foundation-and-pathways",
+      "ogImageUrl": "/images/shared/graduate.webp",
+      "robotsIndex": true
+    }
+  }
+]
