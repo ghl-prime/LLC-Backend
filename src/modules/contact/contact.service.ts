@@ -1,6 +1,8 @@
 import { env } from '@/config/env.js';
 import { createInboxService, triageColumns } from '@/core/inbox-service.js';
 import type { RequestMeta } from '@/core/submissions.js';
+import { formWebhookService } from '@/modules/form-webhooks/form-webhook.service.js';
+import { contactSource } from '@/modules/form-webhooks/form-webhook.sources.js';
 import { markLead } from '@/modules/visitors/visitors.service.js';
 import { sendMail } from '@/services/mail/mailer.js';
 import { renderEmail } from '@/services/mail/templates.js';
@@ -51,6 +53,7 @@ const submit = async (input: ContactSubmission, meta: RequestMeta) => {
   }
   const contact = await Contact.create({ ...fields, ...meta, pageUrl: pageUrl ?? meta.pageUrl });
   await markLead(vid, contact._id, 'contact').catch(() => undefined);
+  formWebhookService.dispatch(contactSource(contact.toObject()));
   const [webhook] = await Promise.all([
     postWebhook(env.CONTACT_WEBHOOK_URL, {
       fullName: contact.fullName,

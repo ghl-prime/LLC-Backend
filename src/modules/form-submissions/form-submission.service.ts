@@ -10,6 +10,8 @@ import {
 import { AppError } from '@/core/http/app-error.js';
 import { type InboxRow, attachmentColumn, createInboxService, triageColumns } from '@/core/inbox-service.js';
 import type { RequestMeta } from '@/core/submissions.js';
+import { formWebhookService } from '@/modules/form-webhooks/form-webhook.service.js';
+import { genericSource } from '@/modules/form-webhooks/form-webhook.sources.js';
 import { markLead } from '@/modules/visitors/visitors.service.js';
 import { sendMail } from '@/services/mail/mailer.js';
 import { renderEmail } from '@/services/mail/templates.js';
@@ -95,6 +97,7 @@ const submit = async (input: FormSubmissionInput, meta: RequestMeta, file?: Inco
     throw error;
   }
   await markLead(vid, submission._id, 'form').catch(() => undefined);
+  formWebhookService.dispatch(genericSource(submission.toObject()));
   const { setting } = await deliver(String(submission._id));
 
   const to = setting.notifyEmail || env.NOTIFY_EMAIL;

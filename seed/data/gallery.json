@@ -203,5 +203,83 @@
     "caption": "Flexible Schedules",
     "order": 4,
     "isPublished": true
+  },
+  {
+    "key": "video-short-5",
+    "album": "video-shorts",
+    "type": "video",
+    "src": "https://www.youtube.com/shorts/1LO9F4uBKRM",
+    "youtubeId": "1LO9F4uBKRM",
+    "poster": "https://i.ytimg.com/vi/1LO9F4uBKRM/oar2.jpg",
+    "alt": "London Language Club YouTube short 5",
+    "title": "Four Reasons Students Choose LLC",
+    "caption": "Four Reasons Students Choose LLC",
+    "order": 5,
+    "isPublished": true
+  },
+  {
+    "key": "video-short-6",
+    "album": "video-shorts",
+    "type": "video",
+    "src": "https://www.youtube.com/shorts/Syowsfl4XKY",
+    "youtubeId": "Syowsfl4XKY",
+    "poster": "https://i.ytimg.com/vi/Syowsfl4XKY/oar2.jpg",
+    "alt": "London Language Club YouTube short 6",
+    "title": "Flexible Study, Not Five Days a Week",
+    "caption": "Flexible Study, Not Five Days a Week",
+    "order": 6,
+    "isPublished": true
+  },
+  {
+    "key": "video-short-7",
+    "album": "video-shorts",
+    "type": "video",
+    "src": "https://www.youtube.com/shorts/K2TuA1ft_3A",
+    "youtubeId": "K2TuA1ft_3A",
+    "poster": "https://i.ytimg.com/vi/K2TuA1ft_3A/oar2.jpg",
+    "alt": "London Language Club YouTube short 7",
+    "title": "Find Your Perfect UK Course",
+    "caption": "Find Your Perfect UK Course",
+    "order": 7,
+    "isPublished": true
+  },
+  {
+    "key": "video-short-8",
+    "album": "video-shorts",
+    "type": "video",
+    "src": "https://www.youtube.com/shorts/2P9FzVT_Dw4",
+    "youtubeId": "2P9FzVT_Dw4",
+    "poster": "https://i.ytimg.com/vi/2P9FzVT_Dw4/oar2.jpg",
+    "alt": "London Language Club YouTube short 8",
+    "title": "Study While You Work",
+    "caption": "Study While You Work",
+    "order": 8,
+    "isPublished": true
+  },
+  {
+    "key": "video-short-9",
+    "album": "video-shorts",
+    "type": "video",
+    "src": "https://www.youtube.com/shorts/GtK1T4Hli3g",
+    "youtubeId": "GtK1T4Hli3g",
+    "poster": "https://i.ytimg.com/vi/GtK1T4Hli3g/oar2.jpg",
+    "alt": "London Language Club YouTube short 9",
+    "title": "Studying in the UK, Made Simple",
+    "caption": "Studying in the UK, Made Simple",
+    "order": 9,
+    "isPublished": true
+  },
+  {
+    "key": "video-short-10",
+    "album": "video-shorts",
+    "type": "video",
+    "src": "https://www.youtube.com/shorts/85fgoCP32fA",
+    "youtubeId": "85fgoCP32fA",
+    "poster": "https://i.ytimg.com/vi/85fgoCP32fA/oar2.jpg",
+    "alt": "London Language Club YouTube short 10",
+    "title": "Working Full-Time? You Can Still Study",
+    "caption": "Working Full-Time? You Can Still Study",
+    "order": 10,
+    "isPublished": true
   }
 ]

@@ -8,6 +8,8 @@ import {
 } from '@/core/attachments.js';
 import { attachmentColumn, createInboxService, triageColumns } from '@/core/inbox-service.js';
 import type { RequestMeta } from '@/core/submissions.js';
+import { formWebhookService } from '@/modules/form-webhooks/form-webhook.service.js';
+import { careerSource } from '@/modules/form-webhooks/form-webhook.sources.js';
 import { markLead } from '@/modules/visitors/visitors.service.js';
 import { sendMail } from '@/services/mail/mailer.js';
 import { renderEmail } from '@/services/mail/templates.js';
@@ -44,6 +46,7 @@ const submit = async (input: CareerEnquirySubmission, meta: RequestMeta, file?: 
     throw error;
   }
   await markLead(vid, enquiry._id, 'career').catch(() => undefined);
+  formWebhookService.dispatch(careerSource(enquiry.toObject()));
 
   const to = env.CAREERS_NOTIFY_EMAIL ?? env.NOTIFY_EMAIL;
   const email = async () => {

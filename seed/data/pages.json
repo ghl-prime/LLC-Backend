@@ -572,6 +572,11 @@
             "position": "object-[60%_45%]"
           },
           {
+            "src": "/images/hero/hero-lecture.webp",
+            "alt": "",
+            "position": "object-[70%_30%]"
+          },
+          {
             "src": "/images/hero/hero-students.webp",
             "alt": "",
             "position": "object-[50%_30%]"
@@ -1030,7 +1035,11 @@
         ]
       },
       "aboutHero": {
-        "text": "Independent, honest and free guidance for students choosing and applying to UK universities and colleges, since 2017."
+        "text": "Independent, honest and free guidance for students choosing and applying to UK universities and colleges, since 2017.",
+        "image": {
+          "src": "/images/about/hero-campus-steps.webp",
+          "alt": "Student with books sitting on sunny university campus steps"
+        }
       }
     },
     "status": "published"
@@ -1391,8 +1400,8 @@
           }
         ],
         "image": {
-          "src": "/images/medical-foundation/doctors.webp",
-          "alt": "Medical doctors and students"
+          "src": "/images/medical-foundation/medical-team-hq.webp",
+          "alt": "Team of smiling doctors and medical staff in white coats and scrubs"
         }
       },
       "programmeFacts": {
@@ -1586,8 +1595,8 @@
           "href": "/international-foundation-year-application"
         },
         "image": {
-          "src": "/images/international-foundation-year/hero.webp",
-          "alt": "International students studying together in a classroom"
+          "src": "/images/international-foundation-year/hero-campus-walk.webp",
+          "alt": "International students walking together across a sunny university campus"
         }
       },
       "ifyJourney": {
@@ -2134,24 +2143,24 @@
             "title": "Tailored Training",
             "description": "Coaching designed for the interview style of your chosen university.",
             "image": {
-              "src": "/images/services/tailored-training.webp",
-              "alt": "Tailored Training"
+              "src": "/images/services/tailored-training-v2.webp",
+              "alt": "Advisor coaching a student one-to-one at a table in a study centre"
             }
           },
           {
             "title": "Test Guidance",
             "description": "Support for English proficiency exams including IELTS, PTE, and Duolingo English Test, ensuring you're fully prepared.",
             "image": {
-              "src": "/images/services/test-guidance.webp",
-              "alt": "Test Guidance"
+              "src": "/images/services/test-guidance-v2.webp",
+              "alt": "Tutor guiding a student through English test preparation on a laptop"
             }
           },
           {
             "title": "Mock Practice",
             "description": "Realistic mock interviews to build confidence, improve communication, and perform your best.",
             "image": {
-              "src": "/images/services/mock-practice.webp",
-              "alt": "Mock Practice"
+              "src": "/images/services/mock-practice-v2.webp",
+              "alt": "Student practising a mock university interview with an advisor"
             }
           }
         ]
@@ -2159,8 +2168,8 @@
       "servicesHero": {
         "title": "Our Services",
         "image": {
-          "src": "/images/services/hero-graduates.webp",
-          "alt": "Graduating students holding diplomas on a university staircase"
+          "src": "/images/services/hero-v3.webp",
+          "alt": "Advisor guiding a student through UK university options at a study centre"
         },
         "eyebrow": "Free admissions support",
         "primaryCta": {
@@ -2175,8 +2184,8 @@
       "servicesIntro": {
         "title": "Comprehensive London Language Club Services for UK University Admission Programmes",
         "image": {
-          "src": "/images/services/advisor-partnering.webp",
-          "alt": "Advisor partnering with students"
+          "src": "/images/services/partnerships-study.webp",
+          "alt": "Advisor smiling with two students working on a laptop in a modern study space"
         },
         "eyebrow": "UK Partnerships",
         "subtitle": "Partnering With Leading UK Institutions",
@@ -2265,10 +2274,10 @@
         ]
       },
       "careerHero": {
-        "title": "Careers at London Language Club",
+        "title": "Build Your Career with London Language Club",
         "image": {
-          "src": "/images/courses/course-hero.webp",
-          "alt": "LLC advisers in a team meeting at the London office"
+          "src": "/images/career/hero-v2.webp",
+          "alt": "Staff helping students at a busy university student services desk"
         },
         "eyebrow": "Careers"
       },
@@ -2380,8 +2389,8 @@
       "contactHero": {
         "title": "Contact Us",
         "image": {
-          "src": "/images/contact/hero.webp",
-          "alt": "Students collaborating together"
+          "src": "/images/contact/hero-v2.webp",
+          "alt": "Students and an advisor talking together around a table in a bright study space"
         },
         "eyebrow": "Get in touch"
       }
@@ -3770,11 +3779,11 @@
     "sections": {
       "galleryPage": {
         "eyebrow": "Gallery",
-        "title": "Life at London Language Club",
+        "title": "Student Life and Success at LLC in Pictures",
         "text": "Graduations, campus visits, open days and everyday moments with the students we support.",
         "image": {
-          "src": "/images/campus-students.webp",
-          "alt": ""
+          "src": "/images/gallery/hero-v2.webp",
+          "alt": "Students walking through a red-brick university campus courtyard"
         },
         "photosEyebrow": "Photos",
         "photosTitle": "Real moments, real progress."
