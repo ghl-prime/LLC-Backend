@@ -1,6 +1,7 @@
 import { env } from '@/config/env.js';
 import { createInboxService, triageColumns } from '@/core/inbox-service.js';
 import type { RequestMeta } from '@/core/submissions.js';
+import { markLead } from '@/modules/visitors/visitors.service.js';
 import { sendMail } from '@/services/mail/mailer.js';
 import { renderEmail } from '@/services/mail/templates.js';
 import { postWebhook } from '@/services/webhook.js';
@@ -28,7 +29,7 @@ const notify = async (contact: {
   });
   await sendMail({
     to: env.NOTIFY_EMAIL,
-    subject: `Contact form: ${contact.subject} — ${contact.fullName}`,
+    subject: `Contact form: ${contact.subject}, ${contact.fullName}`,
     text,
     html,
     replyTo: contact.email,
@@ -37,10 +38,19 @@ const notify = async (contact: {
 
 /** Stores the message first, then forwards it (CRM webhook + email). Neither can fail the request. */
 const submit = async (input: ContactSubmission, meta: RequestMeta) => {
-  const { website, pageUrl, ...fields } = input;
-  // Honeypot filled: accept silently, store nothing.
-  if (website) return { id: null };
+  const { website, pageUrl, vid, ...fields } = input;
+  // Honeypot filled: keep the message for review as spam (no webhook or email) instead of losing it.
+  if (website) {
+    const spam = await Contact.create({
+      ...fields,
+      ...meta,
+      pageUrl: pageUrl ?? meta.pageUrl,
+      status: 'spam',
+    });
+    return { id: String(spam._id) };
+  }
   const contact = await Contact.create({ ...fields, ...meta, pageUrl: pageUrl ?? meta.pageUrl });
+  await markLead(vid, contact._id, 'contact').catch(() => undefined);
   const [webhook] = await Promise.all([
     postWebhook(env.CONTACT_WEBHOOK_URL, {
       fullName: contact.fullName,

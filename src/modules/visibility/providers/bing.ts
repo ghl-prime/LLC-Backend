@@ -16,7 +16,7 @@ const WINDOW_DAYS = 90;
  * works for sites verified in that Bing Webmaster account. Impression data, not AI-answer data.
  */
 export const createBingProvider = (config: BingConfig, deps: ProviderDeps): VisibilityProvider => {
-  let cache: { rows: BingQueryRow[]; fetchedAt: number } | null = null;
+  let cache: { rows: BingQueryRow[]; fetchedAt: number; key: string } | null = null;
 
   return {
     id: 'bing',
@@ -28,8 +28,9 @@ export const createBingProvider = (config: BingConfig, deps: ProviderDeps): Visi
     isConfigured: () => Boolean(config.apiKey),
     async check({ question, signal, now }: CheckContext) {
       const apiKey = config.apiKey ?? '';
+      const cacheKey = `${apiKey}|${config.siteUrl}`;
       try {
-        if (!cache || now.getTime() - cache.fetchedAt > CACHE_MS) {
+        if (!cache || cache.key !== cacheKey || now.getTime() - cache.fetchedAt > CACHE_MS) {
           const params = new URLSearchParams({ apikey: apiKey, siteUrl: config.siteUrl });
           const json = await requestJson({
             fetch: deps.fetch,
@@ -58,7 +59,7 @@ export const createBingProvider = (config: BingConfig, deps: ProviderDeps): Visi
               `Bing Webmaster Tools returned error code ${errorCode} - check BING_WEBMASTER_SITE_URL`,
             );
           }
-          cache = { rows: parseBingRows(json), fetchedAt: now.getTime() };
+          cache = { rows: parseBingRows(json), fetchedAt: now.getTime(), key: cacheKey };
         }
         return summariseBingRows(cache.rows, question.keyword, now.getTime() - WINDOW_DAYS * 86_400_000);
       } catch (error) {

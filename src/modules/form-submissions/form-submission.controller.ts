@@ -7,7 +7,7 @@ import { formSubmissionService } from './form-submission.service.js';
 export const formSubmissionController = {
   submit: endpoint(formSubmissionSchemas.submit, async ({ body, req }) => ({
     status: 201,
-    message: 'Thank you — your form has been sent.',
+    message: 'Thank you, your form has been sent.',
     data: await formSubmissionService.submit(body, requestMeta(req), req.file),
   })),
   resend: endpoint(formSubmissionSchemas.byId, async ({ params }) => ({

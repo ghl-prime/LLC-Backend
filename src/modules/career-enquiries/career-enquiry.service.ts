@@ -8,6 +8,7 @@ import {
 } from '@/core/attachments.js';
 import { attachmentColumn, createInboxService, triageColumns } from '@/core/inbox-service.js';
 import type { RequestMeta } from '@/core/submissions.js';
+import { markLead } from '@/modules/visitors/visitors.service.js';
 import { sendMail } from '@/services/mail/mailer.js';
 import { renderEmail } from '@/services/mail/templates.js';
 import { postWebhook } from '@/services/webhook.js';
@@ -17,8 +18,17 @@ import type { CareerEnquirySubmission } from './career-enquiry.schema.js';
 
 /** `file` is the optional multipart `attachment` (CV); it is written only after the body passed validation. */
 const submit = async (input: CareerEnquirySubmission, meta: RequestMeta, file?: IncomingAttachment) => {
-  const { website, terms, pageUrl, ...fields } = input;
-  if (website) return { id: null };
+  const { website, terms, pageUrl, vid, ...fields } = input;
+  if (website) {
+    const spam = await CareerEnquiry.create({
+      ...fields,
+      agreedToTerms: terms,
+      ...meta,
+      pageUrl: pageUrl ?? meta.pageUrl,
+      status: 'spam',
+    });
+    return { id: String(spam._id) };
+  }
   const attachment = file ? await storeAttachment(file) : undefined;
   let enquiry;
   try {
@@ -33,6 +43,7 @@ const submit = async (input: CareerEnquirySubmission, meta: RequestMeta, file?: 
     await removeAttachment(attachment);
     throw error;
   }
+  await markLead(vid, enquiry._id, 'career').catch(() => undefined);
 
   const to = env.CAREERS_NOTIFY_EMAIL ?? env.NOTIFY_EMAIL;
   const email = async () => {
@@ -52,7 +63,7 @@ const submit = async (input: CareerEnquirySubmission, meta: RequestMeta, file?: 
     });
     await sendMail({
       to,
-      subject: `Career enquiry — ${enquiry.fullName}`,
+      subject: `Career enquiry, ${enquiry.fullName}`,
       text,
       html,
       replyTo: enquiry.email,

@@ -6,7 +6,7 @@ import { generatedFilename, publicUrl, storage } from '@/services/storage/storag
 
 /**
  * The optional file a visitor attaches to a public form (see `formAttachmentUpload`). Stored as uploaded (no image
- * processing — it may be a PDF or a scan) under UPLOAD_DIR/forms with a generated, unguessable name, as in the source
+ * processing, it may be a PDF or a scan) under UPLOAD_DIR/forms with a generated, unguessable name, as in the source
  * backend. The record keeps a host-relative URL; responses expand it with `publicUrl()`.
  */
 export const ATTACHMENT_DIR = 'forms';
@@ -95,6 +95,6 @@ export const withAttachmentUrl = <R extends object>(row: R): R => {
 export const attachmentLink = (attachment: Partial<Attachment> | null | undefined): string =>
   attachment?.url ? publicUrl(attachment.url) : '';
 
-/** Email row value: `name — link`. */
+/** Email row value: `name, link`. */
 export const attachmentSummary = (attachment: Partial<Attachment> | null | undefined): string =>
-  attachment?.url ? `${attachment.name || 'attachment'} — ${attachmentLink(attachment)}` : '(none)';
+  attachment?.url ? `${attachment.name || 'attachment'}, ${attachmentLink(attachment)}` : '(none)';

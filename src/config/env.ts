@@ -147,10 +147,26 @@ const envSchema = z.object({
   AIBLOGWRITE_DOMAIN: optionalString,
   AIBLOGWRITE_SERVER: z.string().default('https://admin.aiblogwrite.com'),
 
+  // --- Cookieless visitor analytics (src/modules/analytics)
+  ANALYTICS_ENABLED: bool.default(true),
+  /** Shared secret the website's proxy sends (x-analytics-secret) when it reports crawler hits. */
+  ANALYTICS_INGEST_SECRET: optionalString,
+  /** Raw events and crawler hits expire after this many days (TTL index). */
+  ANALYTICS_RETENTION_DAYS: z.coerce.number().int().min(30).max(1000).default(400),
+  /** Extra hosts of the website (comma-separated) treated as internal referrers; FRONTEND_URL is always included. */
+  ANALYTICS_SITE_HOSTS: csv,
+  /** Per-IP limit for POST /analytics/collect within RATE_LIMIT_WINDOW_MINUTES. */
+  RATE_LIMIT_ANALYTICS_MAX: z.coerce.number().int().positive().default(300),
+
+  // --- Visitors report (src/modules/visitors): visits and crawler hits expire after this many days (TTL index)
+  VISITOR_RETENTION_DAYS: z.coerce.number().int().min(7).max(1000).default(180),
+
   // --- AI / search visibility tracker (src/modules/visibility); every provider is optional ("not configured" = skipped)
   BUSINESS_DOMAIN: z.string().trim().default('londonlanguageclub.co.uk'),
   /** Comma-separated names/aliases looked for in answers, e.g. "London Language Club,LLC". */
   BUSINESS_NAMES: z.string().default('London Language Club,LLC'),
+  /** 32 random bytes, base64: encrypts the provider credentials saved from the dashboard (Settings > Connections). */
+  SETTINGS_ENCRYPTION_KEY: optionalString,
   GEMINI_API_KEY: optionalString,
   GEMINI_MODEL: z.string().default('gemini-2.5-flash'),
   /** Brave Search API subscription token. */

@@ -21,7 +21,10 @@
     "seed:reset": "tsx src/scripts/seed.ts --reset",
     "seed:validate": "tsx src/scripts/seed.ts --validate-only",
     "seed:extract": "node scripts/extract-seed-data.mjs",
-    "seed:prod": "node dist/scripts/seed.js"
+    "seed:prod": "node dist/scripts/seed.js",
+    "content:sync": "tsx src/scripts/sync-content.ts",
+    "seo:collect": "node scripts/seo-live-collect.mjs",
+    "seo:import": "tsx src/scripts/seo-import.ts"
   },
   "dependencies": {
     "bcryptjs": "^3.0.3",

@@ -2,6 +2,8 @@ import { Router } from 'express';
 
 import { requireRole } from '@/core/middleware/auth.js';
 
+import { createConnectionsRoutes } from './connections/routes.js';
+import type { ConnectionsService } from './connections/service.js';
 import { createVisibilityController } from './visibility.controller.js';
 import type { VisibilityService } from './visibility.service.js';
 
@@ -11,7 +13,10 @@ import type { VisibilityService } from './visibility.service.js';
  * Mounted behind `requireAuth` + `requireRole('editor')`. Manual result entry is open to editors; everything else
  * (reports, questions, runs, schedule, provider status) needs `admin` or higher.
  */
-export const createVisibilityRoutes = (getService: () => VisibilityService): Router => {
+export const createVisibilityRoutes = (
+  getService: () => VisibilityService,
+  getConnections?: () => ConnectionsService,
+): Router => {
   const c = createVisibilityController(getService);
   return (
     Router()
@@ -19,6 +24,7 @@ export const createVisibilityRoutes = (getService: () => VisibilityService): Rou
       .post('/results/manual', c.addManualResult)
       // Admin+ from here on
       .use(requireRole('admin'))
+      .use('/connections', getConnections ? createConnectionsRoutes(getConnections) : Router())
       .get('/overview', c.overview)
       .get('/providers', c.providers)
       .get('/schedule', c.getSchedule)

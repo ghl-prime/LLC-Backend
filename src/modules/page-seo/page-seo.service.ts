@@ -36,7 +36,7 @@ const getByPath = async (path: string, locale: string) => {
         pageSlug: path,
         locale,
         metaTitle: doc.seo?.metaTitle ?? `${doc.title} | ${SITE_NAME}`,
-        metaDescription: doc.seo?.metaDescription ?? doc.description ?? `${doc.title} — ${doc.category}.`,
+        metaDescription: doc.seo?.metaDescription ?? doc.description ?? `${doc.title}, ${doc.category}.`,
         canonicalUrl: doc.seo?.canonicalUrl ?? path,
         robotsIndex: doc.seo?.robotsIndex ?? true,
         robotsFollow: true,
@@ -81,11 +81,13 @@ interface SitemapEntry {
 
 /** Everything the frontend's sitemap.ts needs: routes with SEO rows plus every published course and post. */
 const sitemap = async (): Promise<SitemapEntry[]> => {
-  const [rows, courses, posts] = await Promise.all([
+  const [rows, hidden, courses, posts] = await Promise.all([
     PageSeo.find({ isActive: true, sitemapEnabled: true, robotsIndex: true, locale: 'en' })
       .select('pageSlug sitemapPriority sitemapChangeFrequency updatedAt')
       .lean(),
-    Course.find({ isPublished: true }).select('slug updatedAt').lean(),
+    // Routes saved as noindex must not come back through the course / post loops below.
+    PageSeo.find({ isActive: true, robotsIndex: false, locale: 'en' }).select('pageSlug').lean(),
+    Course.find({ isPublished: true }).select('slug updatedAt seo').lean(),
     Blog.find({ status: 'published', publishedAt: { $lte: new Date() } })
       .select('slug updatedAt seo')
       .lean(),
@@ -99,8 +101,10 @@ const sitemap = async (): Promise<SitemapEntry[]> => {
       priority: row.sitemapPriority,
     });
   }
+  const noindex = new Set(hidden.map((row) => row.pageSlug));
   for (const course of courses) {
     const path = `/course/${course.slug}`;
+    if (noindex.has(path) || course.seo?.robotsIndex === false) continue;
     const existing = entries.get(path);
     entries.set(
       path,
@@ -110,8 +114,8 @@ const sitemap = async (): Promise<SitemapEntry[]> => {
     );
   }
   for (const post of posts) {
-    if (post.seo?.robotsIndex === false) continue;
     const path = `/blog/${post.slug}`;
+    if (noindex.has(path) || post.seo?.robotsIndex === false) continue;
     if (!entries.has(path)) {
       entries.set(path, { path, lastModified: post.updatedAt, changeFrequency: 'yearly', priority: 0.5 });
     }

@@ -1,5 +1,7 @@
 import { env } from '@/config/env.js';
 
+import type { CredentialResolver } from './connections/resolver.js';
+
 import { buildBusinessProfile, type BusinessProfile } from './parsing/domain.js';
 import { createBingProvider } from './providers/bing.js';
 import { createBraveProvider } from './providers/brave.js';
@@ -61,6 +63,88 @@ export const createEnvProviders = (
       {
         apiKey: env.BING_WEBMASTER_API_KEY,
         siteUrl: env.BING_WEBMASTER_SITE_URL ?? `https://${env.BUSINESS_DOMAIN}/`,
+      },
+      deps,
+    ),
+  };
+};
+
+const splitNames = (value: string | undefined): string => value ?? '';
+
+/** Business profile from saved values (database first) with the env defaults; rebuilt only when the inputs change. */
+const createLiveProfile = (credentials: CredentialResolver): (() => BusinessProfile) => {
+  let last: { key: string; profile: BusinessProfile } | null = null;
+  return () => {
+    const domain = credentials.value('business', 'domain') ?? env.BUSINESS_DOMAIN;
+    const names = splitNames(credentials.value('business', 'names') ?? env.BUSINESS_NAMES);
+    const key = `${domain}|${names}`;
+    if (!last || last.key !== key) last = { key, profile: buildBusinessProfile(domain, names) };
+    return last.profile;
+  };
+};
+
+/**
+ * Config whose business profile and secret list follow the saved credentials (getters, so every read sees the
+ * latest cached values). Everything else comes from env as before.
+ */
+export const createLiveConfig = (credentials: CredentialResolver): VisibilityConfig => {
+  const base = loadVisibilityConfig();
+  const profile = createLiveProfile(credentials);
+  return Object.defineProperties(base, {
+    profile: { get: profile, enumerable: true },
+    secrets: { get: () => credentials.secretValues(), enumerable: true },
+  });
+};
+
+/** Adapters that read their credentials from the resolver on every call (database first, env fallback). */
+export const createLiveProviders = (
+  credentials: CredentialResolver,
+  fetchImpl: FetchLike = fetch,
+): Record<AutoProviderId, VisibilityProvider> => {
+  const deps = { fetch: fetchImpl };
+  const profile = createLiveProfile(credentials);
+  return {
+    gemini: createGeminiProvider(
+      {
+        get apiKey() {
+          return credentials.value('gemini', 'apiKey');
+        },
+        get model() {
+          return credentials.value('gemini', 'model') ?? env.GEMINI_MODEL;
+        },
+      },
+      deps,
+    ),
+    brave: createBraveProvider(
+      {
+        get apiKey() {
+          return credentials.value('brave', 'apiKey');
+        },
+      },
+      deps,
+    ),
+    gsc: createGscProvider(
+      {
+        get siteUrl() {
+          return credentials.value('gsc', 'siteUrl');
+        },
+        get clientEmail() {
+          return credentials.value('gsc', 'clientEmail');
+        },
+        get privateKey() {
+          return credentials.value('gsc', 'privateKey');
+        },
+      },
+      deps,
+    ),
+    bing: createBingProvider(
+      {
+        get apiKey() {
+          return credentials.value('bing', 'apiKey');
+        },
+        get siteUrl() {
+          return credentials.value('bing', 'siteUrl') ?? `https://${profile().domain}/`;
+        },
       },
       deps,
     ),

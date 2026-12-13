@@ -33,12 +33,13 @@ export const gscPeriod = (now: Date): { startDate: string; endDate: string } => 
  * the site, not whether any AI assistant mentioned the business. OAuth user credentials are not supported.
  */
 export const createGscProvider = (config: GscConfig, deps: ProviderDeps): VisibilityProvider => {
-  let token: { value: string; expiresAt: number } | null = null;
+  let token: { value: string; expiresAt: number; key: string } | null = null;
 
   const secrets = () => [config.privateKey, config.clientEmail];
 
   const getToken = async (signal: AbortSignal, now: Date): Promise<string> => {
-    if (token && token.expiresAt - 60_000 > now.getTime()) return token.value;
+    const tokenKey = `${config.clientEmail}|${config.privateKey}`;
+    if (token && token.key === tokenKey && token.expiresAt - 60_000 > now.getTime()) return token.value;
     const iat = Math.floor(now.getTime() / 1000);
     const unsigned = `${b64url(JSON.stringify({ alg: 'RS256', typ: 'JWT' }))}.${b64url(
       JSON.stringify({ iss: config.clientEmail, scope: SCOPE, aud: TOKEN_URL, iat, exp: iat + 3600 }),
@@ -76,7 +77,7 @@ export const createGscProvider = (config: GscConfig, deps: ProviderDeps): Visibi
       throw new ProviderError('bad_request', 'Search Console token response was not understood');
     }
     const ttl = typeof json.expires_in === 'number' ? json.expires_in : 3600;
-    token = { value: json.access_token, expiresAt: now.getTime() + ttl * 1000 };
+    token = { value: json.access_token, expiresAt: now.getTime() + ttl * 1000, key: tokenKey };
     return json.access_token;
   };
 

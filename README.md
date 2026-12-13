@@ -335,6 +335,15 @@ pino redact paths). Raw provider error bodies are never stored.
 Starter questions are inserted by that explicit admin call, never by the main seed or at startup, so a shared database is
 untouched until an admin asks. `npm test` runs the tests (Vitest; every provider is mocked, no database, no network).
 
+### Connections (provider credentials managed from the dashboard)
+
+Admins (`admin` / `super_admin`) can enter the visibility provider credentials in **AI Visibility > Connections** instead of editing `.env`: Gemini, Brave Search, Google Search Console, Bing Webmaster Tools, plus the business domain/names.
+
+- **Storage:** collection `integrationsecrets`, one document per field, encrypted with AES-256-GCM (`node:crypto`; provider and field are authenticated data, so a ciphertext cannot be moved to another field). Plaintext is never stored, logged or returned: the API exposes only `configured`, a masked hint (last four characters), `source` (`database` | `env` | `none`), `updatedAt` and `updatedBy`. Audit logs record who changed which field names, never values.
+- **Key:** set `SETTINGS_ENCRYPTION_KEY` to 32 random bytes, base64 (`node -e "console.log(require('crypto').randomBytes(32).toString('base64'))"`). If it is unset in development a key is derived from `JWT_ACCESS_SECRET` (HKDF) with a warning; in production saving is refused until it is set. Do not change it once credentials are saved (they would become unreadable and fall back to the env values; re-enter them).
+- **Resolution:** adapters use the saved database value first, then the env variable (`GEMINI_API_KEY`, `GEMINI_MODEL`, `SEARCH_API_KEY`, `GSC_*`, `BING_WEBMASTER_*`, `BUSINESS_DOMAIN`, `BUSINESS_NAMES`). Values are cached for about 30 seconds and reloaded immediately after a save/remove.
+- **Endpoints** (`/api/v1/admin/visibility/connections`, admin+): `GET /` list, `PUT /:provider` save (`{ "values": { "apiKey": "..." } }`; omitted/empty secret = unchanged, empty non-secret = cleared), `DELETE /:provider` remove saved values (the env fallback stays), `POST /:provider/test` one minimal real request through the adapter (10 s timeout, counts as one call against the quota). `:provider` is `gemini | brave | gsc | bing | business`.
+
 ## Seed data
 
 `seed/data/` has one JSON array per collection. Regenerate with `npm run seed:extract` (reads `../frontend/src/content`,
@@ -373,3 +382,18 @@ npm run dev                     # or: npm run build && npm start
 
 Indexes (unique slug/key lookups, `pageSlug+locale`, text search on courses, ...) are created by the seed script and again
 when the API starts (`autoIndex`).
+
+## Analytics: page-wise unique visitors
+
+`src/modules/analytics` is cookieless: `visitorId = sha256(daily salt + IP + UA)`, no IP is stored, sessions last 30 minutes.
+Per page (`/admin/analytics/pages`, `entry-pages`, `report`, CSV `kind=pages`):
+
+- `pageviews`: every load, reloads and revisits included.
+- `uniqueVisitors` (alias `visitors`): distinct `visitorId` that viewed the page. Home, About, Home by one visitor gives Home 2 views and 1 unique visitor.
+- `uniquePageviews`: distinct (session, page) pairs (Matomo style).
+- `entries`: sessions that started on the page. `avgTimeMs`: mean visible time from engagement beacons.
+
+The site total (`overview.current.visitors`) is distinct across the whole site, not the sum of the per-page uniques.
+Limit: the id rotates every UTC day and there is no cookie or stored id, so over a multi-day range a returning person
+counts once per day. Paths are lower-cased with trailing slashes and `utm_*`/query removed so `/about-us` and `/About-Us/` merge.
+Aggregation: `$group` on `{path, visitorId}`, then roll up per path (`analytics.pages.ts`, index `type, path, visitorId, ts`).

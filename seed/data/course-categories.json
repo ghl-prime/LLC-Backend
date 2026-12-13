@@ -13,7 +13,13 @@
       "canonicalUrl": "/courses/category/business-and-management",
       "ogImageUrl": "/images/shared/graduate.webp",
       "robotsIndex": true
-    }
+    },
+    "summary": "Foundation degrees and BSc programmes in business, marketing, supply chain, project management and finance.",
+    "image": {
+      "src": "/images/students-outdoors.webp",
+      "alt": "Business & Management"
+    },
+    "icon": "Briefcase"
   },
   {
     "name": "Computing & Technology",
@@ -29,7 +35,13 @@
       "canonicalUrl": "/courses/category/computing-and-technology",
       "ogImageUrl": "/images/shared/graduate.webp",
       "robotsIndex": true
-    }
+    },
+    "summary": "Computing, digital futures and cyber security, from Foundation degree and HND to BSc (Hons).",
+    "image": {
+      "src": "/images/courses/bsc-hons-computing.webp",
+      "alt": "Computing & Technology"
+    },
+    "icon": "Laptop"
   },
   {
     "name": "Health & Social Care",
@@ -45,7 +57,13 @@
       "canonicalUrl": "/courses/category/health-and-social-care",
       "ogImageUrl": "/images/shared/graduate.webp",
       "robotsIndex": true
-    }
+    },
+    "summary": "Build the management skills for leadership roles across the UK health and care sector.",
+    "image": {
+      "src": "/images/courses/foundation-degree-health-and-care-management-fdsc.webp",
+      "alt": "Health & Social Care"
+    },
+    "icon": "HeartPulse"
   },
   {
     "name": "Psychology",
@@ -61,7 +79,13 @@
       "canonicalUrl": "/courses/category/psychology",
       "ogImageUrl": "/images/shared/graduate.webp",
       "robotsIndex": true
-    }
+    },
+    "summary": "A BPS-accredited BSc Psychology, plus BA (Hons) Criminology and Psychology.",
+    "image": {
+      "src": "/images/courses/bsc-hons-psychology.webp",
+      "alt": "Psychology"
+    },
+    "icon": "Brain"
   },
   {
     "name": "Fashion & Creative Arts",
@@ -77,7 +101,13 @@
       "canonicalUrl": "/courses/category/fashion-and-creative-arts",
       "ogImageUrl": "/images/shared/graduate.webp",
       "robotsIndex": true
-    }
+    },
+    "summary": "Graphic design, visual communication and branding, graduate with a professional portfolio.",
+    "image": {
+      "src": "/images/courses/ba-hons-graphic-design.webp",
+      "alt": "Fashion & Creative Arts"
+    },
+    "icon": "Palette"
   },
   {
     "name": "Music and Performing Arts",
@@ -93,7 +123,13 @@
       "canonicalUrl": "/courses/category/music-and-performing-arts",
       "ogImageUrl": "/images/shared/graduate.webp",
       "robotsIndex": true
-    }
+    },
+    "summary": "Creative routes for performers and musicians, ask an advisor about current options.",
+    "image": {
+      "src": "/images/home/subjects/music.webp",
+      "alt": "Music and Performing Arts"
+    },
+    "icon": "Music"
   },
   {
     "name": "Hospitality & Tourism",
@@ -108,7 +144,13 @@
       "canonicalUrl": "/courses/category/hospitality-and-tourism",
       "ogImageUrl": "/images/shared/graduate.webp",
       "robotsIndex": true
-    }
+    },
+    "summary": "Tourism, hospitality and event management, from Foundation degree to BSc (Hons).",
+    "image": {
+      "src": "/images/courses/tourism-and-events-management-fda.webp",
+      "alt": "Hospitality & Tourism"
+    },
+    "icon": "Plane"
   },
   {
     "name": "Law",
@@ -123,7 +165,13 @@
       "canonicalUrl": "/courses/category/law",
       "ogImageUrl": "/images/shared/graduate.webp",
       "robotsIndex": true
-    }
+    },
+    "summary": "LLB (Hons) Law, criminology and postgraduate law programmes at UK universities.",
+    "image": {
+      "src": "/images/courses/llb-hons-law.webp",
+      "alt": "Law"
+    },
+    "icon": "Scale"
   },
   {
     "name": "Construction & Built Environment",
@@ -138,7 +186,13 @@
       "canonicalUrl": "/courses/category/construction-and-built-environment",
       "ogImageUrl": "/images/shared/graduate.webp",
       "robotsIndex": true
-    }
+    },
+    "summary": "HND and BSc routes into construction management and the built environment.",
+    "image": {
+      "src": "/images/courses/hnd-construction-management.webp",
+      "alt": "Construction & Built Environment"
+    },
+    "icon": "HardHat"
   },
   {
     "name": "Foundation & Pathways",
@@ -153,6 +207,12 @@
       "canonicalUrl": "/courses/category/foundation-and-pathways",
       "ogImageUrl": "/images/shared/graduate.webp",
       "robotsIndex": true
-    }
+    },
+    "summary": "Foundation years and pathway programmes that prepare you for a UK degree.",
+    "image": {
+      "src": "/images/courses/foundation-degree-business-and-innovation-fda.webp",
+      "alt": "Foundation & Pathways"
+    },
+    "icon": "GraduationCap"
   }
 ]

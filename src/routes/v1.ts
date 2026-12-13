@@ -1,6 +1,8 @@
 import { Router } from 'express';
 
 import { requireAuth, requireRole } from '@/core/middleware/auth.js';
+import { visitorsAdminRoutes, visitorsPublicRoutes } from '@/modules/visitors/visitors.routes.js';
+import { analyticsAdminRoutes, analyticsPublicRoutes } from '@/modules/analytics/analytics.routes.js';
 import { authRoutes } from '@/modules/auth/auth.routes.js';
 import { blogAdminRoutes, blogPublicRoutes } from '@/modules/blog/blog.routes.js';
 import {
@@ -43,6 +45,8 @@ const adminApi = Router()
   .use(requireAuth)
   // Content (editor+)
   .use('/stats', editor, statsAdminRoutes)
+  .use('/analytics', editor, analyticsAdminRoutes)
+  .use('/visitors', editor, visitorsAdminRoutes)
   .use('/courses', editor, courseAdminRoutes)
   .use('/course-categories', editor, courseCategoryAdminRoutes)
   .use('/blog', editor, blogAdminRoutes)
@@ -77,5 +81,7 @@ export const apiV1 = Router()
   .use('/contact', contactPublicRoutes)
   .use('/career-enquiries', careerEnquiryPublicRoutes)
   .use('/forms', formSubmissionPublicRoutes)
+  .use('/analytics', analyticsPublicRoutes)
+  .use('/track', visitorsPublicRoutes)
   // Admin dashboard API
   .use('/admin', adminApi);

@@ -36,12 +36,16 @@ export interface ServiceDeps {
   config: VisibilityConfig;
   runner: Runner;
   now?: () => Date;
+  /** Reloads saved credentials when the cache is stale, so provider status reflects a fresh view. */
+  refreshCredentials?: () => Promise<void>;
+  /** Website traffic from AI assistants (referral visits, AI crawler hits); reported separately from mentions. */
+  trafficMetrics?: () => Promise<Record<string, unknown> & { available: boolean }>;
 }
 
-/** No traffic data exists in this app (no referral or AI-crawler logging), so none is reported or invented. */
+/** Fallback when no website analytics source is wired in: nothing is reported or invented. */
 const TRAFFIC_METRICS = {
   available: false,
-  note: 'This app does not record referral visits or AI-crawler requests, so there is no traffic metric. It is intentionally not mixed with answer mentions.',
+  note: 'No website analytics source is connected, so there is no traffic metric. It is intentionally not mixed with answer mentions.',
 } as const;
 
 const DAY_MS = 86_400_000;
@@ -157,6 +161,7 @@ export const createVisibilityService = (deps: ServiceDeps) => {
 
   // ---- Providers / schedule
   const providerStatuses = async () => {
+    await deps.refreshCredentials?.();
     const at = now();
     const automatic = await Promise.all(
       AUTO_PROVIDERS.map(async (id) => {
@@ -218,7 +223,7 @@ export const createVisibilityService = (deps: ServiceDeps) => {
       overall: summariseOverall(current),
       byProvider: summariseByProvider(current),
       schedule,
-      trafficMetrics: TRAFFIC_METRICS,
+      trafficMetrics: deps.trafficMetrics ? await deps.trafficMetrics() : TRAFFIC_METRICS,
     };
   };
 

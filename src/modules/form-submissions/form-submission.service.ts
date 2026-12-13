@@ -10,6 +10,7 @@ import {
 import { AppError } from '@/core/http/app-error.js';
 import { type InboxRow, attachmentColumn, createInboxService, triageColumns } from '@/core/inbox-service.js';
 import type { RequestMeta } from '@/core/submissions.js';
+import { markLead } from '@/modules/visitors/visitors.service.js';
 import { sendMail } from '@/services/mail/mailer.js';
 import { renderEmail } from '@/services/mail/templates.js';
 import { postWebhook } from '@/services/webhook.js';
@@ -70,8 +71,16 @@ const deliver = async (submissionId: string) => {
 
 /** `file` is the optional multipart `attachment`; it is written only after the body passed validation. */
 const submit = async (input: FormSubmissionInput, meta: RequestMeta, file?: IncomingAttachment) => {
-  const { website, pageUrl, ...fields } = input;
-  if (website) return { id: null };
+  const { website, pageUrl, vid, ...fields } = input;
+  if (website) {
+    const spam = await FormSubmission.create({
+      ...fields,
+      ...meta,
+      pageUrl: pageUrl ?? meta.pageUrl,
+      status: 'spam',
+    });
+    return { id: String(spam._id) };
+  }
   const attachment = file ? await storeAttachment(file) : undefined;
   let submission;
   try {
@@ -85,6 +94,7 @@ const submit = async (input: FormSubmissionInput, meta: RequestMeta, file?: Inco
     await removeAttachment(attachment);
     throw error;
   }
+  await markLead(vid, submission._id, 'form').catch(() => undefined);
   const { setting } = await deliver(String(submission._id));
 
   const to = setting.notifyEmail || env.NOTIFY_EMAIL;

@@ -65,7 +65,24 @@
         "cta": {
           "label": "More About Us",
           "href": "/about-us"
-        }
+        },
+        "badge": {
+          "title": "Established in 2017",
+          "subtitle": "UK university admissions"
+        },
+        "secondaryCta": {
+          "label": "Book a Free Consultation",
+          "href": "/contact"
+        },
+        "photo": {
+          "src": "/images/about-1.webp",
+          "alt": "Students discussing their course options"
+        },
+        "insetPhoto": {
+          "src": "/images/friends-on-campus.webp",
+          "alt": "LLC students together"
+        },
+        "establishedLabel": "Established"
       },
       "homeHero": {
         "videoSrc": "/videos/hero.mp4",
@@ -73,7 +90,11 @@
           "src": "/images/shared/students-corridor.webp",
           "alt": "University students talking in a corridor"
         },
-        "unmuteLabel": "Tap to Unmute"
+        "unmuteLabel": "Tap to Unmute",
+        "backdrop": {
+          "src": "/images/courses/hero-campus.webp",
+          "alt": ""
+        }
       },
       "homeIntroHeadline": "London Language Club: Find Your Perfect UK University Course - Free Expert Guidance",
       "homeStats": [
@@ -140,7 +161,11 @@
             "description": "Personalised support for your journey.",
             "href": "/contact"
           }
-        ]
+        ],
+        "allLink": {
+          "label": "All services",
+          "href": "/services"
+        }
       },
       "lifeAtLlc": {
         "title": "Life at LLC",
@@ -214,7 +239,8 @@
         "readMore": "Read more",
         "source": {
           "collection": "testimonials"
-        }
+        },
+        "intro": "Real reviews from students we’ve guided into UK universities."
       },
       "videoShorts": {
         "title": "Find Out More About Us",
@@ -251,6 +277,371 @@
           "label": "Explore Subjects",
           "href": "/courses"
         }
+      },
+      "keyServicesDetails": {
+        "cta": {
+          "label": "Contact us",
+          "href": "/contact"
+        },
+        "descriptions": {
+          "Finding the Right University": "We match you with universities that fit your career goals and budget, so you can compare your options with confidence before you apply.",
+          "Course Selection": "Explore programmes tailored to your future. We help you understand what each course involves so you choose the one that suits you.",
+          "Document Preparation": "Hassle-free documentation and compliance checking. We review your paperwork so your application is complete when you submit it.",
+          "Interview Preparation": "Build confidence with mock interviews and coaching, so you know what to expect and can present yourself clearly on the day.",
+          "Preparation Classes": "Get ready for academic and language requirements with classes that help you reach the standard your chosen course expects.",
+          "One-to-One Counselling": "Personalised support for your journey, with an advisor who talks through your plans and guides you at every step."
+        }
+      },
+      "whyChooseSteps": {
+        "image": {
+          "src": "/images/home/why-choose.webp",
+          "alt": "Graduate holding a mortarboard up outside a university building"
+        },
+        "steps": [
+          "Choose the right course",
+          "Prepare your application",
+          "Verify your documents",
+          "Get ready for interviews"
+        ]
+      },
+      "studentJourney": {
+        "eyebrow": "Your Student Journey",
+        "title": "From One Message To Your First Day On Campus",
+        "description": "Every LLC student follows the same route, and you never walk it alone. Scroll to see what happens after you get in touch.",
+        "stops": [
+          {
+            "word": "Hello",
+            "title": "Send us a message",
+            "body": "Fill in the enquiry form, call us or message us on WhatsApp. An advisor replies within one working day.",
+            "time": "Day 1",
+            "visual": "form",
+            "image": null
+          },
+          {
+            "word": "Talk",
+            "title": "Free one-to-one consultation",
+            "body": "We talk through your goals, grades, budget and English level, in person, by phone or on video, in your language.",
+            "time": "Week 1",
+            "visual": "photo",
+            "image": {
+              "src": "/images/home/advisors.webp",
+              "alt": "LLC advisors meeting a student"
+            }
+          },
+          {
+            "word": "Match",
+            "title": "Find the right course",
+            "body": "We shortlist UK universities and courses that fit you, and explain entry requirements and student finance.",
+            "time": "Week 1 to 2",
+            "visual": "match",
+            "image": null
+          },
+          {
+            "word": "Apply",
+            "title": "Apply together",
+            "body": "We help with your personal statement, check every document and submit your application with you.",
+            "time": "Week 2 to 4",
+            "visual": "checklist",
+            "image": null
+          },
+          {
+            "word": "Offer",
+            "title": "Receive your offer",
+            "body": "The university reviews your application. We coach you for interviews and tests until the offer arrives.",
+            "time": "Week 4 to 8",
+            "visual": "offer",
+            "image": null
+          },
+          {
+            "word": "Ready",
+            "title": "Prepare and enrol",
+            "body": "Student finance, accommodation and enrolment, sorted step by step so nothing is missed before you start.",
+            "time": "Before term",
+            "visual": "photo",
+            "image": {
+              "src": "/images/shared/students-corridor.webp",
+              "alt": "Students walking along a university corridor"
+            }
+          },
+          {
+            "word": "Campus",
+            "title": "Start at university",
+            "body": "Your first day as a UK university student. We stay in touch through your studies, and after.",
+            "time": "Day one",
+            "visual": "destination",
+            "image": {
+              "src": "/images/shared/uk-campus.webp",
+              "alt": "A UK university campus"
+            }
+          }
+        ],
+        "form": {
+          "name": "Amara Okafor",
+          "course": "BSc Business Management",
+          "button": "Send enquiry",
+          "sent": "Enquiry sent"
+        },
+        "matches": [
+          "Business",
+          "Health & Social Care",
+          "Computing",
+          "Psychology",
+          "Law"
+        ],
+        "checklist": [
+          "Course chosen",
+          "Personal statement",
+          "Documents checked",
+          "Application submitted"
+        ],
+        "offer": {
+          "university": "University offer",
+          "status": "Offer received",
+          "line": "We are pleased to offer you a place on"
+        },
+        "cta": {
+          "label": "Start Your Journey",
+          "href": "/contact"
+        },
+        "secondaryCta": {
+          "label": "Book An Appointment",
+          "href": "/contact"
+        }
+      },
+      "homeFaq": {
+        "eyebrow": "FAQs",
+        "title": "Questions Students Ask Us",
+        "description": "Quick answers about our free guidance, the courses we cover and how to get started.",
+        "items": [
+          {
+            "question": "Is London Language Club’s guidance really free?",
+            "answer": "Yes. Your consultation, course matching and application support are all free for students."
+          },
+          {
+            "question": "Who can apply through LLC?",
+            "answer": "We support UK learners and international students from across Europe, Asia, Africa and the Middle East who want to study at a UK university or college."
+          },
+          {
+            "question": "What can I study?",
+            "answer": "Undergraduate and postgraduate degrees, foundation degrees, HNC/HND and degree apprenticeships across subjects such as Business, Law, Health & Social Care, Computing, Hospitality and Psychology. Browse every course on our Courses page."
+          },
+          {
+            "question": "Can I get advice in my own language?",
+            "answer": "Yes. Our multilingual advisers support students in more than 15 languages, so you can talk through courses, applications and visas in the language you are most comfortable with."
+          },
+          {
+            "question": "Do you help with documents and interviews?",
+            "answer": "Yes. We help you prepare and check your documents before you apply, support your personal statement and run interview preparation so you know what to expect."
+          },
+          {
+            "question": "How do I get started?",
+            "answer": "Fill in the enquiry form, call us or message us on WhatsApp to book a free one-to-one consultation, at our London office, by phone or on video."
+          }
+        ]
+      },
+      "whyChooseJourney": {
+        "degreeLabel": "I want to study",
+        "careerLabel": "I want to become",
+        "stepDetails": [
+          "We match courses to your goals, grades and budget.",
+          "We prepare and submit your application with you.",
+          "We check every document so nothing holds you back.",
+          "Mock interviews and coaching so you feel ready."
+        ],
+        "stepTimes": {
+          "default": [
+            "1 week",
+            "2 to 3 weeks",
+            "1 to 2 weeks",
+            "1 week"
+          ],
+          "Postgraduate": [
+            "1 to 2 weeks",
+            "3 to 4 weeks",
+            "2 weeks",
+            "1 to 2 weeks"
+          ],
+          "Undergraduate": [
+            "1 week",
+            "2 to 3 weeks",
+            "1 to 2 weeks",
+            "1 week"
+          ],
+          "FdA/FdSc": [
+            "1 week",
+            "2 weeks",
+            "1 week",
+            "1 week"
+          ],
+          "HNC/HND": [
+            "1 week",
+            "2 weeks",
+            "1 week",
+            "1 week"
+          ]
+        },
+        "careers": {
+          "Business & Management": "Business Manager",
+          "Computing & Technology": "Software Engineer",
+          "Health & Social Care": "Healthcare Manager",
+          "Hospitality & Tourism": "Hotel & Events Manager",
+          "Fashion & Creative Arts": "Graphic Designer",
+          "Psychology": "Psychologist",
+          "Music and Performing Arts": "Performing Artist",
+          "Law": "Lawyer",
+          "Construction & Built Environment": "Construction Manager",
+          "Foundation & Pathways": "University Graduate"
+        },
+        "eyebrow": "Your Journey With LLC",
+        "stepItems": [
+          [
+            "One-to-one consultation",
+            "Course shortlist",
+            "Budget and location fit"
+          ],
+          [
+            "Personal statement review",
+            "Application forms",
+            "Deadline tracking"
+          ],
+          [
+            "Transcripts",
+            "References",
+            "Compliance check"
+          ],
+          [
+            "Mock interviews",
+            "Feedback",
+            "Coaching"
+          ]
+        ],
+        "goal": {
+          "titlePrefix": "Your goal: ",
+          "text": "Begin your {level} studies in the UK on the path to becoming a {career}.",
+          "time": "Your goal",
+          "items": [
+            "Offer accepted",
+            "Career path planned",
+            "Ongoing support"
+          ]
+        },
+        "consultCta": {
+          "label": "Book a Free Consultation",
+          "href": "/contact"
+        },
+        "destinationCta": {
+          "label": "View this course",
+          "fallbackHref": "/courses"
+        }
+      },
+      "homeStatsIntro": {
+        "eyebrow": "LLC in Numbers",
+        "title": "Results Our Students Can Count On",
+        "text": "Since 2017 we have guided students from every corner of the world into UK universities, in their own language and at no cost to them.",
+        "cta": {
+          "label": "Book a Free Consultation",
+          "href": "/contact"
+        }
+      },
+      "heroBanner": {
+        "badge": "Free expert guidance · Since 2017",
+        "title": {
+          "before": "Find your perfect ",
+          "highlight": "UK university",
+          "after": " course"
+        },
+        "text": "Free, personalised guidance to help you choose the right course, apply with confidence, and succeed at top UK universities, in your own language.",
+        "primaryCta": {
+          "label": "Start My FREE Consultation",
+          "href": "#consultation"
+        },
+        "secondaryCta": {
+          "label": "Explore Courses",
+          "href": "#courses"
+        },
+        "reviewsLabel": "Google reviews",
+        "intakesLabel": "Upcoming intakes",
+        "whatsapp": {
+          "eyebrow": "Questions?",
+          "label": "Chat on WhatsApp"
+        },
+        "slides": [
+          {
+            "src": "/images/hero/hero-campus.webp",
+            "alt": "",
+            "position": "object-[60%_45%]"
+          },
+          {
+            "src": "/images/hero/hero-students.webp",
+            "alt": "",
+            "position": "object-[50%_30%]"
+          },
+          {
+            "src": "/images/hero/hero-library.webp",
+            "alt": "",
+            "position": "object-[70%_50%]"
+          },
+          {
+            "src": "/images/hero/hero-medical.webp",
+            "alt": "",
+            "position": "object-[50%_35%]"
+          }
+        ]
+      },
+      "trustBand": {
+        "eyebrow": "Rated by our students",
+        "title": "Trusted by students across London",
+        "text": "Independent feedback from the students we’ve guided through UK university admissions.",
+        "google": {
+          "label": "Google Reviews",
+          "caption": "reviews from our students",
+          "link": "Read reviews"
+        },
+        "cards": [
+          {
+            "label": "Counselling",
+            "value": "98%",
+            "caption": "one-to-one counselling satisfaction",
+            "quote": "“Extremely helpful and understanding throughout the process.”"
+          },
+          {
+            "label": "Admissions",
+            "value": "95%",
+            "caption": "university admissions success",
+            "quote": "“A dream come true, thanks entirely to Petruta’s guidance.”"
+          }
+        ]
+      },
+      "consultation": {
+        "eyebrow": "Get in touch · Free consultations",
+        "title": {
+          "before": "Book your ",
+          "highlight": "FREE",
+          "after": " consultation today"
+        },
+        "text": "Enter your details and our expert counsellors will reach out to discuss the next steps. Best part? Our support is completely free.",
+        "perks": [
+          "Personalised course & university shortlist",
+          "Application and document checks",
+          "Interview preparation and coaching",
+          "Support in your own language"
+        ],
+        "whatsappText": "Chat with an advisor",
+        "form": {
+          "eyebrow": "Free consultation",
+          "title": "Tell us about your plans",
+          "text": "Takes under a minute. No fees, no obligation."
+        },
+        "trust": [
+          {
+            "title": "Since 2017",
+            "text": "Advising students"
+          },
+          {
+            "title": "100% free",
+            "text": "No obligation"
+          }
+        ]
       }
     },
     "status": "published"
@@ -284,13 +675,6 @@
             "answer": "Since 2017, LLC has guided hundreds of students into UK universities with a consistently high enrolment success rate."
           }
         ]
-      },
-      "aboutHero": {
-        "title": "About Us",
-        "image": {
-          "src": "/images/about/hero.webp",
-          "alt": "Graduating student smiling"
-        }
       },
       "aboutOverview": {
         "matrix": [
@@ -393,24 +777,6 @@
           "label": "University of Greater Manchester upcoming intake"
         }
       },
-      "geographicCoverage": {
-        "eyebrow": "Geographic Coverage",
-        "title": "Our UK Network Connecting Students to Leading Universities",
-        "highlight": {
-          "label": "The London Language Club (LLC)",
-          "href": "/"
-        },
-        "textAfter": " has established strong collaborative alliances with renowned universities and colleges across the United Kingdom. At LLC, we offer an inclusive range of flexible entry options, diverse campuses, and a wide array of programs designed to meet the distinctive educational needs of every student.",
-        "cta": {
-          "label": "Explore Courses",
-          "href": "/courses"
-        },
-        "backdrop": "/images/about/geographic-coverage-bg.webp",
-        "image": {
-          "src": "/images/about/uk-map.webp",
-          "alt": "UK map with magnifying glass and compass"
-        }
-      },
       "missionVision": {
         "eyebrow": "Our Mission & Vision",
         "crest": {
@@ -493,6 +859,178 @@
             "description": "Going above and beyond to pave the way for every student towards a successful future."
           }
         ]
+      },
+      "aboutIntro": {
+        "eyebrow": "About LLC",
+        "title": "Guiding Students Towards UK Universities Since 2017",
+        "description": "London Language Club (LLC) is an educational representative for colleges and universities across the UK. We help students choose the right course and apply with confidence, with free, independent advice from the first conversation to enrolment day.",
+        "primaryCta": {
+          "label": "Get Support",
+          "href": "/contact"
+        },
+        "secondaryCta": {
+          "label": "Explore Courses",
+          "href": "/courses"
+        },
+        "photos": {
+          "main": {
+            "src": "/images/home/services-bg.webp",
+            "alt": "A UK university campus building across a lawn"
+          },
+          "side": {
+            "src": "/images/home/life-17.jpg",
+            "alt": "LLC students at an Arden University welcome event"
+          }
+        },
+        "mainCaption": "Our students outside a partner university",
+        "card": {
+          "crest": {
+            "src": "/images/brand/llc-crest.webp",
+            "alt": ""
+          },
+          "name": "London Language Club",
+          "since": "Est. 2017, London",
+          "badge": "UK admissions",
+          "cta": {
+            "label": "Talk to an adviser",
+            "href": "/contact"
+          }
+        },
+        "points": [
+          "Free, independent advice",
+          "Advisers who speak your language",
+          "Support until enrolment day"
+        ]
+      },
+      "aboutWhoWeAre": {
+        "eyebrow": "Who We Are",
+        "title": "Independent Advice for Every Step to a UK University",
+        "paragraphs": [
+          "Founded in 2017, LLC represents a network of colleges and universities and recruits students from the UK and around the world. We help you make a well-informed choice about what and where to study, then guide you through every admission formality.",
+          "Our advice is independent and honest. We explain entry requirements, study modes and funding in plain language, and our multilingual advisers can talk it through in your own language."
+        ],
+        "missionLabel": "Our Mission",
+        "missionCta": {
+          "label": "Talk to an adviser",
+          "href": "/contact"
+        }
+      },
+      "aboutGallery": {
+        "eyebrow": "Our Community",
+        "title": "Life at LLC in Pictures",
+        "description": "Enrolment days, workshops and first days on campus. These are our students at the colleges and universities they chose with us.",
+        "photos": [
+          {
+            "src": "/images/home/life-1.jpg",
+            "alt": "LLC student at the University of Sunderland in London",
+            "caption": "University of Sunderland in London"
+          },
+          {
+            "src": "/images/home/life-15.jpg",
+            "alt": "LLC students holding their new student IDs",
+            "caption": "New student IDs"
+          },
+          {
+            "src": "/images/home/life-3.jpg",
+            "alt": "LLC students at a group workshop",
+            "caption": "Group workshop"
+          },
+          {
+            "src": "/images/home/life-14.jpg",
+            "alt": "LLC student at London College of Contemporary Arts",
+            "caption": "London College of Contemporary Arts"
+          },
+          {
+            "src": "/images/home/life-2.jpg",
+            "alt": "LLC students at enrolment",
+            "caption": "Enrolment day"
+          },
+          {
+            "src": "/images/home/life-16.jpg",
+            "alt": "LLC student with his student ID card",
+            "caption": "First week on campus"
+          },
+          {
+            "src": "/images/home/life-10.jpg",
+            "alt": "LLC student with her student ID",
+            "caption": "Student ID in hand"
+          },
+          {
+            "src": "/images/home/life-5.jpg",
+            "alt": "LLC students together at a partner college",
+            "caption": "Friends from day one"
+          }
+        ]
+      },
+      "aboutNetwork": {
+        "eyebrow": "Geographic Coverage",
+        "title": "Where Our Students Study",
+        "description": "LLC works with universities and colleges across the UK, with flexible entry options, a choice of campuses and a wide range of programmes.",
+        "institutions": [
+          {
+            "name": "University of Sunderland in London",
+            "note": "LLC students study at its London campus.",
+            "image": {
+              "src": "/images/home/life-1.jpg",
+              "alt": "LLC student outside the University of Sunderland in London"
+            }
+          },
+          {
+            "name": "Arden University",
+            "note": "LLC students at the Arden University welcome event.",
+            "image": {
+              "src": "/images/home/life-12.jpg",
+              "alt": "LLC student at Arden University"
+            }
+          },
+          {
+            "name": "London College of Contemporary Arts",
+            "note": "LLC students study at its London campus.",
+            "image": {
+              "src": "/images/home/life-14.jpg",
+              "alt": "LLC student at London College of Contemporary Arts"
+            }
+          }
+        ],
+        "networkCard": {
+          "value": "50+",
+          "label": "UK universities and colleges in our network",
+          "cta": {
+            "label": "Explore Courses",
+            "href": "/courses"
+          }
+        },
+        "footnote": "Courses, campuses and intake dates are confirmed with you during your free consultation."
+      },
+      "aboutHelp": {
+        "eyebrow": "What We Do",
+        "title": "Four Ways We Help You",
+        "cta": {
+          "label": "Our Services",
+          "href": "/services"
+        }
+      },
+      "aboutVisit": {
+        "eyebrow": "Visit Our Office",
+        "title": "Meet Our Advisers in London",
+        "description": "Book a free one-to-one consultation at our London office, by phone or on video. Bring your questions, your documents and your plans.",
+        "primaryCta": {
+          "label": "Book An Appointment",
+          "href": "/contact"
+        },
+        "secondaryCta": {
+          "label": "Explore Courses",
+          "href": "/courses"
+        },
+        "cardTitle": "London Language Club",
+        "offers": [
+          "Free one-to-one consultation",
+          "Course and university matching",
+          "Application and document support"
+        ]
+      },
+      "aboutHero": {
+        "text": "Independent, honest and free guidance for students choosing and applying to UK universities and colleges, since 2017."
       }
     },
     "status": "published"
@@ -719,6 +1257,11 @@
         "phone": {
           "label": "Call +44 207 183 6569",
           "href": "tel:+442071836569"
+        },
+        "eyebrow": "Free consultation",
+        "image": {
+          "src": "/images/medical-foundation/doctors.webp",
+          "alt": ""
         }
       },
       "medicalStats": [
@@ -746,7 +1289,7 @@
       "partnerSchools": {
         "eyebrow": "Progression Universities",
         "title": "Partner Medical Schools & Universities",
-        "description": "Your foundation qualification is recognised by a growing network of prestigious institutions. Not all programmes are available at all schools — contact us for details.",
+        "description": "Your foundation qualification is recognised by a growing network of prestigious institutions. Not all programmes are available at all schools, contact us for details.",
         "logos": [
           {
             "src": "/images/medical-foundation/partners/uclan.jpg",
@@ -915,7 +1458,7 @@
       "studentExperience": {
         "eyebrow": "Student Experience",
         "title": "You're Supported Every Step Of The Way",
-        "description": "From academic mentoring to London orientation tours — we make your transition to UK university life as smooth as possible.",
+        "description": "From academic mentoring to London orientation tours, we make your transition to UK university life as smooth as possible.",
         "checkIcon": "/images/medical-foundation/icons/check.svg",
         "columns": [
           {
@@ -958,7 +1501,7 @@
           {
             "iconSrc": "/images/medical-foundation/icons/why-research.svg",
             "title": "Hands-On, Research-Driven Learning",
-            "description": "Design and complete your own biomedicine projects — experience that mirrors university-level research expectations and strengthens your application."
+            "description": "Design and complete your own biomedicine projects, experience that mirrors university-level research expectations and strengthens your application."
           },
           {
             "iconSrc": "/images/medical-foundation/icons/why-language.svg",
@@ -969,7 +1512,7 @@
         "highlight": {
           "iconSrc": "/images/medical-foundation/icons/why-guidance.svg",
           "title": "Free End-To-End Admissions Guidance",
-          "description": "From choosing your programme and preparing documents to securing your visa and confirming accommodation — LLC guides you at every step, completely free of charge."
+          "description": "From choosing your programme and preparing documents to securing your visa and confirming accommodation, LLC guides you at every step, completely free of charge."
         }
       }
     },
@@ -987,7 +1530,8 @@
         "cta": {
           "label": "Call +44 207 183 6569",
           "href": "tel:+442071836569"
-        }
+        },
+        "eyebrow": "Real student stories"
       },
       "ifyBenefits": {
         "eyebrow": "NCUK International Foundation Year",
@@ -1049,23 +1593,27 @@
       "ifyJourney": {
         "eyebrow": "Start your journey",
         "title": "Get to where you want to be",
-        "description": "Start your journey to a world-class university and study the International Foundation Year today.",
+        "description": "Start your journey to a world-class university and study the International Foundation Year today, with expert support and guidance every step of the way.",
         "steps": [
           {
             "imageSrc": "/images/international-foundation-year/step-1.png",
-            "text": "Join the International Foundation Year at Veritas Pathways"
+            "text": "Join the International Foundation Year at Veritas Pathways",
+            "title": "Join"
           },
           {
             "imageSrc": "/images/international-foundation-year/step-2.png",
-            "text": "Improve your academic and English language skills by completing the International Foundation Year"
+            "text": "Improve your academic and English language skills by completing the International Foundation Year",
+            "title": "Build your skills"
           },
           {
             "imageSrc": "/images/international-foundation-year/step-3.png",
-            "text": "Get a place at a leading university"
+            "text": "Get a place at a leading university",
+            "title": "Progress to university"
           },
           {
             "imageSrc": "/images/international-foundation-year/step-4.png",
-            "text": "Graduate with an internationally recognised degree, ready to succeed in your career"
+            "text": "Graduate with an internationally recognised degree, ready to succeed in your career",
+            "title": "Graduate"
           }
         ],
         "cta": {
@@ -1230,7 +1778,36 @@
               "If you haven’t yet met the English language requirements for the International Foundation Year, you can improve your skills with our English Language Programmes."
             ]
           }
-        ]
+        ],
+        "highlights": [
+          {
+            "value": "IELTS 5.0",
+            "label": "Minimum English level, or equivalent"
+          }
+        ],
+        "stepsTitle": "Not sure if you qualify? We check for you",
+        "steps": [
+          {
+            "title": "Send us your results",
+            "text": "Share your high school and IGCSE, O Level or GCSE results, plus any English test score."
+          },
+          {
+            "title": "We check them, free",
+            "text": "An LLC advisor compares them with the entry criteria and tells you where you stand."
+          },
+          {
+            "title": "Get your best route",
+            "text": "Start the International Foundation Year, or build your English first and join later."
+          }
+        ],
+        "cta": {
+          "label": "Check my eligibility",
+          "href": "/contact"
+        },
+        "applyCta": {
+          "label": "Apply now",
+          "href": "/international-foundation-year-application"
+        }
       },
       "ifyStats": [
         {
@@ -1289,7 +1866,7 @@
       "ifySubjectRoutes": {
         "eyebrow": "Subject routes",
         "title": "Choose your subject route",
-        "description": "With the International Foundation Year, you will study three academic subject modules in addition to an English for Academic Purposes module. With 12 subject modules available, there are many combinations to choose from, which shape the degree courses and university progression options available to you, so you can get started on the path that’s right for you. Available modules include Art & Design, Biology, Business Studies, Chemistry, Computer Science, Economics, Further Maths, Global Studies, Integrated Maths, Physics, Sociology and Technical Maths.",
+        "description": "With the International Foundation Year, you will study three academic subject modules plus an English for Academic Purposes module.",
         "coreModules": [
           {
             "label": "Module",
@@ -1351,7 +1928,8 @@
             "label": "Subject module 12",
             "title": "Technical Maths"
           }
-        ]
+        ],
+        "note": "With 12 subject modules available, there are many combinations to choose from. Your choice shapes the degree courses and university progression options open to you, so you can start on the path that’s right for you."
       }
     },
     "status": "published"
@@ -1434,7 +2012,28 @@
       },
       "ifyApplicationIntro": {
         "title": "Application Form",
-        "text": "Please complete all sections of this application form. Fields marked with (*) are mandatory. Our Admissions Team will contact you after reviewing your application."
+        "text": "Please complete all sections of this application form. Fields marked with (*) are mandatory. Our Admissions Team will contact you after reviewing your application.",
+        "lead": "Tell us a little about yourself and the degree you are aiming for."
+      },
+      "ifyApplicationAside": {
+        "eyebrow": "What happens next",
+        "steps": [
+          {
+            "title": "Send your application",
+            "text": "Takes about two minutes."
+          },
+          {
+            "title": "Talk to an advisor",
+            "text": "We review it and call you back."
+          },
+          {
+            "title": "Secure your place",
+            "text": "We guide you to enrolment, free."
+          }
+        ],
+        "note": "6-month, full-time programme in London",
+        "helpTitle": "Questions before you apply?",
+        "backLabel": "Back to programme details"
       }
     },
     "status": "published"
@@ -1560,8 +2159,17 @@
       "servicesHero": {
         "title": "Our Services",
         "image": {
-          "src": "/images/services/hero.webp",
-          "alt": "Students writing notes"
+          "src": "/images/services/hero-graduates.webp",
+          "alt": "Graduating students holding diplomas on a university staircase"
+        },
+        "eyebrow": "Free admissions support",
+        "primaryCta": {
+          "label": "Book a free consultation",
+          "href": "/contact"
+        },
+        "secondaryCta": {
+          "label": "Browse courses",
+          "href": "/courses"
         }
       },
       "servicesIntro": {
@@ -1587,6 +2195,10 @@
             "description": "Multilingual advice in your own language and easy access via phone, email, WhatsApp, or our online form."
           }
         ]
+      },
+      "servicesHelp": {
+        "eyebrow": "How we help",
+        "title": "Everything you need to get into a UK university"
       }
     },
     "status": "published"
@@ -1607,6 +2219,10 @@
         "eyebrow": "Our Blog",
         "title": "Latest Insights & Student Guides",
         "description": "Stay up to date with expert admissions advice, UK visa updates, and practical guides to help you succeed throughout your university journey."
+      },
+      "blogPostHelp": {
+        "title": "Need help applying?",
+        "text": "Free, one-to-one advice on courses, applications and visas, in your language."
       }
     },
     "status": "published"
@@ -1651,9 +2267,10 @@
       "careerHero": {
         "title": "Careers at London Language Club",
         "image": {
-          "src": "/images/career/hero.webp",
-          "alt": "Careers at London Language Club"
-        }
+          "src": "/images/courses/course-hero.webp",
+          "alt": "LLC advisers in a team meeting at the London office"
+        },
+        "eyebrow": "Careers"
       },
       "joinTeam": {
         "title": "Join Our Growing Team in London",
@@ -1757,7 +2374,7 @@
           "email": "Please enter a valid email address.",
           "phone": "Please enter a valid phone number.",
           "terms": "Please agree to the terms and conditions.",
-          "success": "Thank you — your email app has opened with your message ready to send to info@londonlanguageclub.co.uk."
+          "success": "Thank you, your email app has opened with your message ready to send to info@londonlanguageclub.co.uk."
         }
       },
       "contactHero": {
@@ -1765,7 +2382,8 @@
         "image": {
           "src": "/images/contact/hero.webp",
           "alt": "Students collaborating together"
-        }
+        },
+        "eyebrow": "Get in touch"
       }
     },
     "status": "published"
@@ -3007,7 +3625,160 @@
           "greeting": "Laipni lūdzam 👋",
           "flagSrc": "/images/flags/latvian.svg"
         }
-      ]
+      ],
+      "intakes": {
+        "months": [
+          "February",
+          "April",
+          "July",
+          "October"
+        ],
+        "years": [
+          "2027",
+          "2028"
+        ]
+      },
+      "languagesIntro": {
+        "eyebrow": "Multilingual support",
+        "text": "Our advisors guide students in {count} languages, so nothing about your future gets lost in translation."
+      },
+      "ctaPanel": {
+        "badge": "Now enrolling for {count} intakes a year",
+        "title": "Your UK university place starts with one free conversation",
+        "text": "Business, Computing, Health, Psychology, Law and more, we’ll match you with the right course and guide your application from start to finish.",
+        "points": [
+          "Course & university matching",
+          "Application and document support",
+          "Interview preparation"
+        ],
+        "primaryCta": {
+          "label": "Book a Free Consultation",
+          "href": "/#consultation"
+        },
+        "whatsappLabel": "Chat on WhatsApp",
+        "image": {
+          "src": "/images/advisor-meeting.webp",
+          "alt": "An LLC advisor talking a student through their options"
+        },
+        "intakesLabel": "Next intakes",
+        "free": {
+          "eyebrow": "Our guidance is",
+          "value": "100% free"
+        }
+      },
+      "megaMenu": {
+        "courseGroups": [
+          {
+            "label": "Foundation & HND",
+            "blurb": "Start with flexible, career-focused routes"
+          },
+          {
+            "label": "Bachelor’s degrees",
+            "blurb": "Full honours degrees at UK universities"
+          }
+        ],
+        "allCourses": {
+          "label": "Browse all courses",
+          "href": "/courses"
+        },
+        "promo": {
+          "badge": "Free · No obligation",
+          "title": "Not sure which course fits? Let an advisor match you.",
+          "cta": {
+            "label": "Free consultation",
+            "href": "/#consultation"
+          },
+          "image": {
+            "src": "/images/students-studying.webp",
+            "alt": ""
+          }
+        },
+        "servicesLabel": "Our services",
+        "allServices": {
+          "label": "All services",
+          "href": "/services"
+        },
+        "languagesLabel": "Support in {count} languages",
+        "howItWorks": {
+          "label": "How it works",
+          "steps": [
+            {
+              "title": "Free consultation",
+              "text": "Tell us your goals, in your language"
+            },
+            {
+              "title": "Shortlist & apply",
+              "text": "We match courses and check documents"
+            },
+            {
+              "title": "Interview & enrol",
+              "text": "Coaching until you start your course"
+            }
+          ],
+          "cta": {
+            "label": "Free consultation",
+            "href": "/#consultation"
+          }
+        }
+      },
+      "footerCta": {
+        "title": "Start your UK university journey with LLC",
+        "text": "Talk to our advisors about courses, entry requirements and start dates, free.",
+        "primaryCta": {
+          "label": "Book a Free Consultation",
+          "href": "/#consultation"
+        },
+        "whatsappLabel": "Talk to an Advisor"
+      },
+      "footerLabels": {
+        "subjectsTitle": "Study with LLC",
+        "subjectsAllLabel": "View all courses",
+        "servicesTitle": "Our Services"
+      }
+    },
+    "status": "published"
+  },
+  {
+    "slug": "reviews",
+    "title": "Student Reviews",
+    "path": "/reviews",
+    "sections": {
+      "reviewsPage": {
+        "eyebrow": "Student Reviews",
+        "title": "What Our Students Say About LLC",
+        "description": "Every review here was written by a student we helped, from choosing a course to enrolment day. Read their words, then leave your own on Google.",
+        "writeCta": {
+          "label": "Write a review on Google",
+          "href": ""
+        },
+        "consultCta": {
+          "label": "Book a Free Consultation",
+          "href": "/contact"
+        },
+        "ratingLabel": "Google rating",
+        "allReviewsLabel": "Read all reviews on Google",
+        "featuredLabel": "Featured review",
+        "wallTitle": "In Their Own Words"
+      }
+    },
+    "status": "published"
+  },
+  {
+    "slug": "gallery",
+    "title": "Gallery",
+    "path": "/gallery",
+    "sections": {
+      "galleryPage": {
+        "eyebrow": "Gallery",
+        "title": "Life at London Language Club",
+        "text": "Graduations, campus visits, open days and everyday moments with the students we support.",
+        "image": {
+          "src": "/images/campus-students.webp",
+          "alt": ""
+        },
+        "photosEyebrow": "Photos",
+        "photosTitle": "Real moments, real progress."
+      }
     },
     "status": "published"
   }
