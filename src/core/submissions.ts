@@ -30,13 +30,23 @@ export const submissionTriageFields = {
   pageUrl: { type: String, default: '' },
   userAgent: { type: String, default: '' },
   ip: { type: String, default: '' },
+  /**
+   * CRM delivery of this submission through the form's webhooks (Forms > Webhooks): pending while sending, sent when
+   * every connected webhook accepted it, failed when any did not, skipped when the form has no webhook switched on.
+   */
   webhook: {
     type: new Schema(
       {
-        status: { type: String, enum: ['sent', 'failed', 'skipped'], default: 'skipped' },
+        status: { type: String, enum: ['pending', 'sent', 'failed', 'skipped'], default: 'skipped' },
         url: String,
         statusCode: Number,
         error: String,
+        /** Webhooks the submission was sent to, and how many accepted it. */
+        hooks: Number,
+        delivered: Number,
+        /** HTTP attempts in the last send, retries included. */
+        attempts: Number,
+        lastTriedAt: Date,
         sentAt: Date,
       },
       { _id: false },

@@ -47,6 +47,19 @@ export const formWebhookController = {
     const { items, meta } = await formWebhookService.deliveries(params.id, query.page, query.limit);
     return { data: items, meta };
   }),
+  /** "Send to CRM again" for one stored submission of any form; returns its new CRM status. */
+  sendSubmission: endpoint(formWebhookSchemas.sendSubmission, async ({ params }) => {
+    const webhook = await formWebhookService.sendSubmission(params.formKey, params.submissionId);
+    return {
+      message:
+        webhook.status === 'sent'
+          ? 'Sent to CRM'
+          : webhook.status === 'skipped'
+            ? 'No webhook connected'
+            : 'CRM delivery failed',
+      data: webhook,
+    };
+  }),
   redeliver: endpoint(formWebhookSchemas.redeliver, async ({ params }) => {
     const delivery = await formWebhookService.redeliver(params.deliveryId);
     return { message: delivery.status === 'success' ? 'Delivered' : 'Delivery failed', data: delivery };

@@ -357,7 +357,7 @@
     }
   },
   {
-    "slug": "ba-hons-fashion-management-and-marketing",
+    "slug": "ba-hons-fashion-management-marketing",
     "title": "BA (Hons) Fashion Management & Marketing",
     "category": "Fashion & Creative Arts",
     "level": "Undergraduate",
@@ -522,7 +522,7 @@
     "seo": {
       "metaTitle": "BA (Hons) Fashion Management & Marketing UK | LLC",
       "metaDescription": "Launch a fashion business career with BA (Hons) Fashion Management & Marketing UK. Free admissions help on modules, entry, placements & careers.",
-      "canonicalUrl": "/course/ba-hons-fashion-management-and-marketing",
+      "canonicalUrl": "/course/ba-hons-fashion-management-marketing",
       "ogImageUrl": "/images/shared/graduate.webp",
       "robotsIndex": true
     }
@@ -1795,7 +1795,7 @@
     }
   },
   {
-    "slug": "bmus-hons-music-production-and-sound-engineering",
+    "slug": "bmus-hons-music-production-sound-engineering",
     "title": "BMUS (Hons) Music Production & Sound Engineering",
     "category": "Music and Performing Arts",
     "level": "Undergraduate",
@@ -1936,7 +1936,7 @@
     "seo": {
       "metaTitle": "BMus (Hons) Music Production & Sound Engineering | LLC",
       "metaDescription": "Study BMUS (Hons) Music Production & Sound Engineering at LLC. Record, mix and master music in professional studios.",
-      "canonicalUrl": "/course/bmus-hons-music-production-and-sound-engineering",
+      "canonicalUrl": "/course/bmus-hons-music-production-sound-engineering",
       "ogImageUrl": "/images/shared/graduate.webp",
       "robotsIndex": true
     }
@@ -3935,7 +3935,7 @@
     }
   },
   {
-    "slug": "hnd-construction-management",
+    "slug": "hnd-in-construction-management-for-england-construction-design-and-build-technician",
     "title": "HND in Construction Management for England (Construction Design and Build Technician)",
     "directoryTitle": "HND in Construction Management for England",
     "category": "Construction & Built Environment",
@@ -4088,13 +4088,13 @@
     "seo": {
       "metaTitle": "HND in Construction Management for England | LLC",
       "metaDescription": "Study HND in Construction Management for England at LLC. Gain hands-on site skills through live projects and expert lectures.",
-      "canonicalUrl": "/course/hnd-construction-management",
+      "canonicalUrl": "/course/hnd-in-construction-management-for-england-construction-design-and-build-technician",
       "ogImageUrl": "/images/courses/hnd-construction-management.webp",
       "robotsIndex": true
     }
   },
   {
-    "slug": "hnd-digital-technologies-cyber-security",
+    "slug": "hnd-in-digital-technologies-for-england-cyber-security",
     "title": "HND in Digital Technologies for England (Cyber Security)",
     "category": "Computing & Technology",
     "level": "HNC/HND",
@@ -4281,7 +4281,7 @@
     "seo": {
       "metaTitle": "HND in Digital Technologies for England (Cyber Security) | Best 2-Year",
       "metaDescription": "Apply for the HND in Digital Technologies for England (Cyber Security) at London Language Club. 2-year, hands-on, exam-free diploma. Start Oct, Jan or Jun.",
-      "canonicalUrl": "/course/hnd-digital-technologies-cyber-security",
+      "canonicalUrl": "/course/hnd-in-digital-technologies-for-england-cyber-security",
       "ogImageUrl": "/images/courses/hnd-digital-technologies-cyber-security.webp",
       "robotsIndex": true
     }

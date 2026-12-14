@@ -98,6 +98,9 @@ export const formWebhookSchemas = {
   test: { params: idParams, body: z.object({ submissionId: objectId.optional() }).default({}) },
   deliveries: { params: idParams, query: pagination(20, 100) },
   redeliver: { params: z.object({ deliveryId: objectId }) },
+  sendSubmission: {
+    params: z.object({ formKey: z.string().trim().min(1).max(100), submissionId: objectId }),
+  },
 };
 
 export type FormWebhookInput = z.infer<typeof webhookBody>;

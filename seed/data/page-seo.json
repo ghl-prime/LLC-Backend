@@ -20,12 +20,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/about-us",
+    "pageSlug": "/about",
     "locale": "en",
     "pageTitle": "About Us",
     "metaTitle": "About Us | Free University Admissions Advice in London, LLC",
     "metaDescription": "Since 2017, London Language Club has helped UK students navigate university applications with confidence. Meet our expert team, based in East London.",
-    "canonicalUrl": "/about-us",
+    "canonicalUrl": "/about",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "About Us",
@@ -60,12 +60,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/medical-foundation",
+    "pageSlug": "/medical-foundation-programme",
     "locale": "en",
     "pageTitle": "Medical Foundation",
     "metaTitle": "Medical Foundation Programme - LLC",
     "metaDescription": "Secure your progression into competitive UK medical, dental, and life science degrees. Delivered in partnership with Veritas Pathways, this regulated foundation track bridges the gap between your current qualifications and medical school.",
-    "canonicalUrl": "/medical-foundation",
+    "canonicalUrl": "/medical-foundation-programme",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "Medical Foundation Programme - LLC",
@@ -300,12 +300,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/course/ba-hons-fashion-management-and-marketing",
+    "pageSlug": "/course/ba-hons-fashion-management-marketing",
     "locale": "en",
     "pageTitle": "BA (Hons) Fashion Management & Marketing",
     "metaTitle": "BA (Hons) Fashion Management & Marketing UK | LLC",
     "metaDescription": "Launch a fashion business career with BA (Hons) Fashion Management & Marketing UK. Free admissions help on modules, entry, placements & careers.",
-    "canonicalUrl": "/course/ba-hons-fashion-management-and-marketing",
+    "canonicalUrl": "/course/ba-hons-fashion-management-marketing",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "BA (Hons) Fashion Management & Marketing",
@@ -480,12 +480,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/course/bmus-hons-music-production-and-sound-engineering",
+    "pageSlug": "/course/bmus-hons-music-production-sound-engineering",
     "locale": "en",
     "pageTitle": "BMUS (Hons) Music Production & Sound Engineering",
     "metaTitle": "BMus (Hons) Music Production & Sound Engineering | LLC",
     "metaDescription": "Study BMUS (Hons) Music Production & Sound Engineering at LLC. Record, mix and master music in professional studios.",
-    "canonicalUrl": "/course/bmus-hons-music-production-and-sound-engineering",
+    "canonicalUrl": "/course/bmus-hons-music-production-sound-engineering",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "BMUS (Hons) Music Production & Sound Engineering",
@@ -740,12 +740,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/course/hnd-construction-management",
+    "pageSlug": "/course/hnd-in-construction-management-for-england-construction-design-and-build-technician",
     "locale": "en",
     "pageTitle": "HND in Construction Management for England (Construction Design and Build Technician)",
     "metaTitle": "HND in Construction Management for England | LLC",
     "metaDescription": "Study HND in Construction Management for England at LLC. Gain hands-on site skills through live projects and expert lectures.",
-    "canonicalUrl": "/course/hnd-construction-management",
+    "canonicalUrl": "/course/hnd-in-construction-management-for-england-construction-design-and-build-technician",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "HND in Construction Management for England (Construction Design and Build Technician)",
@@ -760,12 +760,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/course/hnd-digital-technologies-cyber-security",
+    "pageSlug": "/course/hnd-in-digital-technologies-for-england-cyber-security",
     "locale": "en",
     "pageTitle": "HND in Digital Technologies for England (Cyber Security)",
     "metaTitle": "HND in Digital Technologies for England (Cyber Security) | Best 2-Year",
     "metaDescription": "Apply for the HND in Digital Technologies for England (Cyber Security) at London Language Club. 2-year, hands-on, exam-free diploma. Start Oct, Jan or Jun.",
-    "canonicalUrl": "/course/hnd-digital-technologies-cyber-security",
+    "canonicalUrl": "/course/hnd-in-digital-technologies-for-england-cyber-security",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "HND in Digital Technologies for England (Cyber Security)",
@@ -4280,12 +4280,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/best-uk-universities-for-computer-science-in-2027",
+    "pageSlug": "/best-uk-universities-for-computer-science-in-2027",
     "locale": "en",
     "pageTitle": "Best UK Universities for Computer Science in 2027",
     "metaTitle": "Best UK Universities for Computer Science: Top 10 for 2027",
     "metaDescription": "Best UK universities for computer science, ranked using the Guardian 2026 table, with entry, English test and visa advice for international students.",
-    "canonicalUrl": "/blog/best-uk-universities-for-computer-science-in-2027",
+    "canonicalUrl": "/best-uk-universities-for-computer-science-in-2027",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "Best UK Universities for Computer Science in 2027",
@@ -4300,12 +4300,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/late-university-applications-uk",
+    "pageSlug": "/late-university-applications-uk",
     "locale": "en",
     "pageTitle": "How Long Do UK Universities Take to Respond to Applications?",
     "metaTitle": "Late University Applications UK: 5 Clear Steps and Dates",
     "metaDescription": "Late university applications UK: how long universities take to respond, the key 2027 UCAS dates, and what to do if you apply after January.",
-    "canonicalUrl": "/blog/late-university-applications-uk",
+    "canonicalUrl": "/late-university-applications-uk",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "How Long Do UK Universities Take to Respond to Applications?",
@@ -4320,12 +4320,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/what-happens-if-you-miss-the-ucas-deadline",
+    "pageSlug": "/what-happens-if-you-miss-the-ucas-deadline",
     "locale": "en",
     "pageTitle": "UCAS January Deadline Checklist: What to Finish Before You Submit",
     "metaTitle": "What Happens If You Miss the UCAS Deadline? 7 Steps to Avoid It",
     "metaDescription": "What happens if you miss the UCAS deadline for 2027 entry? Key dates, a 7-step checklist, and your options through late applications, Extra and Clearing.",
-    "canonicalUrl": "/blog/what-happens-if-you-miss-the-ucas-deadline",
+    "canonicalUrl": "/what-happens-if-you-miss-the-ucas-deadline",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "UCAS January Deadline Checklist: What to Finish Before You Submit",
@@ -4340,12 +4340,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/uk-medicine-dentistry-application-guide",
+    "pageSlug": "/uk-medicine-dentistry-application-guide",
     "locale": "en",
     "pageTitle": "Applying for Medicine and Dentistry in the UK: A Complete Guide",
     "metaTitle": "UK Medicine Dentistry Application Guide: Easy 15 October Plan",
     "metaDescription": "A UK medicine dentistry application guide for international students: the 15 October deadline, UCAT, limited places, interviews and English tests.",
-    "canonicalUrl": "/blog/uk-medicine-dentistry-application-guide",
+    "canonicalUrl": "/uk-medicine-dentistry-application-guide",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "Applying for Medicine and Dentistry in the UK: A Complete Guide",
@@ -4360,12 +4360,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/ucas-personal-statement-format",
+    "pageSlug": "/ucas-personal-statement-format",
     "locale": "en",
     "pageTitle": "The New UCAS Personal Statement Format: Three Questions Explained",
     "metaTitle": "UCAS Personal Statement Format: 3 Questions, Solid Advice",
     "metaDescription": "The UCAS personal statement format now has three questions and 4,000 characters. See what each answer should cover and how to split your space.",
-    "canonicalUrl": "/blog/ucas-personal-statement-format",
+    "canonicalUrl": "/ucas-personal-statement-format",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "The New UCAS Personal Statement Format: Three Questions Explained",
@@ -4380,12 +4380,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/oxbridge-application-deadline",
+    "pageSlug": "/oxbridge-application-deadline",
     "locale": "en",
     "pageTitle": "Oxbridge Applications: The 15 October Deadline and What It Demands",
     "metaTitle": "Oxbridge Application Deadline: A Clear 15 October Guide",
     "metaDescription": "The Oxbridge application deadline is 15 October at 18:00 UK time. See the test, transcript and Cambridge form dates international students must hit.",
-    "canonicalUrl": "/blog/oxbridge-application-deadline",
+    "canonicalUrl": "/oxbridge-application-deadline",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "Oxbridge Applications: The 15 October Deadline and What It Demands",
@@ -4400,12 +4400,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/how-many-universities-accept-low-ielts-scores",
+    "pageSlug": "/how-many-universities-accept-low-ielts-scores",
     "locale": "en",
     "pageTitle": "UK Universities That Accept Lower IELTS Scores (and the Conditions)",
     "metaTitle": "How Many Universities Accept Low IELTS Scores? 3 Honest Routes",
     "metaDescription": "How many universities accept low IELTS scores? There",
-    "canonicalUrl": "/blog/how-many-universities-accept-low-ielts-scores",
+    "canonicalUrl": "/how-many-universities-accept-low-ielts-scores",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "UK Universities That Accept Lower IELTS Scores (and the Conditions)",
@@ -4420,12 +4420,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/degree-apprenticeships-uk-explained",
+    "pageSlug": "/degree-apprenticeships-uk-explained",
     "locale": "en",
     "pageTitle": "Degree Apprenticeships in the UK: How They Work and Who Can Apply",
     "metaTitle": "Degree Apprenticeships UK Explained: Honest Guide to Levels 6-7",
     "metaDescription": "Degree apprenticeships UK explained: levels, entry requirements, who can apply and what the right-to-work rules mean for international students.",
-    "canonicalUrl": "/blog/degree-apprenticeships-uk-explained",
+    "canonicalUrl": "/degree-apprenticeships-uk-explained",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "Degree Apprenticeships in the UK: How They Work and Who Can Apply",
@@ -4440,12 +4440,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/studying-law-in-the-uk-routes-requirements-career-outcomes",
+    "pageSlug": "/studying-law-in-the-uk-routes-requirements-career-outcomes",
     "locale": "en",
     "pageTitle": "Studying Law in the UK: Routes, Requirements and Career Outcomes",
     "metaTitle": "Studying Law in the UK: 2 Reliable Routes to Qualify as a Lawyer",
     "metaDescription": "Studying law in the UK: how an LLB works, entry requirements and LNAT, plus the solicitor and barrister routes for international students.",
-    "canonicalUrl": "/blog/studying-law-in-the-uk-routes-requirements-career-outcomes",
+    "canonicalUrl": "/studying-law-in-the-uk-routes-requirements-career-outcomes",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "Studying Law in the UK: Routes, Requirements and Career Outcomes",
@@ -4460,12 +4460,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/uk-undergraduate-entry-requirements-by-country",
+    "pageSlug": "/uk-undergraduate-entry-requirements-by-country",
     "locale": "en",
     "pageTitle": "UK Entry Requirements by Country: How Your Qualifications Convert",
     "metaTitle": "UK Undergraduate Entry Requirements by Country: 6 Honest Examples",
     "metaDescription": "UK undergraduate entry requirements by country: what India, Pakistan, Nigeria, Ghana, Kenya and China students need, and when a foundation year fits.",
-    "canonicalUrl": "/blog/uk-undergraduate-entry-requirements-by-country",
+    "canonicalUrl": "/uk-undergraduate-entry-requirements-by-country",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "UK Entry Requirements by Country: How Your Qualifications Convert",
@@ -4480,12 +4480,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/ucat-preparation-tips",
+    "pageSlug": "/ucat-preparation-tips",
     "locale": "en",
     "pageTitle": "UCAT Preparation: A Realistic Study Plan and Section Strategy",
     "metaTitle": "UCAT Preparation Tips: A Proven, Clear 8-Week Study Plan",
     "metaDescription": "UCAT preparation tips for international applicants: how many weeks to plan, when to start timed practice, and how to approach each section.",
-    "canonicalUrl": "/blog/ucat-preparation-tips",
+    "canonicalUrl": "/ucat-preparation-tips",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "UCAT Preparation: A Realistic Study Plan and Section Strategy",
@@ -4500,12 +4500,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/russell-group-universities",
+    "pageSlug": "/russell-group-universities",
     "locale": "en",
     "pageTitle": "Russell Group Universities: Does It Really Matter?",
     "metaTitle": "Russell Group Universities: Does It Really Matter?",
     "metaDescription": "Discover what Russell Group universities are, explore all 24 members, compare costs and rankings, and decide if membership matters for you.",
-    "canonicalUrl": "/blog/russell-group-universities",
+    "canonicalUrl": "/russell-group-universities",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "Russell Group Universities: Does It Really Matter?",
@@ -4520,12 +4520,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/how-to-start-a-personal-statement",
+    "pageSlug": "/how-to-start-a-personal-statement",
     "locale": "en",
     "pageTitle": "How to Start a Personal Statement: Openings That Actually Work in 2027",
     "metaTitle": "How to Start a Personal Statement: 2027 Guide",
     "metaDescription": "Learn how to start a personal statement in 2027 with practical tips for all three UCAS questions, strong openings, structure and common mistakes.",
-    "canonicalUrl": "/blog/how-to-start-a-personal-statement",
+    "canonicalUrl": "/how-to-start-a-personal-statement",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "How to Start a Personal Statement: Openings That Actually Work in 2027",
@@ -4540,12 +4540,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/uk-university-open-days",
+    "pageSlug": "/uk-university-open-days",
     "locale": "en",
     "pageTitle": "UK University Open Days: How to Get Real Value From a Visit",
     "metaTitle": "UK University Open Days: Complete Student Guide",
     "metaDescription": "Explore UK university open days with this student guide. Learn what to ask, what to see, when to visit and how to prepare.",
-    "canonicalUrl": "/blog/uk-university-open-days",
+    "canonicalUrl": "/uk-university-open-days",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "UK University Open Days: How to Get Real Value From a Visit",
@@ -4560,12 +4560,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/how-to-choose-your-5-ucas-choices",
+    "pageSlug": "/how-to-choose-your-5-ucas-choices",
     "locale": "en",
     "pageTitle": "How to Choose Your 5 UCAS Choices Strategically",
     "metaTitle": "How to Choose Your 5 UCAS Choices Strategically",
     "metaDescription": "Learn how to choose your 5 UCAS choices strategically, balance ambitious and safe options, compare courses and build a stronger UCAS application.",
-    "canonicalUrl": "/blog/how-to-choose-your-5-ucas-choices",
+    "canonicalUrl": "/how-to-choose-your-5-ucas-choices",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "How to Choose Your 5 UCAS Choices Strategically",
@@ -4580,12 +4580,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/londonlanguageclub-co-uk-criminology-and-psychology-degree-uk",
+    "pageSlug": "/londonlanguageclub-co-uk-criminology-and-psychology-degree-uk",
     "locale": "en",
     "pageTitle": "Criminology and Psychology Degree UK: What It Involves and Where It Leads",
     "metaTitle": "Criminology and Psychology Degree UK: Jobs & Courses",
     "metaDescription": "Explore a Criminology and Psychology Degree UK guide covering entry requirements, course duration, career paths, salaries and university options.",
-    "canonicalUrl": "/blog/londonlanguageclub-co-uk-criminology-and-psychology-degree-uk",
+    "canonicalUrl": "/londonlanguageclub-co-uk-criminology-and-psychology-degree-uk",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "Criminology and Psychology Degree UK: What It Involves and Where It Leads",
@@ -4600,12 +4600,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/llb-law-degree-uk",
+    "pageSlug": "/llb-law-degree-uk",
     "locale": "en",
     "pageTitle": "LLB Law Degree UK: The Complete Guide for International Students",
     "metaTitle": "LLB Law Degree UK: Guide for International Students",
     "metaDescription": "Explore the LLB law degree UK for international students. Learn about entry requirements, tuition fees, top universities and career opportunities.",
-    "canonicalUrl": "/blog/llb-law-degree-uk",
+    "canonicalUrl": "/llb-law-degree-uk",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "LLB Law Degree UK: The Complete Guide for International Students",
@@ -4620,12 +4620,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/ucas-clearing-2026-guide",
+    "pageSlug": "/ucas-clearing-2026-guide",
     "locale": "en",
     "pageTitle": "UCAS Clearing 2026: Everything You Need to Know to Get a Place",
     "metaTitle": "UCAS Clearing 2026: Complete Guide to Find a Place Fast",
     "metaDescription": "Learn how UCAS Clearing 2026 works, key dates, eligibility, application steps, international student advice, and tips for finding a UK university place.",
-    "canonicalUrl": "/blog/ucas-clearing-2026-guide",
+    "canonicalUrl": "/ucas-clearing-2026-guide",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "UCAS Clearing 2026: Everything You Need to Know to Get a Place",
@@ -4640,12 +4640,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/uk-postgraduate-study-application-guide",
+    "pageSlug": "/uk-postgraduate-study-application-guide",
     "locale": "en",
     "pageTitle": "UK Postgraduate Study Application Guide: How to Apply for a Master’s Degree in 2026",
     "metaTitle": "UK Postgraduate Study Application Guide 2026",
     "metaDescription": "UK postgraduate study application guide for 2026: learn Master",
-    "canonicalUrl": "/blog/uk-postgraduate-study-application-guide",
+    "canonicalUrl": "/uk-postgraduate-study-application-guide",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "UK Postgraduate Study Application Guide: How to Apply for a Master’s Degree in 2026",
@@ -4660,12 +4660,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/best-uk-universities-for-graphic-design",
+    "pageSlug": "/best-uk-universities-for-graphic-design",
     "locale": "en",
     "pageTitle": "Best UK Universities for Graphic Design: Ranked & Compared",
     "metaTitle": "Best UK Universities for Graphic Design in 2026",
     "metaDescription": "Explore the best UK universities for graphic design in 2026, including rankings, courses, portfolios, entry requirements and career opportunities.",
-    "canonicalUrl": "/blog/best-uk-universities-for-graphic-design",
+    "canonicalUrl": "/best-uk-universities-for-graphic-design",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "Best UK Universities for Graphic Design: Ranked & Compared",
@@ -4680,12 +4680,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/medical-foundation-programme-uk",
+    "pageSlug": "/medical-foundation-programme-uk",
     "locale": "en",
     "pageTitle": "Medical Foundation Programme UK: Your Complete Pathway Guide",
     "metaTitle": "Medical Foundation Programme UK: Complete Guide",
     "metaDescription": "Explore the Medical Foundation Programme UK, entry requirements, curriculum, progression routes and UKFPO differences for international students.",
-    "canonicalUrl": "/blog/medical-foundation-programme-uk",
+    "canonicalUrl": "/medical-foundation-programme-uk",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "Medical Foundation Programme UK: Your Complete Pathway Guide",
@@ -4700,12 +4700,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/part-time-jobs-for-international-students-in-the-uk",
+    "pageSlug": "/part-time-jobs-for-international-students-in-the-uk",
     "locale": "en",
     "pageTitle": "Part-Time Jobs for UK International Students: The Complete Guide for 2026",
     "metaTitle": "part-time jobs for international students in the UK: 6 Best Tips",
     "metaDescription": "Part-Time Jobs for International Students in the UK: visa rules, pay rates & top roles. Get free guidance from London Language Club today.",
-    "canonicalUrl": "/blog/part-time-jobs-for-international-students-in-the-uk",
+    "canonicalUrl": "/part-time-jobs-for-international-students-in-the-uk",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "Part-Time Jobs for UK International Students: The Complete Guide for 2026",
@@ -4720,12 +4720,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/ielts-vs-pte-for-uk-universities",
+    "pageSlug": "/ielts-vs-pte-for-uk-universities",
     "locale": "en",
     "pageTitle": "IELTS vs PTE for UK Universities: Which English Test Should You Choose?",
     "metaTitle": "IELTS vs PTE for UK Universities: Best 2026 Comparison",
     "metaDescription": "IELTS vs PTE for UK Universities compared: scores, fees & visa rules. Get free expert guidance from London Language Club today.",
-    "canonicalUrl": "/blog/ielts-vs-pte-for-uk-universities",
+    "canonicalUrl": "/ielts-vs-pte-for-uk-universities",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "IELTS vs PTE for UK Universities: Which English Test Should You Choose?",
@@ -4740,12 +4740,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/uk-university-scholarship-applications-2026",
+    "pageSlug": "/uk-university-scholarship-applications-2026",
     "locale": "en",
     "pageTitle": "UK University Scholarship Applications 2026: The Complete Guide to Funding Your Degree",
     "metaTitle": "UK University Scholarship Applications 2026: 7 Best Tips",
     "metaDescription": "UK University Scholarship Applications 2026 made simple: deadlines, eligibility & top tips. Avoid mistakes, get advice from London Language Club.",
-    "canonicalUrl": "/blog/uk-university-scholarship-applications-2026",
+    "canonicalUrl": "/uk-university-scholarship-applications-2026",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "UK University Scholarship Applications 2026: The Complete Guide to Funding Your Degree",
@@ -4760,12 +4760,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/ucas-results-day-2026",
+    "pageSlug": "/ucas-results-day-2026",
     "locale": "en",
     "pageTitle": "UCAS Results Day 2026: Key Times, Hub Updates & Clearing",
     "metaTitle": "UCAS Results Day 2026: 5 Key Tips to Stay Calm",
     "metaDescription": "UCAS Results Day 2026: dates, Hub statuses & Clearing explained simply. Avoid stress, get expert support from London Language Club.",
-    "canonicalUrl": "/blog/ucas-results-day-2026",
+    "canonicalUrl": "/ucas-results-day-2026",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "UCAS Results Day 2026: Key Times, Hub Updates & Clearing",
@@ -4780,12 +4780,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/study-in-the-uk-without-ielts",
+    "pageSlug": "/study-in-the-uk-without-ielts",
     "locale": "en",
     "pageTitle": "Study in the UK Without IELTS: A Complete 2026 Guide",
     "metaTitle": "Study in the UK Without IELTS: 5 Simple Options (2026)",
     "metaDescription": "Study in the UK Without IELTS made simple: MOI certificates, alternative tests & foundation routes. Get expert guidance from London Language Club.",
-    "canonicalUrl": "/blog/study-in-the-uk-without-ielts",
+    "canonicalUrl": "/study-in-the-uk-without-ielts",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "Study in the UK Without IELTS: A Complete 2026 Guide",
@@ -4800,12 +4800,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/ucas-application-deadlines-2026-2027",
+    "pageSlug": "/ucas-application-deadlines-2026-2027",
     "locale": "en",
     "pageTitle": "UCAS Application Deadlines 2026/2027: Don’t Miss These Key Dates!",
     "metaTitle": "UCAS Application Deadlines 2026/2027: Don't Miss These Dates",
     "metaDescription": "UCAS application deadlines 2026/2027: essential dates for Oxford, Cambridge, medicine and undergrad courses. Avoid missing out, start planning today.",
-    "canonicalUrl": "/blog/ucas-application-deadlines-2026-2027",
+    "canonicalUrl": "/ucas-application-deadlines-2026-2027",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "UCAS Application Deadlines 2026/2027: Don’t Miss These Key Dates!",
@@ -4820,12 +4820,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/uk-study-visa-processing-time-2026",
+    "pageSlug": "/uk-study-visa-processing-time-2026",
     "locale": "en",
     "pageTitle": "UK Study Visa Processing Time 2026: How Long Does It Take?",
     "metaTitle": "UK Study Visa Processing Time 2026 | Complete Guide",
     "metaDescription": "UK Study Visa Processing Time 2026 explained. Learn UK student visa timelines, processing delays, documents, UKVI updates, and priority services.",
-    "canonicalUrl": "/blog/uk-study-visa-processing-time-2026",
+    "canonicalUrl": "/uk-study-visa-processing-time-2026",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "UK Study Visa Processing Time 2026: How Long Does It Take?",
@@ -4840,12 +4840,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/free-university-application-help-uk",
+    "pageSlug": "/free-university-application-help-uk",
     "locale": "en",
     "pageTitle": "Free University Application Help UK: A Step-by-Step Student Guide",
     "metaTitle": "Free University Application Help UK | Complete Guide 2027",
     "metaDescription": "Free University Application Help UK: Learn how to get UCAS support, personal statement guidance, admissions advice, and application help.",
-    "canonicalUrl": "/blog/free-university-application-help-uk",
+    "canonicalUrl": "/free-university-application-help-uk",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "Free University Application Help UK: A Step-by-Step Student Guide",
@@ -4860,12 +4860,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/uk-university-application-guide-2026",
+    "pageSlug": "/uk-university-application-guide-2026",
     "locale": "en",
     "pageTitle": "UK University Application Guide for International Students (2026)",
     "metaTitle": "UK University Application Guide for 2026",
     "metaDescription": "Plan your UK university application for 2026 with this guide for international students covering UCAS, documents, offers, CAS, visas, and arrival.",
-    "canonicalUrl": "/blog/uk-university-application-guide-2026",
+    "canonicalUrl": "/uk-university-application-guide-2026",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "UK University Application Guide for International Students (2026)",
@@ -4880,12 +4880,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/ielts-score-requirements-uk-universities-2026",
+    "pageSlug": "/ielts-score-requirements-uk-universities-2026",
     "locale": "en",
     "pageTitle": "IELTS Score Requirements for UK Universities 2026: Complete Guide from London Experts",
     "metaTitle": "IELTS Score Requirements UK Universities 2026",
     "metaDescription": "IELTS Score Requirements UK Universities 2026: Learn minimum band scores, visa requirements, top university criteria, and scholarship tips from London experts.",
-    "canonicalUrl": "/blog/ielts-score-requirements-uk-universities-2026",
+    "canonicalUrl": "/ielts-score-requirements-uk-universities-2026",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "IELTS Score Requirements for UK Universities 2026: Complete Guide from London Experts",
@@ -4900,12 +4900,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/uk-student-visa-documents-checklist",
+    "pageSlug": "/uk-student-visa-documents-checklist",
     "locale": "en",
     "pageTitle": "UK Student Visa Checklist: What You Need Now",
     "metaTitle": "UK Student Visa Documents Checklist Guide 2026",
     "metaDescription": "UK student visa documents checklist for international students. Learn the required documents, CAS, financial proof, and UKVI requirements.",
-    "canonicalUrl": "/blog/uk-student-visa-documents-checklist",
+    "canonicalUrl": "/uk-student-visa-documents-checklist",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "UK Student Visa Checklist: What You Need Now",
@@ -4920,12 +4920,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/uk-foundation-year-entry-requirements",
+    "pageSlug": "/uk-foundation-year-entry-requirements",
     "locale": "en",
     "pageTitle": "UK Foundation Year Requirements: What You Actually Need",
     "metaTitle": "UK Foundation Year Entry Requirements: Complete Guide for International Students",
     "metaDescription": "Learn UK foundation year entry requirements, IELTS scores, academic qualifications, documents, and application tips for international students.",
-    "canonicalUrl": "/blog/uk-foundation-year-entry-requirements",
+    "canonicalUrl": "/uk-foundation-year-entry-requirements",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "UK Foundation Year Requirements: What You Actually Need",
@@ -4940,12 +4940,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/how-to-reapply-after-rejection-university",
+    "pageSlug": "/how-to-reapply-after-rejection-university",
     "locale": "en",
     "pageTitle": "The Comeback Strategy: How to Get Accepted After a Rejection",
     "metaTitle": "How to Reapply After Rejection University: 4 Proven Steps",
     "metaDescription": "Learn how to reapply after rejection university decisions with proven strategies to improve your application and increase admission success.",
-    "canonicalUrl": "/blog/how-to-reapply-after-rejection-university",
+    "canonicalUrl": "/how-to-reapply-after-rejection-university",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "The Comeback Strategy: How to Get Accepted After a Rejection",
@@ -4960,12 +4960,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/computer-science-major-application-tips",
+    "pageSlug": "/computer-science-major-application-tips",
     "locale": "en",
     "pageTitle": "Applying to Computer Science: A Winning Admissions Strategy",
     "metaTitle": "7 Computer Science Major Application Tips to Get Into Top UK Universities",
     "metaDescription": "Discover 7 computer science major application tips to strengthen your UCAS application, impress admissions tutors, and boost your chances.",
-    "canonicalUrl": "/blog/computer-science-major-application-tips",
+    "canonicalUrl": "/computer-science-major-application-tips",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "Applying to Computer Science: A Winning Admissions Strategy",
@@ -4980,12 +4980,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/gap-year-before-college-benefits",
+    "pageSlug": "/gap-year-before-college-benefits",
     "locale": "en",
     "pageTitle": "Why a Gap Year Before College Could Be Your Best Investment",
     "metaTitle": "Gap Year Before College Benefits: 7 Reasons It Can Shape Your Future",
     "metaDescription": "Discover the top gap year before college benefits, from building confidence and work experience to improving English and career readiness.",
-    "canonicalUrl": "/blog/gap-year-before-college-benefits",
+    "canonicalUrl": "/gap-year-before-college-benefits",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "Why a Gap Year Before College Could Be Your Best Investment",
@@ -5000,12 +5000,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/business-school-undergraduate-admissions",
+    "pageSlug": "/business-school-undergraduate-admissions",
     "locale": "en",
     "pageTitle": "How to Get Into Top Undergraduate Business Schools: The Ultimate Guide",
     "metaTitle": "Business School Undergraduate Admissions: Complete UK Guide 2026",
     "metaDescription": "Learn how to succeed in business school undergraduate admissions with expert tips on UCAS, IELTS, personal statements, interviews, and more.",
-    "canonicalUrl": "/blog/business-school-undergraduate-admissions",
+    "canonicalUrl": "/business-school-undergraduate-admissions",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "How to Get Into Top Undergraduate Business Schools: The Ultimate Guide",
@@ -5020,12 +5020,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/community-college-to-university-transfer-tips",
+    "pageSlug": "/community-college-to-university-transfer-tips",
     "locale": "en",
     "pageTitle": "9 Secrets to a Successful Community College to University Transfer",
     "metaTitle": "9 Community College to University Transfer Tips for Success",
     "metaDescription": "Discover proven community college to university transfer tips. Learn credit transfers, GPA strategies, applications, and university success.",
-    "canonicalUrl": "/blog/community-college-to-university-transfer-tips",
+    "canonicalUrl": "/community-college-to-university-transfer-tips",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "9 Secrets to a Successful Community College to University Transfer",
@@ -5040,12 +5040,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/honours-college-application-process",
+    "pageSlug": "/honours-college-application-process",
     "locale": "en",
     "pageTitle": "The Global Student’s Blueprint: How to Ace Your Honours College Application",
     "metaTitle": "Honours College Application Process for International Students",
     "metaDescription": "Learn the honours college application process for international students with expert tips on essays, interviews, scholarships, and admission success.",
-    "canonicalUrl": "/blog/honours-college-application-process",
+    "canonicalUrl": "/honours-college-application-process",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "The Global Student’s Blueprint: How to Ace Your Honours College Application",
@@ -5060,12 +5060,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/legacy-admissions-changes-in-2026",
+    "pageSlug": "/legacy-admissions-changes-in-2026",
     "locale": "en",
     "pageTitle": "Legacy Admissions Changes in 2026: Is the “Advantage” Finally Disappearing?",
     "metaTitle": "Legacy Admissions Changes in 2026: What to Know",
     "metaDescription": "Explore legacy admissions changes in 2026, university policy reforms, fairness debates, and what students should focus on instead.",
-    "canonicalUrl": "/blog/legacy-admissions-changes-in-2026",
+    "canonicalUrl": "/legacy-admissions-changes-in-2026",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "Legacy Admissions Changes in 2026: Is the “Advantage” Finally Disappearing?",
@@ -5080,12 +5080,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/athletic-recruitment-college-admissions",
+    "pageSlug": "/athletic-recruitment-college-admissions",
     "locale": "en",
     "pageTitle": "How Athletic Recruitment Works for International Students",
     "metaTitle": "Athletic Recruitment College Admissions Guide 2026",
     "metaDescription": "Learn how athletic recruitment college admissions work, including NCAA eligibility, scholarships, coach outreach, and timelines",
-    "canonicalUrl": "/blog/athletic-recruitment-college-admissions",
+    "canonicalUrl": "/athletic-recruitment-college-admissions",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "How Athletic Recruitment Works for International Students",
@@ -5100,12 +5100,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/best-value-colleges-admissions-2026",
+    "pageSlug": "/best-value-colleges-admissions-2026",
     "locale": "en",
     "pageTitle": "Best Value Colleges Admissions 2026 List: Where Elite Education Meets Affordability",
     "metaTitle": "Best Value Colleges Admissions 2026 Guide | LLC",
     "metaDescription": "Best Value Colleges Admissions 2026 guide. Compare affordable universities, scholarships, ROI, tuition costs, and career opportunities.",
-    "canonicalUrl": "/blog/best-value-colleges-admissions-2026",
+    "canonicalUrl": "/best-value-colleges-admissions-2026",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "Best Value Colleges Admissions 2026 List: Where Elite Education Meets Affordability",
@@ -5120,12 +5120,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/first-generation-college-student-tips",
+    "pageSlug": "/first-generation-college-student-tips",
     "locale": "en",
     "pageTitle": "21 Essential First-Generation College Student Tips for Success",
     "metaTitle": "First-Generation College Student Tips | London LLC",
     "metaDescription": "Discover first-generation college student tips, scholarships, study strategies, and expert admissions support from London Language Club.",
-    "canonicalUrl": "/blog/first-generation-college-student-tips",
+    "canonicalUrl": "/first-generation-college-student-tips",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "21 Essential First-Generation College Student Tips for Success",
@@ -5140,12 +5140,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/future-of-computing-uk",
+    "pageSlug": "/future-of-computing-uk",
     "locale": "en",
     "pageTitle": "5 Core Trends Shaping the Future of Computing UK for Careers",
     "metaTitle": "5 Core Trends Best Shaping the Future of Computing UK",
     "metaDescription": "Discover the future of computing UK career trends. Learn how AI, cloud computing, and cybersecurity are shaping the job market for students in 2026.",
-    "canonicalUrl": "/blog/future-of-computing-uk",
+    "canonicalUrl": "/future-of-computing-uk",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "5 Core Trends Shaping the Future of Computing UK for Careers",
@@ -5160,12 +5160,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/university-application-timeline-2026",
+    "pageSlug": "/university-application-timeline-2026",
     "locale": "en",
     "pageTitle": "University Application Timeline 2026:  Step-by-Step Guide for International Students | London Language Club",
     "metaTitle": "Ultimate University Application Timeline 2026 for UK Success",
     "metaDescription": "Follow the university application timeline 2026 for UK study. Learn key deadlines, documents, UCAS steps, and expert tips for success.",
-    "canonicalUrl": "/blog/university-application-timeline-2026",
+    "canonicalUrl": "/university-application-timeline-2026",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "University Application Timeline 2026:  Step-by-Step Guide for International Students | London Language Club",
@@ -5180,12 +5180,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/common-college-application-mistakes-2026",
+    "pageSlug": "/common-college-application-mistakes-2026",
     "locale": "en",
     "pageTitle": "Common College Application Mistakes 2026: What Students Must Avoid for UK University Application",
     "metaTitle": "Common College Application Mistakes 2026 to Avoid",
     "metaDescription": "Common college application mistakes 2026 can lower your chances. Learn how to avoid errors and improve your UK university application success.",
-    "canonicalUrl": "/blog/common-college-application-mistakes-2026",
+    "canonicalUrl": "/common-college-application-mistakes-2026",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "Common College Application Mistakes 2026: What Students Must Avoid for UK University Application",
@@ -5200,12 +5200,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/uk-intake-january-vs-september-2026-guide",
+    "pageSlug": "/uk-intake-january-vs-september-2026-guide",
     "locale": "en",
     "pageTitle": "Complete UK Study Intake Guide January vs September 2026 Secrets",
     "metaTitle": "UK Study Intake Guide January vs September 2026 Secrets",
     "metaDescription": "Confused about deadlines? Read our ultimate UK Study Intake Guide January vs September 2026 to unlock top scholarships and step-by-step visa secrets.",
-    "canonicalUrl": "/blog/uk-intake-january-vs-september-2026-guide",
+    "canonicalUrl": "/uk-intake-january-vs-september-2026-guide",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "Complete UK Study Intake Guide January vs September 2026 Secrets",
@@ -5220,12 +5220,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/college-admissions-requirements-2026-uk",
+    "pageSlug": "/college-admissions-requirements-2026-uk",
     "locale": "en",
     "pageTitle": "College Admissions Requirements 2026: The Essential Guide to UK University Entry Requirements.",
     "metaTitle": "College Admissions Requirements 2026 UK Guide",
     "metaDescription": "Learn college admissions requirements 2026 for UK universities: UCAS, IELTS, documents, deadlines, and expert tips for students.",
-    "canonicalUrl": "/blog/college-admissions-requirements-2026-uk",
+    "canonicalUrl": "/college-admissions-requirements-2026-uk",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "College Admissions Requirements 2026: The Essential Guide to UK University Entry Requirements.",
@@ -5240,12 +5240,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/benefits-of-early-decision-college-applications",
+    "pageSlug": "/benefits-of-early-decision-college-applications",
     "locale": "en",
     "pageTitle": "11 Proven Benefits of Early Decision College Applications for Higher Acceptance Rates in 2026",
     "metaTitle": "Benefits of Early Decision College Applications 2026",
     "metaDescription": "Discover the benefits of early decision college applications, including higher acceptance rates, faster results, and less stress in 2026.",
-    "canonicalUrl": "/blog/benefits-of-early-decision-college-applications",
+    "canonicalUrl": "/benefits-of-early-decision-college-applications",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "11 Proven Benefits of Early Decision College Applications for Higher Acceptance Rates in 2026",
@@ -5260,12 +5260,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/join-university-after-high-school-uk",
+    "pageSlug": "/join-university-after-high-school-uk",
     "locale": "en",
     "pageTitle": "10 Proven Steps to Join a University After High School (UK Guide)",
     "metaTitle": "Join University After High School UK: 10 Easy Steps",
     "metaDescription": "Join university after high school UK with this 10-step guide. Learn UCAS, IELTS, visa process and tips for international students.",
-    "canonicalUrl": "/blog/join-university-after-high-school-uk",
+    "canonicalUrl": "/join-university-after-high-school-uk",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "10 Proven Steps to Join a University After High School (UK Guide)",
@@ -5280,12 +5280,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/college-application-preparation-2026",
+    "pageSlug": "/college-application-preparation-2026",
     "locale": "en",
     "pageTitle": "Master Your College Application Preparation 2026 – Complete UK Guide",
     "metaTitle": "College Application Preparation 2026: 7 Best Steps",
     "metaDescription": "College Application Preparation 2026 made simple: deadlines, requirements & free support. Get expert guidance from London Language Club today.",
-    "canonicalUrl": "/blog/college-application-preparation-2026",
+    "canonicalUrl": "/college-application-preparation-2026",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "Master Your College Application Preparation 2026 – Complete UK Guide",
@@ -5300,12 +5300,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/early-action-deadlines-2027-universities",
+    "pageSlug": "/early-action-deadlines-2027-universities",
     "locale": "en",
     "pageTitle": "Don’t Miss These Early Action Deadlines for 2027",
     "metaTitle": "Early Action Deadlines 2027 Universities Guide",
     "metaDescription": "Learn early action deadlines 2027 universities set for US & UK entry, including UCAS dates, scholarships, and timelines.",
-    "canonicalUrl": "/blog/early-action-deadlines-2027-universities",
+    "canonicalUrl": "/early-action-deadlines-2027-universities",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "Don’t Miss These Early Action Deadlines for 2027",
@@ -5320,12 +5320,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/early-decision-vs-early-action",
+    "pageSlug": "/early-decision-vs-early-action",
     "locale": "en",
     "pageTitle": "Early Decision vs Early Action 2026: Simple Guide for Students Applying Abroad",
     "metaTitle": "Early Decision vs Early Action: Key Differences",
     "metaDescription": "Learn the difference between Early Decision vs Early Action, deadlines, benefits, and which university application option suits you best.",
-    "canonicalUrl": "/blog/early-decision-vs-early-action",
+    "canonicalUrl": "/early-decision-vs-early-action",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "Early Decision vs Early Action 2026: Simple Guide for Students Applying Abroad",
@@ -5340,12 +5340,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/globalisation-in-modern-business",
+    "pageSlug": "/globalisation-in-modern-business",
     "locale": "en",
     "pageTitle": "7 Powerful Ways Globalisation in Modern Business Creates Careers for UK Students",
     "metaTitle": "7 Powerful Ways Globalisation in Modern Business Works",
     "metaDescription": "Discover how globalisation in modern business creates career opportunities for UK students, from market expansion to cross-cultural skills and global jobs.",
-    "canonicalUrl": "/blog/globalisation-in-modern-business",
+    "canonicalUrl": "/globalisation-in-modern-business",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "7 Powerful Ways Globalisation in Modern Business Creates Careers for UK Students",
@@ -5360,12 +5360,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/mature-student-personal-statement",
+    "pageSlug": "/mature-student-personal-statement",
     "locale": "en",
     "pageTitle": "How to Write a Mature Student Personal Statement That Gets Accepted",
     "metaTitle": "Mature Student Personal Statement Guide UK 2026",
     "metaDescription": "Learn how to write a mature student personal statement with expert tips, examples, and UCAS advice to improve acceptance chances.",
-    "canonicalUrl": "/blog/mature-student-personal-statement",
+    "canonicalUrl": "/mature-student-personal-statement",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "How to Write a Mature Student Personal Statement That Gets Accepted",
@@ -5380,12 +5380,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/ucas-personal-statement",
+    "pageSlug": "/ucas-personal-statement",
     "locale": "en",
     "pageTitle": "UCAS Personal Statement Examples for Mature Students (2026)",
     "metaTitle": "UCAS Personal Statement Examples for Mature Students",
     "metaDescription": "UCAS personal statement examples for mature students with writing tips, structure advice, and 2026 university application guidance.",
-    "canonicalUrl": "/blog/ucas-personal-statement",
+    "canonicalUrl": "/ucas-personal-statement",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "UCAS Personal Statement Examples for Mature Students (2026)",
@@ -5400,12 +5400,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/college-application-deadlines-2026-uk",
+    "pageSlug": "/college-application-deadlines-2026-uk",
     "locale": "en",
     "pageTitle": "College Application Deadlines 2026: A Complete Guide for International Students",
     "metaTitle": "College Application Deadlines 2026 | UK International Guide",
     "metaDescription": "Plan ahead with key college application deadlines 2026 for UK universities. Step-by-step guide covering UCAS, documents, English tests, and expert tips.",
-    "canonicalUrl": "/blog/college-application-deadlines-2026-uk",
+    "canonicalUrl": "/college-application-deadlines-2026-uk",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "College Application Deadlines 2026: A Complete Guide for International Students",
@@ -5420,12 +5420,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/college-admissions-checklist-2026",
+    "pageSlug": "/college-admissions-checklist-2026",
     "locale": "en",
     "pageTitle": "The Ultimate College Admissions Checklist for 2026: Month-by-Month Guide to Get Accepted",
     "metaTitle": "College Admissions Checklist 2026 | Month-by-Month Guide",
     "metaDescription": "Follow our College Admissions Checklist for 2026 with month-by-month guidance on essays, deadlines, financial aid, interviews, and applications.",
-    "canonicalUrl": "/blog/college-admissions-checklist-2026",
+    "canonicalUrl": "/college-admissions-checklist-2026",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "The Ultimate College Admissions Checklist for 2026: Month-by-Month Guide to Get Accepted",
@@ -5440,12 +5440,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/how-to-get-accepted-to-university",
+    "pageSlug": "/how-to-get-accepted-to-university",
     "locale": "en",
     "pageTitle": "How to Get Accepted to University in 2026: The Complete Step-by-Step Guide for Students",
     "metaTitle": "How to Get Accepted to University: 7 Proven Tips (2026)",
     "metaDescription": "Learn how to get accepted to university in 2026 with expert tips on GPA, SAT scores, essays, and deadlines. Start your application the right way today.",
-    "canonicalUrl": "/blog/how-to-get-accepted-to-university",
+    "canonicalUrl": "/how-to-get-accepted-to-university",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "How to Get Accepted to University in 2026: The Complete Step-by-Step Guide for Students",
@@ -5460,12 +5460,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/student-life-in-london-for-international-students",
+    "pageSlug": "/student-life-in-london-for-international-students",
     "locale": "en",
     "pageTitle": "Student Life in London for International Students: The Complete 2026 Guide",
     "metaTitle": "Student Life in London for International Students (2026 Guide)",
     "metaDescription": "Discover student life in London for international students. Learn about costs, accommodation, part-time jobs, safety, culture, and career opportunities.",
-    "canonicalUrl": "/blog/student-life-in-london-for-international-students",
+    "canonicalUrl": "/student-life-in-london-for-international-students",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "Student Life in London for International Students: The Complete 2026 Guide",
@@ -5480,12 +5480,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/how-to-apply-to-college-in-2026",
+    "pageSlug": "/how-to-apply-to-college-in-2026",
     "locale": "en",
     "pageTitle": "How to Apply to College 2026: A Complete Guide for International Students",
     "metaTitle": "How to Apply to College in 2026: 6 Steps Made Simple",
     "metaDescription": "How to Apply to College in 2026 made simple: courses, entry requirements, documents & interviews. Avoid mistakes with help from London Language Club.",
-    "canonicalUrl": "/blog/how-to-apply-to-college-in-2026",
+    "canonicalUrl": "/how-to-apply-to-college-in-2026",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "How to Apply to College 2026: A Complete Guide for International Students",
@@ -5500,12 +5500,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/employability-skills-2026-graduates",
+    "pageSlug": "/employability-skills-2026-graduates",
     "locale": "en",
     "pageTitle": "What Employers Want in 2026: Skills Every Graduate Should Develop for UK Job Success",
     "metaTitle": "What Employers Want in 2026: Skills Every Graduate Should Develop for UK Job Success - LLC",
     "metaDescription": "Employers in the UK look to 2026 They value skills above what you can add onto a degree. Graduates who learn how to harness AI tools, solve real problems and",
-    "canonicalUrl": "/blog/employability-skills-2026-graduates",
+    "canonicalUrl": "/employability-skills-2026-graduates",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "What Employers Want in 2026: Skills Every Graduate Should Develop for UK Job Success",
@@ -5520,12 +5520,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/cbt-vs-person-centred-therapy",
+    "pageSlug": "/cbt-vs-person-centred-therapy",
     "locale": "en",
     "pageTitle": "CBT vs Person-Centred Therapy: Understanding Two Core Approaches in Modern Counselling",
     "metaTitle": "CBT vs Person-Centred Therapy: 7 Powerful Differences",
     "metaDescription": "CBT vs person-centred therapy: discover how each approach works, their key differences, and which one fits your counselling career path.",
-    "canonicalUrl": "/blog/cbt-vs-person-centred-therapy",
+    "canonicalUrl": "/cbt-vs-person-centred-therapy",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "CBT vs Person-Centred Therapy: Understanding Two Core Approaches in Modern Counselling",
@@ -5540,12 +5540,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/top-20-universities-in-london-2026-guide",
+    "pageSlug": "/top-20-universities-in-london-2026-guide",
     "locale": "en",
     "pageTitle": "Top 20 Universities in London (2026 Guide for International Students)",
     "metaTitle": "Top 20 Universities in London (2026 Guide for International Students) - LLC",
     "metaDescription": "Planning to study in London? See the top 20 universities in London for 2026, including rankings, popular courses, and student insights.",
-    "canonicalUrl": "/blog/top-20-universities-in-london-2026-guide",
+    "canonicalUrl": "/top-20-universities-in-london-2026-guide",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "Top 20 Universities in London (2026 Guide for International Students)",
@@ -5560,12 +5560,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/international-accounting-standards",
+    "pageSlug": "/international-accounting-standards",
     "locale": "en",
     "pageTitle": "A Beginner’s Guide to International Accounting Standards",
     "metaTitle": "International Accounting Standards (IFRS) Guide",
     "metaDescription": "Learn International Accounting Standards (IFRS), why they matter, how global financial reporting works, and why accounting students must understand them.",
-    "canonicalUrl": "/blog/international-accounting-standards",
+    "canonicalUrl": "/international-accounting-standards",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "A Beginner’s Guide to International Accounting Standards",
@@ -5580,12 +5580,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/study-higher-education-in-london",
+    "pageSlug": "/study-higher-education-in-london",
     "locale": "en",
     "pageTitle": "Reasons Why London Is the Best Place to Study Higher Education",
     "metaTitle": "Study Higher Education in London | Courses & 2026 Guide",
     "metaDescription": "Planning to study higher education in London? Discover universities, tuition costs, scholarships, and student visa tips for 2026 intake.",
-    "canonicalUrl": "/blog/study-higher-education-in-london",
+    "canonicalUrl": "/study-higher-education-in-london",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "Reasons Why London Is the Best Place to Study Higher Education",
@@ -5600,12 +5600,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/ai-in-modern-project-management",
+    "pageSlug": "/ai-in-modern-project-management",
     "locale": "en",
     "pageTitle": "AI in Modern Project Management: Impact and Digital Transformation",
     "metaTitle": "AI in Modern Project Management: Benefits & Use Cases (2026)",
     "metaDescription": "Explore how AI in modern project management improves planning, risk prediction, automation, and team productivity. Tools, trends, and real-world use cases.",
-    "canonicalUrl": "/blog/ai-in-modern-project-management",
+    "canonicalUrl": "/ai-in-modern-project-management",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "AI in Modern Project Management: Impact and Digital Transformation",
@@ -5620,12 +5620,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/msc-in-project-management-uk",
+    "pageSlug": "/msc-in-project-management-uk",
     "locale": "en",
     "pageTitle": "MSc in Project Management in the UK: Why It Could Shape Your Future",
     "metaTitle": "7 Powerful Reasons to Study MSc in Project Management in the UK",
     "metaDescription": "Discover 7 powerful benefits of an MSc in Project Management in the UK and how it boosts career growth, global opportunities and earning potential.",
-    "canonicalUrl": "/blog/msc-in-project-management-uk",
+    "canonicalUrl": "/msc-in-project-management-uk",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "MSc in Project Management in the UK: Why It Could Shape Your Future",
@@ -5640,12 +5640,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/psychology-theories-in-counselling",
+    "pageSlug": "/psychology-theories-in-counselling",
     "locale": "en",
     "pageTitle": "How Psychology Theories Actually Show Up in Real Counselling",
     "metaTitle": "Powerful Psychology Theories That Transform Counselling",
     "metaDescription": "Discover how psychology theories transform real counselling practice, ethics, and student training in the UK.",
-    "canonicalUrl": "/blog/psychology-theories-in-counselling",
+    "canonicalUrl": "/psychology-theories-in-counselling",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "How Psychology Theories Actually Show Up in Real Counselling",
@@ -5660,12 +5660,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/mental-health-social-media-adolescents",
+    "pageSlug": "/mental-health-social-media-adolescents",
     "locale": "en",
     "pageTitle": "The Impact of Social Media on Adolescent Mental Health: What Students and Families Need to Know",
     "metaTitle": "Severe Mental Health Effects of Social Media on Adolescents",
     "metaDescription": "Explore how social media affects adolescent mental health, including risks, benefits, and practical guidance for students and families.",
-    "canonicalUrl": "/blog/mental-health-social-media-adolescents",
+    "canonicalUrl": "/mental-health-social-media-adolescents",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "The Impact of Social Media on Adolescent Mental Health: What Students and Families Need to Know",
@@ -5680,12 +5680,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/core-counselling-skills-to-build-trust",
+    "pageSlug": "/core-counselling-skills-to-build-trust",
     "locale": "en",
     "pageTitle": "How to Develop Core Counselling Skills and Techniques",
     "metaTitle": "Core Counselling Skills to Build Trust & Growth",
     "metaDescription": "Develop core counselling skills to enhance empathy, trust, and communication. Strengthen your professional impact and personal relationships today.",
-    "canonicalUrl": "/blog/core-counselling-skills-to-build-trust",
+    "canonicalUrl": "/core-counselling-skills-to-build-trust",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "How to Develop Core Counselling Skills and Techniques",
@@ -5700,12 +5700,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/employee-motivation-productivity",
+    "pageSlug": "/employee-motivation-productivity",
     "locale": "en",
     "pageTitle": "Measuring What Matters: How Organisations Assess Employee Motivation and Productivity",
     "metaTitle": "Measure Employee Motivation and Boost Productivity",
     "metaDescription": "A complete guide on assessing employee motivation and productivity to boost engagement and performance.",
-    "canonicalUrl": "/blog/employee-motivation-productivity",
+    "canonicalUrl": "/employee-motivation-productivity",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "Measuring What Matters: How Organisations Assess Employee Motivation and Productivity",
@@ -5720,12 +5720,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/organisational-culture-explained",
+    "pageSlug": "/organisational-culture-explained",
     "locale": "en",
     "pageTitle": "The Real Reason Employees Stay or Leave: Organisational Culture Explained",
     "metaTitle": "Organisational Culture: Proven Ways to Retain Employees",
     "metaDescription": "Explore why organisational culture matters for job satisfaction, retention, and long-term success in the UK workplace.",
-    "canonicalUrl": "/blog/organisational-culture-explained",
+    "canonicalUrl": "/organisational-culture-explained",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "The Real Reason Employees Stay or Leave: Organisational Culture Explained",
@@ -5740,12 +5740,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/human-psychology-in-business-uk",
+    "pageSlug": "/human-psychology-in-business-uk",
     "locale": "en",
     "pageTitle": "Unveiling the Power of Human Psychology in Business: A Guide for UK Students",
     "metaTitle": "Human Psychology in Business: A Powerful UK Guide",
     "metaDescription": "Learn how human psychology shapes business success. Explore UK study options, careers, and real-world applications. Start your journey today.",
-    "canonicalUrl": "/blog/human-psychology-in-business-uk",
+    "canonicalUrl": "/human-psychology-in-business-uk",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "Unveiling the Power of Human Psychology in Business: A Guide for UK Students",
@@ -5760,12 +5760,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/digital-mental-health-tools-guide",
+    "pageSlug": "/digital-mental-health-tools-guide",
     "locale": "en",
     "pageTitle": "Digital Mental Health Tools: What They Can and Can’t Do for You",
     "metaTitle": "Digital Mental Health Tools: A Clear, Trusted Guide",
     "metaDescription": "A clear guide to digital mental health tools in the UK. Learn what they can support, their limits, and how to use them safely.",
-    "canonicalUrl": "/blog/digital-mental-health-tools-guide",
+    "canonicalUrl": "/digital-mental-health-tools-guide",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "Digital Mental Health Tools: What They Can and Can’t Do for You",
@@ -5780,12 +5780,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/consumer-psychology-marketing-guide",
+    "pageSlug": "/consumer-psychology-marketing-guide",
     "locale": "en",
     "pageTitle": "How Consumer Psychology Shapes Modern Marketing: What Students in London Should Know",
     "metaTitle": "Consumer Psychology Explained: Powerful Insights for Students",
     "metaDescription": "Learn how consumer psychology shapes modern marketing and everyday buying decisions. A practical guide for students in London.",
-    "canonicalUrl": "/blog/consumer-psychology-marketing-guide",
+    "canonicalUrl": "/consumer-psychology-marketing-guide",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "How Consumer Psychology Shapes Modern Marketing: What Students in London Should Know",
@@ -5800,12 +5800,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/job-interview-tips",
+    "pageSlug": "/job-interview-tips",
     "locale": "en",
     "pageTitle": "17 Job Interview Tips That Help You Stand Out and Get Hired in the UK (London Edition)",
     "metaTitle": "17 Proven Job Interview Tips That Get You Hired",
     "metaDescription": "These job interview tips help you prepare better, answer with confidence, and improve your chances of getting hired in the UK.",
-    "canonicalUrl": "/blog/job-interview-tips",
+    "canonicalUrl": "/job-interview-tips",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "17 Job Interview Tips That Help You Stand Out and Get Hired in the UK (London Edition)",
@@ -5820,12 +5820,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/digital-marketing-in-tourism-industry",
+    "pageSlug": "/digital-marketing-in-tourism-industry",
     "locale": "en",
     "pageTitle": "How Digital Marketing in Tourism Industry Is Changing Travel And Why Your Career Depends on It",
     "metaTitle": "Why Digital Marketing in Tourism Industry Is a Strong Career Skill",
     "metaDescription": "See how digital marketing in tourism industry shapes travel choices and why these skills matter for your future career.",
-    "canonicalUrl": "/blog/digital-marketing-in-tourism-industry",
+    "canonicalUrl": "/digital-marketing-in-tourism-industry",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "How Digital Marketing in Tourism Industry Is Changing Travel And Why Your Career Depends on It",
@@ -5840,12 +5840,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/uk-healthcare-future",
+    "pageSlug": "/uk-healthcare-future",
     "locale": "en",
     "pageTitle": "How the UK Healthcare Sector Is Shaping the Future (And What It Means for International Students)",
     "metaTitle": "UK Healthcare: Future Changes and Opportunities for Students 2026",
     "metaDescription": "Explore how UK Healthcare is changing, from NHS reform to digital care, and what these shifts mean for international students.",
-    "canonicalUrl": "/blog/uk-healthcare-future",
+    "canonicalUrl": "/uk-healthcare-future",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "How the UK Healthcare Sector Is Shaping the Future (And What It Means for International Students)",
@@ -5860,12 +5860,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/leadership-skills-uk-health-social-care",
+    "pageSlug": "/leadership-skills-uk-health-social-care",
     "locale": "en",
     "pageTitle": "Why Leadership Skills in UK Health and Social Care Matter Now More Than Ever",
     "metaTitle": "Leadership Skills in UK Health and Social Care Careers",
     "metaDescription": "Leadership skills are vital in UK health and social care today. Learn why they matter and how future professionals can develop them.",
-    "canonicalUrl": "/blog/leadership-skills-uk-health-social-care",
+    "canonicalUrl": "/leadership-skills-uk-health-social-care",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "Why Leadership Skills in UK Health and Social Care Matter Now More Than Ever",
@@ -5880,12 +5880,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/computing-courses-real-world-problems",
+    "pageSlug": "/computing-courses-real-world-problems",
     "locale": "en",
     "pageTitle": "How Do Computing Courses Help Students Tackle Real-World Challenges?",
     "metaTitle": "Computing Courses That Solve Real World Problems",
     "metaDescription": "Learn how computing courses help students solve real world challenges through programming, data analysis, and practical skills.",
-    "canonicalUrl": "/blog/computing-courses-real-world-problems",
+    "canonicalUrl": "/computing-courses-real-world-problems",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "How Do Computing Courses Help Students Tackle Real-World Challenges?",
@@ -5900,12 +5900,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/soft-skills-for-business-students",
+    "pageSlug": "/soft-skills-for-business-students",
     "locale": "en",
     "pageTitle": "7 Essential Soft Skills Every Business & Management Student Should Master",
     "metaTitle": "Soft Skills That Make Business Students Stand Out",
     "metaDescription": "Soft skills play a key role in business success. Learn which skills students must master to stand out to employers.",
-    "canonicalUrl": "/blog/soft-skills-for-business-students",
+    "canonicalUrl": "/soft-skills-for-business-students",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "7 Essential Soft Skills Every Business & Management Student Should Master",
@@ -5920,12 +5920,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/mentorship-and-career-success",
+    "pageSlug": "/mentorship-and-career-success",
     "locale": "en",
     "pageTitle": "How Mentorship Shapes Career Success: The Role of Guidance in Long-Term Career Development",
     "metaTitle": "Mentorship and Career Success: Why Guidance Matters",
     "metaDescription": "Learn why mentorship is essential for career growth, confidence, and long-term success for students and professionals.",
-    "canonicalUrl": "/blog/mentorship-and-career-success",
+    "canonicalUrl": "/mentorship-and-career-success",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "How Mentorship Shapes Career Success: The Role of Guidance in Long-Term Career Development",
@@ -5940,12 +5940,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/resume-and-cv-guide-for-students",
+    "pageSlug": "/resume-and-cv-guide-for-students",
     "locale": "en",
     "pageTitle": "How to Build a Strong Resume and CV: A Complete Guide for Students and First-Time Job Seekers",
     "metaTitle": "Effective Resume and CV Guide for Students and Job Seekers",
     "metaDescription": "Learn how to build a strong resume and CV with no experience. Perfect for students, teenagers, and first-time job seekers starting their careers.",
-    "canonicalUrl": "/blog/resume-and-cv-guide-for-students",
+    "canonicalUrl": "/resume-and-cv-guide-for-students",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "How to Build a Strong Resume and CV: A Complete Guide for Students and First-Time Job Seekers",
@@ -5960,12 +5960,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/simulation-tools-in-project-management",
+    "pageSlug": "/simulation-tools-in-project-management",
     "locale": "en",
     "pageTitle": "How to Create a Project Plan Using Real-World Simulation Tools",
     "metaTitle": "Powerful Simulation Tools for Project Management Success",
     "metaDescription": "Learn how simulation tools in project management help predict risks, test scenarios, and create more accurate, reliable project plans.",
-    "canonicalUrl": "/blog/simulation-tools-in-project-management",
+    "canonicalUrl": "/simulation-tools-in-project-management",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "How to Create a Project Plan Using Real-World Simulation Tools",
@@ -5980,12 +5980,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/digital-skills-for-career-growth",
+    "pageSlug": "/digital-skills-for-career-growth",
     "locale": "en",
     "pageTitle": "The Future of the Workforce: Why Digital Skills Are Now Essential for Career Growth in London",
     "metaTitle": "Digital Skills for Career Growth in London | 2026",
     "metaDescription": "Discover why digital skills are essential for career growth in London and how they shape today’s workforce. Upgrade your future with in-demand skills.",
-    "canonicalUrl": "/blog/digital-skills-for-career-growth",
+    "canonicalUrl": "/digital-skills-for-career-growth",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "The Future of the Workforce: Why Digital Skills Are Now Essential for Career Growth in London",
@@ -6000,12 +6000,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/construction-management-trends",
+    "pageSlug": "/construction-management-trends",
     "locale": "en",
     "pageTitle": "How Digital Transformation Is Changing Construction Management – And Why It Matters for Your Career",
     "metaTitle": "Powerful Construction Management for Smarter Projects",
     "metaDescription": "Explore how Construction Management is evolving with BIM and cloud collaboration to improve efficiency, accuracy, and real-time teamwork.",
-    "canonicalUrl": "/blog/construction-management-trends",
+    "canonicalUrl": "/construction-management-trends",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "How Digital Transformation Is Changing Construction Management – And Why It Matters for Your Career",
@@ -6020,12 +6020,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/start-a-business-in-the-uk-guide",
+    "pageSlug": "/start-a-business-in-the-uk-guide",
     "locale": "en",
     "pageTitle": "Start a Business in the UK: Practical Steps and Skills You’ll Actually Use",
     "metaTitle": "Start a Business in the UK with Strong Confidence",
     "metaDescription": "Start a Business in the UK with a clear roadmap. Learn the steps, skills, and requirements needed to launch and grow your startup successfully.",
-    "canonicalUrl": "/blog/start-a-business-in-the-uk-guide",
+    "canonicalUrl": "/start-a-business-in-the-uk-guide",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "Start a Business in the UK: Practical Steps and Skills You’ll Actually Use",
@@ -6040,12 +6040,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/study-international-business-management",
+    "pageSlug": "/study-international-business-management",
     "locale": "en",
     "pageTitle": "Why Studying International Business Management Is a Smart Career Move",
     "metaTitle": "International Business Management for Global Career Success",
     "metaDescription": "Learn how International Business Management builds global skills, leadership, and career opportunities for today’s international markets.",
-    "canonicalUrl": "/blog/study-international-business-management",
+    "canonicalUrl": "/study-international-business-management",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "Why Studying International Business Management Is a Smart Career Move",
@@ -6060,12 +6060,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/strategic-management-in-modern-tourism",
+    "pageSlug": "/strategic-management-in-modern-tourism",
     "locale": "en",
     "pageTitle": "Strategic Management in Modern Tourism: Why It Matters More Than Ever",
     "metaTitle": "Why Strategic Management Matters in Modern Tourism",
     "metaDescription": "Learn why strategic management is essential in today’s tourism industry, from trend forecasting to sustainable growth and career success.",
-    "canonicalUrl": "/blog/strategic-management-in-modern-tourism",
+    "canonicalUrl": "/strategic-management-in-modern-tourism",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "Strategic Management in Modern Tourism: Why It Matters More Than Ever",
@@ -6080,12 +6080,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/fundamentals-of-accounting-guide",
+    "pageSlug": "/fundamentals-of-accounting-guide",
     "locale": "en",
     "pageTitle": "What Do You Learn in the Fundamentals of Accounting?",
     "metaTitle": "Master the Fundamentals of Accounting for Success",
     "metaDescription": "Learn the core Fundamentals of Accounting. Build skills in financial analysis, reporting, and decision-making for academic and career success.",
-    "canonicalUrl": "/blog/fundamentals-of-accounting-guide",
+    "canonicalUrl": "/fundamentals-of-accounting-guide",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "What Do You Learn in the Fundamentals of Accounting?",
@@ -6100,12 +6100,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/benefits-of-studying-psychology-uk",
+    "pageSlug": "/benefits-of-studying-psychology-uk",
     "locale": "en",
     "pageTitle": "The Benefits of Studying Psychology",
     "metaTitle": "Amazing Benefits of Studying Psychology in the UK in 2026",
     "metaDescription": "Explore how studying psychology in the UK boosts your skills, career options, and confidence with support from the London Language Club.",
-    "canonicalUrl": "/blog/benefits-of-studying-psychology-uk",
+    "canonicalUrl": "/benefits-of-studying-psychology-uk",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "The Benefits of Studying Psychology",
@@ -6120,12 +6120,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/computing-degree-university-london",
+    "pageSlug": "/computing-degree-university-london",
     "locale": "en",
     "pageTitle": "Computing Degree in London: Learn from Industry Experts",
     "metaTitle": "Why a Computing Degree Is a Smart and Proven Choice",
     "metaDescription": "Earn a computing degree university London and gain skills in AI, cybersecurity, and data science with guidance from industry experts.",
-    "canonicalUrl": "/blog/computing-degree-university-london",
+    "canonicalUrl": "/computing-degree-university-london",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "Computing Degree in London: Learn from Industry Experts",
@@ -6140,12 +6140,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/counselling-placements-for-students",
+    "pageSlug": "/counselling-placements-for-students",
     "locale": "en",
     "pageTitle": "Counselling Placements for Students in the UK",
     "metaTitle": "7 Best Counselling Placements for Students in the UK",
     "metaDescription": "Explore counselling placements for students in the UK. Discover types, requirements, and expert tips to secure the right placement for your career goals.",
-    "canonicalUrl": "/blog/counselling-placements-for-students",
+    "canonicalUrl": "/counselling-placements-for-students",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "Counselling Placements for Students in the UK",
@@ -6160,12 +6160,12 @@
     "isActive": true
   },
   {
-    "pageSlug": "/blog/what-is-a-postgraduate-and-an-undergraduate-degree-a-complete-guide-for-students",
+    "pageSlug": "/what-is-a-postgraduate-and-an-undergraduate-degree-a-complete-guide-for-students",
     "locale": "en",
     "pageTitle": "What Is a Postgraduate and an Undergraduate Degree? A Complete Guide for Students",
     "metaTitle": "Undergraduate and Postgraduate Degrees: Complete Student Guide",
     "metaDescription": "Learn the key differences between undergraduate and postgraduate degrees, entry requirements, duration, and career benefits in this complete student guide.",
-    "canonicalUrl": "/blog/what-is-a-postgraduate-and-an-undergraduate-degree-a-complete-guide-for-students",
+    "canonicalUrl": "/what-is-a-postgraduate-and-an-undergraduate-degree-a-complete-guide-for-students",
     "robotsIndex": true,
     "robotsFollow": true,
     "ogTitle": "What Is a Postgraduate and an Undergraduate Degree? A Complete Guide for Students",

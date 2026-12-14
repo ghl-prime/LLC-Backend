@@ -6,7 +6,6 @@ import { contactSource } from '@/modules/form-webhooks/form-webhook.sources.js';
 import { markLead } from '@/modules/visitors/visitors.service.js';
 import { sendMail } from '@/services/mail/mailer.js';
 import { renderEmail } from '@/services/mail/templates.js';
-import { postWebhook } from '@/services/webhook.js';
 
 import { Contact } from './contact.model.js';
 import type { ContactSubmission } from './contact.schema.js';
@@ -53,21 +52,9 @@ const submit = async (input: ContactSubmission, meta: RequestMeta) => {
   }
   const contact = await Contact.create({ ...fields, ...meta, pageUrl: pageUrl ?? meta.pageUrl });
   await markLead(vid, contact._id, 'contact').catch(() => undefined);
+  // CRM: the form's webhooks (Forms > Webhooks); the delivery result is saved on the message.
   formWebhookService.dispatch(contactSource(contact.toObject()));
-  const [webhook] = await Promise.all([
-    postWebhook(env.CONTACT_WEBHOOK_URL, {
-      fullName: contact.fullName,
-      email: contact.email,
-      phone: contact.phone,
-      subject: contact.subject,
-      message: contact.message,
-      pageUrl: contact.pageUrl,
-      createdAt: contact.createdAt,
-      source: 'London Language Club website',
-    }),
-    notify(contact),
-  ]);
-  if (webhook.status !== 'skipped') await Contact.updateOne({ _id: contact._id }, { $set: { webhook } });
+  await notify(contact);
   return { id: String(contact._id) };
 };
 

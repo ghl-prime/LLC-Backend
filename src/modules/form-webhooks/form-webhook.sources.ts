@@ -99,6 +99,21 @@ const KNOWN_GENERIC_FORMS: CatalogForm[] = [
       { key: 'consent', label: 'Agreed to terms' },
     ],
   },
+  {
+    formKey: 'medical-foundation-application',
+    formName: 'Medical Foundation Application',
+    kind: 'generic',
+    fields: [
+      { key: 'fullName', label: 'Full name' },
+      { key: 'mobile', label: 'Mobile number' },
+      { key: 'email', label: 'Email' },
+      { key: 'progressTo', label: 'Progress to' },
+      { key: 'qualification', label: 'Qualification' },
+      { key: 'intake', label: 'Intake' },
+      { key: 'postcode', label: 'Postcode' },
+      { key: 'consent', label: 'Agreed to terms' },
+    ],
+  },
 ];
 
 const mergeFields = (base: CatalogField[], extra: CatalogField[]) => {

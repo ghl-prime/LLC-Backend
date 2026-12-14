@@ -3,9 +3,14 @@ import { lookup } from 'node:dns/promises';
 import { isIP } from 'node:net';
 import { setTimeout as sleep } from 'node:timers/promises';
 
+import { isValidObjectId } from 'mongoose';
+
 import { isProduction } from '@/config/env.js';
 import { AppError } from '@/core/http/app-error.js';
 import { logger } from '@/core/logger.js';
+import { CareerEnquiry } from '@/modules/career-enquiries/career-enquiry.model.js';
+import { Contact } from '@/modules/contact/contact.model.js';
+import { FormSubmission } from '@/modules/form-submissions/form-submission.model.js';
 
 import { FormWebhook, FormWebhookDelivery, type FormWebhookRecord } from './form-webhook.model.js';
 import {
@@ -16,7 +21,14 @@ import {
   toFormEncoded,
 } from './form-webhook.payload.js';
 import type { FormWebhookInput, FormWebhookUpdate, PreviewInput } from './form-webhook.schema.js';
-import { findCatalogForm, listCatalog, loadSource, sampleSource } from './form-webhook.sources.js';
+import {
+  CAREER_FORM_KEY,
+  CONTACT_FORM_KEY,
+  findCatalogForm,
+  listCatalog,
+  loadSource,
+  sampleSource,
+} from './form-webhook.sources.js';
 
 const TIMEOUT_MS = 10_000;
 /** Delays before the 2nd and 3rd attempt; retried on network errors, 408, 429 and 5xx. */
@@ -174,7 +186,86 @@ const deliver = async (hook: FormWebhookRecord, source: WebhookSource, trigger: 
   ]);
   if (!result.ok)
     logger.warn({ webhookId: String(hook._id), error: result.error }, 'Form webhook delivery failed');
-  return delivery.toObject();
+  return { ...delivery.toObject(), attempts };
+};
+
+/* ------------------------------------------- CRM status on the submission */
+
+type Delivered = Awaited<ReturnType<typeof deliver>>;
+
+const submissionModel = (formKey: string) =>
+  formKey === CONTACT_FORM_KEY ? Contact : formKey === CAREER_FORM_KEY ? CareerEnquiry : FormSubmission;
+
+const setSubmissionWebhook = async (
+  formKey: string,
+  submissionId: string,
+  webhook: Record<string, unknown>,
+) => {
+  if (!isValidObjectId(submissionId)) return;
+  // Each collection has the same `webhook` sub-document (core/submissions.ts).
+  await (submissionModel(formKey) as typeof Contact).updateOne({ _id: submissionId }, { $set: { webhook } });
+};
+
+/** The submission's CRM status from its deliveries: sent only when every connected webhook accepted it. */
+const summarise = (hooks: FormWebhookRecord[], results: Delivered[]) => {
+  const failed = results.find((r) => r.status !== 'success');
+  const last = failed ?? results[results.length - 1];
+  const now = new Date();
+  if (!hooks.length)
+    return {
+      status: 'skipped',
+      error: 'No webhook is switched on for this form',
+      hooks: 0,
+      delivered: 0,
+      lastTriedAt: now,
+    };
+  return {
+    status: failed ? 'failed' : 'sent',
+    url: last?.url ?? hooks[0]?.url ?? '',
+    statusCode: last?.statusCode ?? null,
+    error: failed ? failed.error || `HTTP ${String(failed.statusCode)}` : '',
+    hooks: hooks.length,
+    delivered: results.filter((r) => r.status === 'success').length,
+    attempts: results.reduce((sum, r) => sum + (r.attempts ?? 1), 0),
+    lastTriedAt: now,
+    ...(failed ? {} : { sentAt: now }),
+  };
+};
+
+/** Sends a submission to every enabled webhook of its form and saves the CRM status on the submission. */
+const sendToCrm = async (source: WebhookSource, trigger: Trigger, retry: boolean) => {
+  const hooks = await FormWebhook.find({ formKey: source.formKey, enabled: true }).lean<
+    FormWebhookRecord[]
+  >();
+  const id = source.meta.submissionId;
+  if (hooks.length)
+    await setSubmissionWebhook(source.formKey, id, {
+      status: 'pending',
+      hooks: hooks.length,
+      lastTriedAt: new Date(),
+    });
+  const settled = await Promise.allSettled(hooks.map((hook) => deliver(hook, source, trigger, retry)));
+  const results = settled.map((r, i) =>
+    r.status === 'fulfilled'
+      ? r.value
+      : ({
+          status: 'failed',
+          error: r.reason instanceof Error ? r.reason.message : 'Delivery error',
+          statusCode: null,
+          url: hooks[i]?.url ?? '',
+          attempts: 1,
+        } as unknown as Delivered),
+  );
+  const webhook = summarise(hooks, results);
+  await setSubmissionWebhook(source.formKey, id, webhook);
+  return webhook;
+};
+
+/** Admin "Send to CRM again" for one stored submission. */
+const sendSubmission = async (formKey: string, submissionId: string) => {
+  const source = await loadSource(formKey, submissionId);
+  if (!source) throw AppError.notFound('Submission');
+  return sendToCrm(source, 'redeliver', false);
 };
 
 /**
@@ -182,12 +273,7 @@ const deliver = async (hook: FormWebhookRecord, source: WebhookSource, trigger: 
  * and never throws, so a slow or broken webhook cannot fail or delay the visitor's form.
  */
 const dispatch = (source: WebhookSource): void => {
-  void (async () => {
-    const hooks = await FormWebhook.find({ formKey: source.formKey, enabled: true }).lean<
-      FormWebhookRecord[]
-    >();
-    await Promise.allSettled(hooks.map((hook) => deliver(hook, source, 'submission', true)));
-  })().catch((error: unknown) => {
+  void sendToCrm(source, 'submission', true).catch((error: unknown) => {
     logger.error({ err: error, formKey: source.formKey }, 'Form webhook dispatch failed');
   });
 };
@@ -280,7 +366,16 @@ const redeliver = async (deliveryId: string) => {
     hook.formKey,
     past.submissionId && past.trigger !== 'test' ? past.submissionId : undefined,
   );
-  return deliver(hook, source, 'redeliver', false);
+  const delivery = await deliver(hook, source, 'redeliver', false);
+  if (past.submissionId && past.trigger !== 'test') {
+    const hooks = await FormWebhook.find({ formKey: hook.formKey, enabled: true }).lean<
+      FormWebhookRecord[]
+    >();
+    // A redelivery to one webhook settles the status only when it is the form's only webhook.
+    if (hooks.length <= 1)
+      await setSubmissionWebhook(hook.formKey, past.submissionId, summarise([hook], [delivery]));
+  }
+  return delivery;
 };
 
 /** Connected-webhook counts per form, for the Forms index. */
@@ -293,6 +388,7 @@ const countsByForm = async () => {
 
 export const formWebhookService = {
   dispatch,
+  sendSubmission,
   catalog: listCatalog,
   list,
   get: getHook,

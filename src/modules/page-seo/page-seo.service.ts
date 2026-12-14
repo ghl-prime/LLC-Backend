@@ -19,7 +19,7 @@ const revalidate = (path: string) => {
 };
 
 /**
- * SEO for one route. For `/course/<slug>` and `/blog/<slug>` without an explicit row, it is derived from the course or
+ * SEO for one route. For `/course/<slug>` and posts (`/<slug>`, at the site root) without an explicit row, it is derived from the course or
  * post itself, so new content gets sensible metadata without an extra admin step.
  */
 const getByPath = async (path: string, locale: string) => {
@@ -48,7 +48,7 @@ const getByPath = async (path: string, locale: string) => {
     }
   }
 
-  const postSlug = /^\/blog\/([a-z0-9-]+)$/.exec(path)?.[1];
+  const postSlug = /^\/([a-z0-9-]+)$/.exec(path)?.[1];
   if (postSlug) {
     const doc = await Blog.findOne({ slug: postSlug, status: 'published' })
       .select('title excerpt coverImage seo')
@@ -114,7 +114,7 @@ const sitemap = async (): Promise<SitemapEntry[]> => {
     );
   }
   for (const post of posts) {
-    const path = `/blog/${post.slug}`;
+    const path = `/${post.slug}`;
     if (noindex.has(path) || post.seo?.robotsIndex === false) continue;
     if (!entries.has(path)) {
       entries.set(path, { path, lastModified: post.updatedAt, changeFrequency: 'yearly', priority: 0.5 });
@@ -123,11 +123,10 @@ const sitemap = async (): Promise<SitemapEntry[]> => {
   return [...entries.values()].sort((a, b) => b.priority - a.priority || a.path.localeCompare(b.path));
 };
 
-/** `pageSlug` patterns of the route kinds (static pages are everything else). */
+/** `pageSlug` patterns of the route kinds. Posts sit at the root (`/<slug>`), so they are told apart by slug. */
 const TYPE_PATTERNS = {
   course: /^\/course\//,
   'course-category': /^\/courses\/category\//,
-  blog: /^\/blog\/./,
 } as const;
 const OTHER_PAGES = new RegExp(
   Object.values(TYPE_PATTERNS)
@@ -135,9 +134,12 @@ const OTHER_PAGES = new RegExp(
     .join('|'),
 );
 
-const typeFilter = (type?: SeoType): FilterQuery<PageSeoRecord> => {
+const postPaths = async () => (await Blog.find().select('slug').lean()).map((post) => `/${post.slug}`);
+
+const typeFilter = async (type?: SeoType): Promise<FilterQuery<PageSeoRecord>> => {
   if (!type) return {};
-  if (type === 'page') return { pageSlug: { $not: OTHER_PAGES } };
+  if (type === 'blog') return { pageSlug: { $in: await postPaths() } };
+  if (type === 'page') return { pageSlug: { $not: OTHER_PAGES, $nin: await postPaths() } };
   return { pageSlug: TYPE_PATTERNS[type] };
 };
 
@@ -151,7 +153,7 @@ const listAdmin = async (query: {
   indexable?: boolean;
 }) => {
   const filter: FilterQuery<PageSeoRecord> = {
-    ...typeFilter(query.type),
+    ...(await typeFilter(query.type)),
     ...(query.locale ? { locale: query.locale } : {}),
     ...(query.indexable === undefined ? {} : { robotsIndex: query.indexable }),
     ...(query.isActive !== undefined ? { isActive: query.isActive } : {}),
@@ -172,7 +174,7 @@ const listAdmin = async (query: {
       .limit(query.limit)
       .lean(),
     PageSeo.countDocuments(filter),
-    ...SEO_TYPES.map((type) => PageSeo.countDocuments(typeFilter(type))),
+    ...SEO_TYPES.map(async (type) => PageSeo.countDocuments(await typeFilter(type))),
   ]);
   const types = Object.fromEntries(SEO_TYPES.map((type, index) => [type, typeCounts[index] ?? 0]));
   return { data, meta: { ...pageMeta(query.page, query.limit, total), types } };

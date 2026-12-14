@@ -6,7 +6,7 @@
     "sections": {
       "homeAbout": {
         "eyebrow": "About London Language Club",
-        "eyebrowHref": "/about-us",
+        "eyebrowHref": "/about",
         "title": "Why Students Choose London Language Club",
         "teamImage": {
           "src": "/images/home/advisors.webp",
@@ -64,7 +64,7 @@
         ],
         "cta": {
           "label": "More About Us",
-          "href": "/about-us"
+          "href": "/about"
         },
         "badge": {
           "title": "Established in 2017",
@@ -195,15 +195,15 @@
       },
       "subjectAreas": {
         "eyebrow": "Subject Areas",
-        "title": "Explore Subject Areas by Interest",
+        "title": "Explore Your Favourite\nSubjects at LLC",
         "intro": "Explore courses from Business to Science and Arts. Choose what inspires you and start your UK journey.",
         "rows": [
           [
             "foundation-degree-health-and-care-management-fdsc",
             "foundation-degree-computing-and-digital-futures-fdsc",
             "foundation-degree-business-and-innovation-fda",
-            "hnd-construction-management",
-            "hnd-digital-technologies-cyber-security",
+            "hnd-in-construction-management-for-england-construction-design-and-build-technician",
+            "hnd-in-digital-technologies-for-england-cyber-security",
             "tourism-and-events-management-fda",
             "foundation-degree-hospitality-and-event-management-fda"
           ],
@@ -258,12 +258,12 @@
         "textBefore": "At ",
         "link": {
           "label": "London Language Club",
-          "href": "/about-us"
+          "href": "/about"
         },
         "textAfter": ", we support students at every stage of their UK university course journey – from choosing the right course and preparing applications to verifying documents and getting ready for interviews. Our experienced team provides personalised guidance to help each student find the university that best fits their goals, interests, and qualifications.",
         "cta": {
           "label": "About Us",
-          "href": "/about-us"
+          "href": "/about"
         },
         "image": {
           "src": "/images/shared/graduate.webp",
@@ -553,7 +553,7 @@
         "text": "Free, personalised guidance to help you choose the right course, apply with confidence, and succeed at top UK universities, in your own language.",
         "primaryCta": {
           "label": "Start My FREE Consultation",
-          "href": "#consultation"
+          "href": "/contact"
         },
         "secondaryCta": {
           "label": "Explore Courses",
@@ -654,7 +654,7 @@
   {
     "slug": "about-us",
     "title": "About Us",
-    "path": "/about-us",
+    "path": "/about",
     "sections": {
       "aboutFaq": {
         "title": "Frequently Asked Questions",
@@ -775,7 +775,7 @@
         "textAfter": " that aligns with your goals. Study just two days a week with fully funded, flexible classes and career-focused programmes designed to support real-world progression. The upcoming intake is now open, and places are limited, so early applications are encouraged.",
         "cta": {
           "label": "Apply Now",
-          "href": "/contact"
+          "href": "/apply"
         },
         "video": {
           "src": "/videos/university-of-greater-manchester.mp4",
@@ -1129,7 +1129,7 @@
   {
     "slug": "medical-foundation",
     "title": "Medical Foundation",
-    "path": "/medical-foundation",
+    "path": "/medical-foundation-programme",
     "sections": {
       "applicationJourney": {
         "eyebrow": "How to Apply",
@@ -1249,7 +1249,7 @@
         "text": "Secure your progression into competitive UK medical, dental, and life science degrees. Delivered in partnership with Veritas Pathways, this regulated foundation track bridges the gap between your current qualifications and medical school.",
         "cta": {
           "label": "Apply Now",
-          "href": "/contact"
+          "href": "/medical-foundation-application"
         },
         "image": {
           "src": "/images/medical-foundation/hero.webp",
@@ -2048,6 +2048,110 @@
     "status": "published"
   },
   {
+    "slug": "medical-foundation-application",
+    "title": "Medical Foundation Application",
+    "path": "/medical-foundation-application",
+    "sections": {
+      "applicationHero": {
+        "eyebrow": "London Language Club",
+        "title": "Start Your Application Journey",
+        "subtitle": "Medical Foundation Programme",
+        "image": {
+          "src": "/images/medical-foundation/hero.webp",
+          "alt": "Medical foundation students"
+        }
+      },
+      "applicationIntro": {
+        "title": "Application Form",
+        "text": "Please complete all sections of this application form. Fields marked with (*) are mandatory. Our Admissions Team will contact you after reviewing your application.",
+        "lead": "Tell us a little about yourself and the medical or dental degree you are aiming for."
+      },
+      "applicationForm": {
+        "fullName": {
+          "label": "Full Name",
+          "placeholder": "Full Name"
+        },
+        "mobile": {
+          "label": "Mobile Number",
+          "placeholder": "Phone"
+        },
+        "email": {
+          "label": "Email",
+          "placeholder": "Email"
+        },
+        "progressTo": {
+          "label": "What do you want to progress to?",
+          "options": [
+            "Medicine (MBBS)",
+            "Dentistry",
+            "Not sure yet"
+          ]
+        },
+        "qualification": {
+          "label": "Highest qualification right now?",
+          "options": [
+            "GCSEs only",
+            "GCSEs + A levels (not completed)",
+            "A levels completed (grades not achieved)",
+            "Access to HE / other",
+            "Mature learner (no recent qualifications)"
+          ]
+        },
+        "intake": {
+          "label": "Intake",
+          "options": [
+            "March 2026",
+            "March 2027"
+          ]
+        },
+        "postcode": {
+          "label": "Postcode",
+          "placeholder": "Postal Code"
+        },
+        "consent": "I agree to be contacted by London Language Club by phone, email, and WhatsApp about my enquiry.",
+        "submit": "Submit",
+        "submitting": "Submitting…",
+        "selectPlaceholder": "Select an option",
+        "messages": {
+          "required": "This field is required.",
+          "email": "Please enter a valid email address.",
+          "phone": "Please enter a valid mobile number, including the country code.",
+          "consent": "Please agree to be contacted so we can process your application.",
+          "failed": "Sorry, we could not send your application. Please try again or call us."
+        },
+        "success": {
+          "title": "Thank you!",
+          "text": "Your application has been received. Our Admissions Team will contact you after reviewing it."
+        }
+      },
+      "applicationFormMeta": {
+        "formKey": "medical-foundation-application",
+        "formName": "Medical Foundation"
+      },
+      "applicationAside": {
+        "eyebrow": "What happens next",
+        "steps": [
+          {
+            "title": "Send your application",
+            "text": "Takes about two minutes."
+          },
+          {
+            "title": "Talk to an advisor",
+            "text": "We review it and call you back."
+          },
+          {
+            "title": "Secure your place",
+            "text": "We guide you to enrolment, free."
+          }
+        ],
+        "note": "24-week or 12-month full-time programme",
+        "helpTitle": "Questions before you apply?",
+        "backLabel": "Back to programme details"
+      }
+    },
+    "status": "published"
+  },
+  {
     "slug": "services",
     "title": "Services",
     "path": "/services",
@@ -2141,7 +2245,7 @@
         "items": [
           {
             "title": "Tailored Training",
-            "description": "Coaching designed for the interview style of your chosen university.",
+            "description": "One-to-one coaching shaped around the interview style and questions of your chosen university.",
             "image": {
               "src": "/images/services/tailored-training-v2.webp",
               "alt": "Advisor coaching a student one-to-one at a table in a study centre"
@@ -2149,18 +2253,20 @@
           },
           {
             "title": "Test Guidance",
-            "description": "Support for English proficiency exams including IELTS, PTE, and Duolingo English Test, ensuring you're fully prepared.",
+            "description": "Focused preparation for IELTS, PTE and the Duolingo English Test, so you walk in fully ready.",
             "image": {
-              "src": "/images/services/test-guidance-v2.webp",
-              "alt": "Tutor guiding a student through English test preparation on a laptop"
+              "src": "/images/services/english-test-guidance.webp",
+              "alt": "Tutor guiding a student through English test preparation on a laptop",
+              "position": "50% 50%"
             }
           },
           {
             "title": "Mock Practice",
-            "description": "Realistic mock interviews to build confidence, improve communication, and perform your best.",
+            "description": "Realistic mock interviews with feedback that build your confidence and sharpen your answers.",
             "image": {
-              "src": "/images/services/mock-practice-v2.webp",
-              "alt": "Student practising a mock university interview with an advisor"
+              "src": "/images/services/mock-interview-office.webp",
+              "alt": "Student practising a mock university interview with an advisor",
+              "position": "50% 50%"
             }
           }
         ]
@@ -2168,7 +2274,7 @@
       "servicesHero": {
         "title": "Our Services",
         "image": {
-          "src": "/images/services/hero-v3.webp",
+          "src": "/images/services/hero-v4.webp",
           "alt": "Advisor guiding a student through UK university options at a study centre"
         },
         "eyebrow": "Free admissions support",
@@ -3662,7 +3768,7 @@
         ],
         "primaryCta": {
           "label": "Book a Free Consultation",
-          "href": "/#consultation"
+          "href": "/contact"
         },
         "whatsappLabel": "Chat on WhatsApp",
         "image": {
@@ -3695,7 +3801,7 @@
           "title": "Not sure which course fits? Let an advisor match you.",
           "cta": {
             "label": "Free consultation",
-            "href": "/#consultation"
+            "href": "/contact"
           },
           "image": {
             "src": "/images/students-studying.webp",
@@ -3726,7 +3832,7 @@
           ],
           "cta": {
             "label": "Free consultation",
-            "href": "/#consultation"
+            "href": "/contact"
           }
         }
       },
@@ -3735,7 +3841,7 @@
         "text": "Talk to our advisors about courses, entry requirements and start dates, free.",
         "primaryCta": {
           "label": "Book a Free Consultation",
-          "href": "/#consultation"
+          "href": "/contact"
         },
         "whatsappLabel": "Talk to an Advisor"
       },

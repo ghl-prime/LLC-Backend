@@ -13,7 +13,48 @@ const LIST_FIELDS = 'title slug excerpt coverImage author category tags publishe
 const ADMIN_LIST_FIELDS = `${LIST_FIELDS} status source locallyEdited createdAt`;
 const PUBLIC_EXCLUDE = '-createdBy -updatedBy -externalUpdated -externalSlug -locallyEdited';
 
-const RESERVED_SLUGS = new Set(['page', 'tag', 'category', 'feed', 'rss']);
+/**
+ * Posts live at the site root (/<slug>/, as on the live WordPress site), so a slug may not be a site page's address.
+ */
+const RESERVED_SLUGS = new Set([
+  'page',
+  'tag',
+  'category',
+  'feed',
+  'rss',
+  'about',
+  'about-us',
+  'api',
+  'apply',
+  'blog',
+  'brand',
+  'career',
+  'contact',
+  'contact-us',
+  'cookies-policy',
+  'course',
+  'courses',
+  'courses-subject-details',
+  'dashboard',
+  'forgot-password',
+  'gallery',
+  'images',
+  'international-foundation-year',
+  'international-foundation-year-application',
+  'legal-disclaimer',
+  'login',
+  'medical-foundation',
+  'medical-foundation-application',
+  'medical-foundation-programme',
+  'privacy-policy',
+  'reset-password',
+  'reviews',
+  'services',
+  'terms',
+  'terms-and-conditions',
+  'uploads',
+  'videos',
+]);
 
 const assertUsableSlug = (slug: string) => {
   if (!slug) throw AppError.badRequest('The post needs a slug');
@@ -34,7 +75,7 @@ const uniqueSlug = async (base: string, exceptId?: string): Promise<string> => {
 };
 
 const revalidate = (slugs: string[]) => {
-  revalidateFrontend({ paths: ['/', '/blog', ...slugs.map((s) => `/blog/${s}`)], tags: ['blog'] });
+  revalidateFrontend({ paths: ['/', '/blog', ...slugs.map((s) => `/${s}`)], tags: ['blog'] });
 };
 
 // ------------------------------------------------------------------------------------------- public
@@ -157,7 +198,7 @@ const getById = async (id: string) => {
 const create = async (input: Omit<BlogInput, 'slug'> & { slug?: string }, userId: string) => {
   const slug = input.slug ?? (await uniqueSlug(input.title));
   assertUsableSlug(slug);
-  if (await Blog.exists({ slug })) throw AppError.conflict(`Another post already uses /blog/${slug}`);
+  if (await Blog.exists({ slug })) throw AppError.conflict(`Another post already uses /${slug}/`);
   const post = await Blog.create({
     ...prepareBlogPost(input),
     slug,
@@ -175,7 +216,7 @@ const update = async (id: string, input: Partial<BlogInput>, userId: string) => 
   if (input.slug !== undefined) {
     assertUsableSlug(input.slug);
     if (await Blog.exists({ slug: input.slug, _id: { $ne: post._id } })) {
-      throw AppError.conflict(`Another post already uses /blog/${input.slug}`);
+      throw AppError.conflict(`Another post already uses /${input.slug}/`);
     }
   }
   const previousSlug = post.slug;

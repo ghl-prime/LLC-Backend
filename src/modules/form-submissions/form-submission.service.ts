@@ -1,8 +1,6 @@
 import { env } from '@/config/env.js';
 import {
-  type Attachment,
   type IncomingAttachment,
-  attachmentLink,
   attachmentSummary,
   removeAttachment,
   storeAttachment,
@@ -15,7 +13,6 @@ import { genericSource } from '@/modules/form-webhooks/form-webhook.sources.js';
 import { markLead } from '@/modules/visitors/visitors.service.js';
 import { sendMail } from '@/services/mail/mailer.js';
 import { renderEmail } from '@/services/mail/templates.js';
-import { postWebhook } from '@/services/webhook.js';
 
 import { FormSetting, FormSubmission } from './form-submission.model.js';
 import type { FormSettingInput, FormSubmissionInput } from './form-submission.schema.js';
@@ -36,40 +33,6 @@ const settingFor = (formKey: string, formName: string) =>
     },
     { upsert: true, new: true },
   ).lean();
-
-/** Webhook body: { "Question label": value, ... } plus request details (Elementor-style, as in the source). */
-const webhookBody = (submission: {
-  formKey: string;
-  formName: string;
-  fields: Answer[];
-  pageUrl?: string;
-  createdAt?: Date;
-  attachment?: Partial<Attachment> | null;
-}) => ({
-  ...Object.fromEntries(submission.fields.map((f) => [f.label, f.value])),
-  ...(submission.attachment?.url
-    ? {
-        Attachment: attachmentLink(submission.attachment),
-        'Attachment name': submission.attachment.name ?? '',
-      }
-    : {}),
-  form_id: submission.formKey,
-  form_name: submission.formName,
-  'Page URL': submission.pageUrl ?? '',
-  Date: (submission.createdAt ?? new Date()).toISOString(),
-  'Powered by': 'London Language Club website',
-});
-
-const deliver = async (submissionId: string) => {
-  const submission = await FormSubmission.findById(submissionId);
-  if (!submission) throw AppError.notFound('Submission');
-  const setting = await settingFor(submission.formKey, submission.formName);
-  const url = setting.webhookEnabled && setting.webhookUrl ? setting.webhookUrl : undefined;
-  const webhook = await postWebhook(url, webhookBody(submission));
-  submission.set({ webhook });
-  await submission.save();
-  return { submission, setting, webhook };
-};
 
 /** `file` is the optional multipart `attachment`; it is written only after the body passed validation. */
 const submit = async (input: FormSubmissionInput, meta: RequestMeta, file?: IncomingAttachment) => {
@@ -97,8 +60,9 @@ const submit = async (input: FormSubmissionInput, meta: RequestMeta, file?: Inco
     throw error;
   }
   await markLead(vid, submission._id, 'form').catch(() => undefined);
+  // CRM: the form's webhooks (Forms > Webhooks); the delivery result is saved on the submission.
   formWebhookService.dispatch(genericSource(submission.toObject()));
-  const { setting } = await deliver(String(submission._id));
+  const setting = await settingFor(submission.formKey, submission.formName);
 
   const to = setting.notifyEmail || env.NOTIFY_EMAIL;
   if (to) {
@@ -114,7 +78,12 @@ const submit = async (input: FormSubmissionInput, meta: RequestMeta, file?: Inco
   return { id: String(submission._id) };
 };
 
-const resend = async (id: string) => (await deliver(id)).webhook;
+/** Sends the submission to the form's webhooks again; returns the new CRM status. */
+const resend = async (id: string) => {
+  const submission = await FormSubmission.findById(id).select('formKey').lean();
+  if (!submission) throw AppError.notFound('Submission');
+  return formWebhookService.sendSubmission(submission.formKey, id);
+};
 
 const listSettings = () => FormSetting.find().sort({ formName: 1 }).lean();
 

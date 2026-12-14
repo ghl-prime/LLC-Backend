@@ -1,7 +1,6 @@
 import { env } from '@/config/env.js';
 import {
   type IncomingAttachment,
-  attachmentLink,
   attachmentSummary,
   removeAttachment,
   storeAttachment,
@@ -13,7 +12,6 @@ import { careerSource } from '@/modules/form-webhooks/form-webhook.sources.js';
 import { markLead } from '@/modules/visitors/visitors.service.js';
 import { sendMail } from '@/services/mail/mailer.js';
 import { renderEmail } from '@/services/mail/templates.js';
-import { postWebhook } from '@/services/webhook.js';
 
 import { CareerEnquiry } from './career-enquiry.model.js';
 import type { CareerEnquirySubmission } from './career-enquiry.schema.js';
@@ -46,6 +44,7 @@ const submit = async (input: CareerEnquirySubmission, meta: RequestMeta, file?: 
     throw error;
   }
   await markLead(vid, enquiry._id, 'career').catch(() => undefined);
+  // CRM: the form's webhooks (Forms > Webhooks); the delivery result is saved on the enquiry.
   formWebhookService.dispatch(careerSource(enquiry.toObject()));
 
   const to = env.CAREERS_NOTIFY_EMAIL ?? env.NOTIFY_EMAIL;
@@ -73,17 +72,7 @@ const submit = async (input: CareerEnquirySubmission, meta: RequestMeta, file?: 
     });
   };
 
-  const [webhook] = await Promise.all([
-    postWebhook(env.CAREER_WEBHOOK_URL, {
-      ...fields,
-      ...(attachment ? { attachmentUrl: attachmentLink(attachment), attachmentName: attachment.name } : {}),
-      createdAt: enquiry.createdAt,
-      source: 'London Language Club website',
-    }),
-    email(),
-  ]);
-  if (webhook.status !== 'skipped')
-    await CareerEnquiry.updateOne({ _id: enquiry._id }, { $set: { webhook } });
+  await email();
   return { id: String(enquiry._id) };
 };
 
