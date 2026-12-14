@@ -232,11 +232,50 @@ const summarise = (hooks: FormWebhookRecord[], results: Delivered[]) => {
   };
 };
 
+/**
+ * Forms whose submissions also go to another form's webhooks: Contact us messages are sent to the Free Consultation
+ * webhooks too, so the CRM gets every lead from one place.
+ */
+const SHARED_WEBHOOKS: Record<string, string> = { [CONTACT_FORM_KEY]: 'free-consultation' };
+
+/** A contact message in the Free Consultation shape (phone -> mobile, terms -> consent), so its webhook mappings work. */
+const asConsultation = (source: WebhookSource): WebhookSource => {
+  const value = (key: string) => source.fields.find((f) => f.key === key)?.value ?? '';
+  return {
+    ...source,
+    fields: [
+      { key: 'fullName', label: 'Full name', value: value('fullName') },
+      { key: 'mobile', label: 'Mobile number', value: value('phone') },
+      { key: 'email', label: 'Email', value: value('email') },
+      { key: 'country', label: 'Country', value: '' },
+      { key: 'startYear', label: 'Start year', value: '' },
+      { key: 'intake', label: 'Intake', value: '' },
+      { key: 'consent', label: 'Agreed to terms and privacy policy', value: value('agreedToTerms') },
+      { key: 'subject', label: 'Subject', value: value('subject') },
+      { key: 'message', label: 'Message', value: value('message') },
+    ],
+  };
+};
+
+/** The enabled webhooks a submission goes to, each with the source in the shape that webhook expects. */
+const targetsFor = async (source: WebhookSource) => {
+  const own = await FormWebhook.find({ formKey: source.formKey, enabled: true }).lean<FormWebhookRecord[]>();
+  const targets = own.map((hook) => ({ hook, source }));
+  const sharedKey = SHARED_WEBHOOKS[source.formKey];
+  if (sharedKey) {
+    const shared = await FormWebhook.find({ formKey: sharedKey, enabled: true }).lean<FormWebhookRecord[]>();
+    const urls = new Set(own.map((hook) => hook.url));
+    const view = asConsultation(source);
+    // A URL already connected to the form itself is not sent twice.
+    for (const hook of shared) if (!urls.has(hook.url)) targets.push({ hook, source: view });
+  }
+  return targets;
+};
+
 /** Sends a submission to every enabled webhook of its form and saves the CRM status on the submission. */
 const sendToCrm = async (source: WebhookSource, trigger: Trigger, retry: boolean) => {
-  const hooks = await FormWebhook.find({ formKey: source.formKey, enabled: true }).lean<
-    FormWebhookRecord[]
-  >();
+  const targets = await targetsFor(source);
+  const hooks = targets.map((t) => t.hook);
   const id = source.meta.submissionId;
   if (hooks.length)
     await setSubmissionWebhook(source.formKey, id, {
@@ -244,7 +283,7 @@ const sendToCrm = async (source: WebhookSource, trigger: Trigger, retry: boolean
       hooks: hooks.length,
       lastTriedAt: new Date(),
     });
-  const settled = await Promise.allSettled(hooks.map((hook) => deliver(hook, source, trigger, retry)));
+  const settled = await Promise.allSettled(targets.map((t) => deliver(t.hook, t.source, trigger, retry)));
   const results = settled.map((r, i) =>
     r.status === 'fulfilled'
       ? r.value
