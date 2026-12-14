@@ -5,6 +5,7 @@ import { CareerEnquiry } from '@/modules/career-enquiries/career-enquiry.model.j
 import { Contact } from '@/modules/contact/contact.model.js';
 import { FormSetting, FormSubmission } from '@/modules/form-submissions/form-submission.model.js';
 
+import { ADDRESS_FIELDS, hasAddressFields } from './form-webhook.address.js';
 import { type MetaKey, type SourceField, type WebhookSource, sampleValue } from './form-webhook.payload.js';
 
 /**
@@ -170,6 +171,10 @@ export const listCatalog = async (): Promise<CatalogForm[]> => {
       });
   }
 
+  // Forms that collect an address or postcode also offer the split address parts for mapping.
+  for (const form of generic.values())
+    if (hasAddressFields(form.fields)) form.fields = mergeFields(form.fields, [...ADDRESS_FIELDS]);
+
   return [
     { formKey: CONTACT_FORM_KEY, formName: 'Contact form', kind: 'contact', fields: CONTACT_FIELDS },
     { formKey: CAREER_FORM_KEY, formName: 'Career enquiries', kind: 'career', fields: CAREER_FIELDS },
@@ -265,7 +270,10 @@ export const loadSource = async (formKey: string, submissionId?: string): Promis
 export const sampleSource = (form: CatalogForm): WebhookSource => ({
   formKey: form.formKey,
   formName: form.formName,
-  fields: form.fields.map((f) => ({ ...f, value: sampleValue(f.key, f.label) })),
+  // The split address parts are left out here: they are worked out from the sample address when the body is built.
+  fields: form.fields
+    .filter((f) => !ADDRESS_FIELDS.some((a) => a.key === f.key))
+    .map((f) => ({ ...f, value: sampleValue(f.key, f.label) })),
   meta: {
     submissionId: '000000000000000000000000',
     formKey: form.formKey,

@@ -170,6 +170,7 @@ export const sampleValue = (key: string, label: string): string => {
   if (/last|surname/.test(probe)) return 'Doe';
   if (/name/.test(probe)) return 'Jane Doe';
   if (/postcode|zip/.test(probe)) return 'E1 6AN';
+  if (/address/.test(probe)) return 'Flat 2, 10 Commercial Road, London, E1 6AN';
   if (/country|nationality/.test(probe)) return 'United Kingdom';
   if (/consent|terms|agree/.test(probe)) return 'Yes';
   if (/year/.test(probe)) return String(new Date().getFullYear());

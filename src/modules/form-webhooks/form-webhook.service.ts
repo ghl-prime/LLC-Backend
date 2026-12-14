@@ -12,6 +12,7 @@ import { CareerEnquiry } from '@/modules/career-enquiries/career-enquiry.model.j
 import { Contact } from '@/modules/contact/contact.model.js';
 import { FormSubmission } from '@/modules/form-submissions/form-submission.model.js';
 
+import { withAddressParts } from './form-webhook.address.js';
 import { FormWebhook, FormWebhookDelivery, type FormWebhookRecord } from './form-webhook.model.js';
 import {
   type Payload,
@@ -140,7 +141,9 @@ const attempt = async (hook: FormWebhookRecord, built: Built, deliveryId: string
 };
 
 /** Sends one webhook (with retries when `retry`), logs the delivery and updates the webhook's stats. */
-const deliver = async (hook: FormWebhookRecord, source: WebhookSource, trigger: Trigger, retry: boolean) => {
+const deliver = async (hook: FormWebhookRecord, raw: WebhookSource, trigger: Trigger, retry: boolean) => {
+  // Address answers are split into street / city / state / zip for every form that has them.
+  const source = await withAddressParts(raw);
   const built = build(hook.format ?? 'json', hook.payload as PayloadConfig, source);
   const deliveryId = randomUUID();
   const started = Date.now();
@@ -365,7 +368,9 @@ const sourceFor = async (formKey: string, submissionId?: string) => {
 };
 
 const preview = async (input: PreviewInput) => {
-  const { source, sample } = await sourceFor(input.formKey, input.submissionId);
+  const found = await sourceFor(input.formKey, input.submissionId);
+  const { sample } = found;
+  const source = await withAddressParts(found.source);
   const built = build(input.format, input.payload, source);
   return {
     sample,
@@ -377,9 +382,14 @@ const preview = async (input: PreviewInput) => {
   };
 };
 
-const test = async (id: string, submissionId?: string) => {
+/** Sends one test request; `useSample` sends made-up values instead of the latest real submission. */
+const test = async (id: string, submissionId?: string, useSample = false) => {
   const hook = await getHook(id);
-  const { source, sample } = await sourceFor(hook.formKey, submissionId);
+  const form = useSample ? await findCatalogForm(hook.formKey) : null;
+  if (useSample && !form) throw AppError.badRequest('Unknown form');
+  const { source, sample } = form
+    ? { source: sampleSource(form), sample: true }
+    : await sourceFor(hook.formKey, submissionId);
   return { sample, delivery: await deliver(hook, source, 'test', false) };
 };
 
