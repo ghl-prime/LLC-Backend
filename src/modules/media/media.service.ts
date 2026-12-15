@@ -50,13 +50,15 @@ const save = async (
         originalSize: file.size,
         originalMimetype: file.mimetype,
       };
+  const folder = options.folder ?? '';
   const storage = await storageSettingsService.activeDriver();
   const stored = await storage.put({
     buffer: processed.buffer,
     filename: processed.filename,
     mimetype: processed.mimetype,
+    // GHL mirrors the library folder; local files stay flat (folders are metadata only there).
+    ...(storage.name === 'ghl' && folder ? { dir: folder } : {}),
   });
-  const folder = options.folder ?? '';
   await ensureFolder(folder, userId);
   const upload = await Upload.create({
     filename: processed.filename,

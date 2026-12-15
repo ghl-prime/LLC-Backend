@@ -25,7 +25,8 @@
     "content:sync": "tsx src/scripts/sync-content.ts",
     "seo:collect": "node scripts/seo-live-collect.mjs",
     "seo:import": "tsx src/scripts/seo-import.ts",
-    "media:migrate-ghl": "tsx src/scripts/migrate-media-to-ghl.ts"
+    "media:migrate-ghl": "tsx src/scripts/migrate-media-to-ghl.ts",
+    "media:organize": "tsx src/scripts/organize-website-images.ts"
   },
   "dependencies": {
     "bcryptjs": "^3.0.3",

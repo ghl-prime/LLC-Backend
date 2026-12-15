@@ -4,7 +4,7 @@
  *   npm run seo:import -- --dry     report only (which live URL maps to which page, what is skipped)
  *   npm run seo:import              apply
  *
- * - Every image the live tags use is copied into the media library, folder "seo-images", so admins can see and
+ * - Every image the live tags use is copied into the media library, folder "website-images/seo-images", so admins can see and
  *   replace it; SEO rows then point at `/uploads/<file>`.
  * - Rows are matched by path (see `mapPath`); title, description, keywords, robots, canonical, Open Graph, Twitter
  *   and JSON-LD are replaced. Sitemap settings, locale and the page title are kept as they are in the database.
@@ -29,7 +29,7 @@ loadEnvFile();
 type Json = Record<string, unknown>;
 const dry = process.argv.includes('--dry');
 const DIR = path.resolve(process.cwd(), 'seed', 'seo-live');
-const FOLDER = 'seo-images';
+const FOLDER = 'website-images/seo-images';
 
 type Live = {
   url: string;
@@ -84,7 +84,7 @@ function rewriteSchema(node: unknown, rewrite: (url: string) => string): unknown
   return node;
 }
 
-/** Stores one image in the media library (folder "seo-images") and returns its `/uploads/...` path. */
+/** Stores one image in the media library (folder FOLDER) and returns its URL. */
 async function importImage(buffer: Buffer, name: string, filename: string): Promise<string> {
   const meta: { width?: number; height?: number } = await sharp(buffer).metadata().catch(() => ({}));
   const mimetype =
@@ -92,7 +92,7 @@ async function importImage(buffer: Buffer, name: string, filename: string): Prom
       path.extname(name).slice(1).toLowerCase()
     ] ?? 'application/octet-stream';
   const storage = await storageSettingsService.activeDriver();
-  const stored = await storage.put({ buffer, filename, mimetype }).catch(async (e: NodeJS.ErrnoException) => {
+  const stored = await storage.put({ buffer, filename, mimetype, ...(storage.name === 'ghl' ? { dir: FOLDER } : {}) }).catch(async (e: NodeJS.ErrnoException) => {
     if (e.code === 'EEXIST') return { key: filename, url: `/uploads/${filename}` };
     throw e;
   });
@@ -130,7 +130,11 @@ async function main() {
   // ---- 1. images → media library (folder "seo-images")
   const uploaded = new Map<string, string>(); // live image url → /uploads/<file>
   if (!dry) {
-    await Folder.updateOne({ path: FOLDER }, { $setOnInsert: { path: FOLDER, name: FOLDER, parent: '' } }, { upsert: true });
+    for (const [i, name] of FOLDER.split('/').entries()) {
+      const p = FOLDER.split('/').slice(0, i + 1).join('/');
+      const parent = FOLDER.split('/').slice(0, i).join('/');
+      await Folder.updateOne({ path: p }, { $setOnInsert: { path: p, name, parent } }, { upsert: true });
+    }
   }
   let added = 0;
   let reused = 0;

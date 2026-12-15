@@ -25,6 +25,35 @@ describe('ghlDriver', () => {
     expect((init.body as FormData).get('name')).toBe('a.webp');
   });
 
+  it('mirrors the library folder as nested GHL folders, reusing existing ones', async () => {
+    const calls: string[] = [];
+    vi.stubGlobal(
+      'fetch',
+      vi.fn(async (url: string | URL, init?: RequestInit) => {
+        const u = new URL(String(url));
+        calls.push(`${init?.method ?? 'GET'} ${u.pathname}`);
+        if (u.pathname === '/medias/files') {
+          // "website-images" exists at the root; "gallery-images" does not exist yet.
+          const files = u.searchParams.get('query') === 'website-images' ? [{ _id: 'root1', name: 'website-images', parentId: null }] : [];
+          return Response.json({ files });
+        }
+        if (u.pathname === '/medias/folder') {
+          expect(JSON.parse(String(init?.body))).toMatchObject({ name: 'gallery-images', parentId: 'root1' });
+          return Response.json({ _id: 'child1' }, { status: 201 });
+        }
+        expect((init?.body as FormData).get('parentId')).toBe('child1');
+        return Response.json({ fileId: 'f2', url: 'https://files.leadconnectorhq.com/file/f2/b.webp' }, { status: 201 });
+      }),
+    );
+    await ghlDriver().put({
+      buffer: Buffer.from('x'),
+      filename: 'b.webp',
+      mimetype: 'image/webp',
+      dir: 'website-images/gallery-images',
+    });
+    expect(calls).toEqual(['GET /medias/files', 'GET /medias/files', 'POST /medias/folder', 'POST /medias/upload-file']);
+  });
+
   it('throws with the status when the upload fails', async () => {
     vi.stubGlobal('fetch', vi.fn(async () => new Response('nope', { status: 401 })));
     await expect(

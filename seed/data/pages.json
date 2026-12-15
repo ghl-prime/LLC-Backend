@@ -2015,8 +2015,8 @@
         "title": "Start Your Application Journey",
         "subtitle": "International Foundation Year",
         "image": {
-          "src": "/images/international-foundation-year/hero.webp",
-          "alt": "Students in a lecture, International Foundation Year"
+          "src": "/images/about/application-assistance.webp",
+          "alt": "University campus, International Foundation Year"
         }
       },
       "ifyApplicationIntro": {
@@ -2057,8 +2057,8 @@
         "title": "Start Your Application Journey",
         "subtitle": "Medical Foundation Programme",
         "image": {
-          "src": "/images/medical-foundation/hero.webp",
-          "alt": "Medical foundation students"
+          "src": "/images/hero/hero-medical.webp",
+          "alt": "Medical students in white coats with stethoscopes"
         }
       },
       "applicationIntro": {
