@@ -86,6 +86,13 @@ describe('storageSettingsService', () => {
     expect(await storageSettingsService.get()).toMatchObject({ driver: 'local', isDefault: false });
   });
 
+  it('stores SEO-folder uploads locally whatever the setting', async () => {
+    findOne({ driver: 'ghl' });
+    expect((await storageSettingsService.activeDriver('website-images/seo-images')).name).toBe('local');
+    expect((await storageSettingsService.activeDriver('website-images/seo-images/og')).name).toBe('local');
+    expect((await storageSettingsService.activeDriver('website-images/gallery-images')).name).toBe('ghl');
+  });
+
   it('deletes through the driver that stored the record', () => {
     expect(storageSettingsService.driverFor('ghl').name).toBe('ghl');
     expect(storageSettingsService.driverFor('local').name).toBe('local');

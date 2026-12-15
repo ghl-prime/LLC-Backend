@@ -51,7 +51,7 @@ const save = async (
         originalMimetype: file.mimetype,
       };
   const folder = options.folder ?? '';
-  const storage = await storageSettingsService.activeDriver();
+  const storage = await storageSettingsService.activeDriver(folder);
   const stored = await storage.put({
     buffer: processed.buffer,
     filename: processed.filename,

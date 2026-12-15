@@ -3,6 +3,7 @@ import { z } from 'zod';
 import { env } from '@/config/env.js';
 import { AppError } from '@/core/http/app-error.js';
 import { readingMinutesOf, sanitizeRichText } from '@/core/utils/sanitize-html.js';
+import { revalidateFrontend } from '@/services/revalidate.js';
 
 import { Blog, BlogAiDismissed } from './blog.model.js';
 import { blogService } from './blog.service.js';
@@ -116,5 +117,7 @@ export const syncAiPosts = async (userId: string) => {
       result.created += 1;
     }
   }
+  // New imports are drafts; updated posts may be live, so the website's blog cache is purged.
+  if (result.updated) revalidateFrontend({ paths: ['/', '/blog'], tags: ['blog'] });
   return result;
 };

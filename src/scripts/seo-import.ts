@@ -91,7 +91,7 @@ async function importImage(buffer: Buffer, name: string, filename: string): Prom
     { webp: 'image/webp', png: 'image/png', jpg: 'image/jpeg', jpeg: 'image/jpeg', gif: 'image/gif', svg: 'image/svg+xml', avif: 'image/avif' }[
       path.extname(name).slice(1).toLowerCase()
     ] ?? 'application/octet-stream';
-  const storage = await storageSettingsService.activeDriver();
+  const storage = await storageSettingsService.activeDriver(FOLDER);
   const stored = await storage.put({ buffer, filename, mimetype, ...(storage.name === 'ghl' ? { dir: FOLDER } : {}) }).catch(async (e: NodeJS.ErrnoException) => {
     if (e.code === 'EEXIST') return { key: filename, url: `/uploads/${filename}` };
     throw e;
