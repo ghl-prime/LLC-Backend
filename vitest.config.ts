@@ -22,6 +22,8 @@ export default defineConfig({
       BING_WEBMASTER_API_KEY: '',
       GSC_CLIENT_EMAIL: '',
       GSC_PRIVATE_KEY: '',
+      GHL_PIT_TOKEN: 'test-pit-token',
+      GHL_LOCATION_ID: 'test-location',
     },
   },
 });

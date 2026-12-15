@@ -24,7 +24,8 @@
     "seed:prod": "node dist/scripts/seed.js",
     "content:sync": "tsx src/scripts/sync-content.ts",
     "seo:collect": "node scripts/seo-live-collect.mjs",
-    "seo:import": "tsx src/scripts/seo-import.ts"
+    "seo:import": "tsx src/scripts/seo-import.ts",
+    "media:migrate-ghl": "tsx src/scripts/migrate-media-to-ghl.ts"
   },
   "dependencies": {
     "bcryptjs": "^3.0.3",

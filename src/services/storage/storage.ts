@@ -5,9 +5,9 @@ import path from 'node:path';
 import { env } from '@/config/env.js';
 
 /**
- * Pluggable file storage. Only the local-disk driver ships today; an S3 / Cloudinary / GoHighLevel driver only has to
- * implement `StorageDriver` and be returned from `createStorage()` for its STORAGE_DRIVER value. Records keep the
- * driver name and its key, so files stored by different drivers can coexist.
+ * Pluggable file storage: local disk (this file) and GoHighLevel media (ghl.ts). Which one new media uploads use is an
+ * admin setting (modules/storage-settings). Records keep the driver name and its key, so files stored by different
+ * drivers coexist and are always deleted through the driver that stored them.
  */
 export interface StoredObject {
   /** Driver-specific id used to delete the object later. */
@@ -16,8 +16,10 @@ export interface StoredObject {
   url: string;
 }
 
+export type StorageDriverName = 'local' | 'ghl';
+
 export interface StorageDriver {
-  readonly name: 'local';
+  readonly name: StorageDriverName;
   /**
    * `dir` (optional) is a sub-directory such as `forms` (lowercase letters, digits, `-`, `_`, nested with `/`). Without
    * it the file is written flat, as media uploads are.
@@ -83,14 +85,8 @@ const localDriver = (): StorageDriver => ({
   },
 });
 
-const createStorage = (): StorageDriver => {
-  switch (env.STORAGE_DRIVER) {
-    case 'local':
-      return localDriver();
-  }
-};
-
-export const storage = createStorage();
+/** Local-disk storage. Form attachments always use it (personal data stays on our server); media follows the setting. */
+export const storage = localDriver();
 
 /**
  * Stored URLs are host-relative so one record works locally and in production; this prefixes PUBLIC_API_URL for

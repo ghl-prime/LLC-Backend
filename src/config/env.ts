@@ -101,6 +101,14 @@ const envSchema = z.object({
 
   // --- Uploads / media
   STORAGE_DRIVER: z.enum(['local']).default('local'),
+  /**
+   * GoHighLevel media storage (Settings > Media storage). Private Integration token with medias.readonly/medias.write
+   * and the sub-account (location) id. Without both, the GHL option cannot be selected and uploads stay local.
+   */
+  GHL_PIT_TOKEN: optionalString,
+  GHL_LOCATION_ID: optionalString,
+  GHL_API_URL: z.string().trim().default('https://services.leadconnectorhq.com'),
+  GHL_API_VERSION: z.string().trim().default('2021-07-28'),
   UPLOAD_DIR: z.string().default('uploads'),
   UPLOAD_MAX_FILE_SIZE_MB: z.coerce.number().positive().default(10),
   UPLOAD_MAX_BATCH: z.coerce.number().int().positive().default(10),

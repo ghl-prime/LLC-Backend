@@ -27,6 +27,7 @@ import { navigationAdminRoutes, navigationPublicRoutes } from '@/modules/navigat
 import { pageSeoAdminRoutes, pageSeoPublicRoutes } from '@/modules/page-seo/page-seo.routes.js';
 import { pageAdminRoutes, pagePublicRoutes } from '@/modules/pages/page.routes.js';
 import { settingsAdminRoutes, settingsPublicRoutes } from '@/modules/settings/settings.routes.js';
+import { storageSettingsAdminRoutes } from '@/modules/storage-settings/storage-settings.routes.js';
 import { statsAdminRoutes } from '@/modules/stats/stats.routes.js';
 import {
   testimonialAdminRoutes,
@@ -63,6 +64,7 @@ const adminApi = Router()
   .use('/form-submissions', admin, formSubmissionAdminRoutes)
   .use('/form-webhooks', admin, formWebhookAdminRoutes)
   .use('/settings', settingsAdminRoutes)
+  .use('/storage-settings', storageSettingsAdminRoutes)
   .use('/users', userAdminRoutes)
   // AI / search visibility tracker: manual entry is editor+, everything else admin+ (enforced inside the router)
   .use('/visibility', editor, visibilityAdminRoutes);

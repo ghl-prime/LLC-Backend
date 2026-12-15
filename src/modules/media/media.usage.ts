@@ -20,13 +20,16 @@ export interface MediaReference {
 }
 
 /**
- * Where a library file is used. Content stores either the host-relative path (`/uploads/<file>`) or the absolute URL,
- * so records are matched on the unique stored filename.
+ * Where a library file is used. Content stores the host-relative path (`/uploads/<file>`), the absolute URL, or the
+ * GoHighLevel URL (which keeps the filename), so records are matched on the unique stored filename.
  */
 export const mediaUsage = async (id: string) => {
   const upload = await Upload.findById(id).lean();
   if (!upload) throw AppError.notFound('File');
-  const needle = new RegExp(String.raw`/uploads/(?:[^\s"'<>]*/)?${escapeRegex(upload.filename)}(?![\w.-])`);
+  // Local files: `/uploads/[dir/]<file>`; GoHighLevel files: `/file/<fileId>/<file>` on files.leadconnectorhq.com.
+  const needle = new RegExp(
+    String.raw`(?:/uploads/(?:[^\s"'<>]*/)?|/file/[\w-]+/)${escapeRegex(upload.filename)}(?![\w.-])`,
+  );
   const refs: MediaReference[] = [];
 
   const [courses, posts, testimonials, gallery, seo, pages, settings] = await Promise.all([
