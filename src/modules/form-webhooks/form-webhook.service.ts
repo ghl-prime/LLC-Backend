@@ -250,6 +250,7 @@ const asConsultation = (source: WebhookSource): WebhookSource => {
       { key: 'fullName', label: 'Full name', value: value('fullName') },
       { key: 'mobile', label: 'Mobile number', value: value('phone') },
       { key: 'email', label: 'Email', value: value('email') },
+      { key: 'nationality', label: 'Nationality', value: '' },
       { key: 'country', label: 'Country', value: '' },
       { key: 'startYear', label: 'Start year', value: '' },
       { key: 'intake', label: 'Intake', value: '' },

@@ -171,10 +171,12 @@ export const sampleValue = (key: string, label: string): string => {
   if (/name/.test(probe)) return 'Jane Doe';
   if (/postcode|zip/.test(probe)) return 'E1 6AN';
   if (/address/.test(probe)) return 'Flat 2, 10 Commercial Road, London, E1 6AN';
-  if (/country|nationality/.test(probe)) return 'United Kingdom';
+  if (/nationality/.test(probe)) return 'British';
+  if (/country/.test(probe)) return 'United Kingdom';
   if (/consent|terms|agree/.test(probe)) return 'Yes';
   if (/year/.test(probe)) return String(new Date().getFullYear());
   if (/url|link|cv/.test(probe)) return 'https://example.com/file.pdf';
+  if (/subject/.test(probe)) return 'Free consultation request';
   if (/message|note|experience/.test(probe)) return 'Hello, I would like more information.';
   return `Sample ${label || key}`;
 };

@@ -6,6 +6,7 @@ import {
   storeAttachment,
 } from '@/core/attachments.js';
 import { AppError } from '@/core/http/app-error.js';
+import { withNationalityCountry } from '@/core/nationalities.js';
 import { type InboxRow, attachmentColumn, createInboxService, triageColumns } from '@/core/inbox-service.js';
 import type { RequestMeta } from '@/core/submissions.js';
 import { formWebhookService } from '@/modules/form-webhooks/form-webhook.service.js';
@@ -36,7 +37,9 @@ const settingFor = (formKey: string, formName: string) =>
 
 /** `file` is the optional multipart `attachment`; it is written only after the body passed validation. */
 const submit = async (input: FormSubmissionInput, meta: RequestMeta, file?: IncomingAttachment) => {
-  const { website, pageUrl, vid, ...fields } = input;
+  const { website, pageUrl, vid, ...rest } = input;
+  // A nationality answer also gets its country as a separate answer (DB, inbox, email and webhooks).
+  const fields = { ...rest, fields: withNationalityCountry(rest.fields) };
   if (website) {
     const spam = await FormSubmission.create({
       ...fields,
