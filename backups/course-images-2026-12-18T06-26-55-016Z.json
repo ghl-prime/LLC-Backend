@@ -1,0 +1,702 @@
+[
+  {
+    "slug": "foundation-courses",
+    "image": null
+  },
+  {
+    "slug": "msc-engineering-management",
+    "image": null
+  },
+  {
+    "slug": "msc-supply-chain-management-and-logistics",
+    "image": null
+  },
+  {
+    "slug": "degrees-with-a-foundation-year",
+    "image": null
+  },
+  {
+    "slug": "ba-hons-fashion",
+    "image": null
+  },
+  {
+    "slug": "ba-hons-fashion-management-marketing",
+    "image": null
+  },
+  {
+    "slug": "ba-hons-computer-games-art",
+    "image": null
+  },
+  {
+    "slug": "ba-hons-computer-games-design",
+    "image": null
+  },
+  {
+    "slug": "beng-hons-electrical-and-electronic-engineering-top-up-1-year-degree",
+    "image": null
+  },
+  {
+    "slug": "ma-design-management",
+    "image": null
+  },
+  {
+    "slug": "bmus-hons-composition-for-film-games-other-media",
+    "image": null
+  },
+  {
+    "slug": "bsc-hons-forensic-and-criminal-investigation",
+    "image": null
+  },
+  {
+    "slug": "bsc-hons-construction-management",
+    "image": null
+  },
+  {
+    "slug": "bsc-hons-construction-management-level-6-top-up",
+    "image": null
+  },
+  {
+    "slug": "bmus-hons-music-production-sound-engineering",
+    "image": null
+  },
+  {
+    "slug": "msc-data-science-and-cyber-security",
+    "image": null
+  },
+  {
+    "slug": "bsc-hons-fintech-and-digital-finance",
+    "image": null
+  },
+  {
+    "slug": "executive-mba-artificial-intelligence",
+    "image": null
+  },
+  {
+    "slug": "msc-fintech-and-trading",
+    "image": null
+  },
+  {
+    "slug": "bsc-hons-cyber-security-with-ai",
+    "image": null
+  },
+  {
+    "slug": "msc-agile-project-management-with-ai",
+    "image": null
+  },
+  {
+    "slug": "msc-cyber-security",
+    "image": null
+  },
+  {
+    "slug": "msc-data-science",
+    "image": null
+  },
+  {
+    "slug": "bsc-hons-psychology-with-counselling",
+    "image": null
+  },
+  {
+    "slug": "bsc-hons-psychology-with-counselling-foundation-year",
+    "image": null
+  },
+  {
+    "slug": "msc-counselling-and-psychotherapy",
+    "image": null
+  },
+  {
+    "slug": "ba-hons-music-business-management",
+    "image": null
+  },
+  {
+    "slug": "bmus-hons-music-performance-production",
+    "image": null
+  },
+  {
+    "slug": "mmus-music-production",
+    "image": null
+  },
+  {
+    "slug": "ba-hons-business-management-tourism",
+    "image": null
+  },
+  {
+    "slug": "ba-hons-business-management-tourism-top-up",
+    "image": null
+  },
+  {
+    "slug": "ba-hons-business-management-tourism-with-foundation-year",
+    "image": null
+  },
+  {
+    "slug": "bsc-hons-business-and-tourism-management",
+    "image": null
+  },
+  {
+    "slug": "ba-hons-criminology-with-cybercrime",
+    "image": null
+  },
+  {
+    "slug": "msc-digital-cybercrime",
+    "image": null
+  },
+  {
+    "slug": "ba-hons-hospitality-management-and-leadership",
+    "image": null
+  },
+  {
+    "slug": "ba-hons-commercial-music",
+    "image": null
+  },
+  {
+    "slug": "bsc-hons-international-hospitality-and-tourism-management",
+    "image": null
+  },
+  {
+    "slug": "ba-hons-business-management-and-computing",
+    "image": null
+  },
+  {
+    "slug": "beng-hons-software-engineering-top-up",
+    "image": null
+  },
+  {
+    "slug": "bsc-hons-computer-science-top-up",
+    "image": null
+  },
+  {
+    "slug": "bsc-hons-computer-science-foundation-year",
+    "image": null
+  },
+  {
+    "slug": "bsc-hons-computing-top-up",
+    "image": null
+  },
+  {
+    "slug": "bsc-hons-computing-with-foundation-year",
+    "image": null
+  },
+  {
+    "slug": "msc-software-engineering",
+    "image": null
+  },
+  {
+    "slug": "bsc-hons-applied-business-psychology-with-foundation-year",
+    "image": null
+  },
+  {
+    "slug": "bsc-hons-human-resource-management-and-psychology",
+    "image": null
+  },
+  {
+    "slug": "bsc-hons-psychology-with-foundation-year",
+    "image": null
+  },
+  {
+    "slug": "msc-business-psychology",
+    "image": null
+  },
+  {
+    "slug": "msc-psychology-conversion",
+    "image": null
+  },
+  {
+    "slug": "mmus-music-performance",
+    "image": null
+  },
+  {
+    "slug": "bsc-hons-business-with-events-management",
+    "image": null
+  },
+  {
+    "slug": "bsc-hons-business-hospitality-and-events-management",
+    "image": null
+  },
+  {
+    "slug": "bsc-hons-international-hospitality-and-tourism-management-with-foundation-year",
+    "image": null
+  },
+  {
+    "slug": "bsc-hons-international-tourism-hospitality-management-top-up",
+    "image": null
+  },
+  {
+    "slug": "bsc-hons-international-tourism-and-hospitality-management",
+    "image": null
+  },
+  {
+    "slug": "msc-international-hospitality-and-tourism-management",
+    "image": null
+  },
+  {
+    "slug": "tourism-and-hospitality-dissertation-only-msc",
+    "image": null
+  },
+  {
+    "slug": "tourism-and-hospitality-msc",
+    "image": null
+  },
+  {
+    "slug": "bsc-hons-health-and-social-care",
+    "image": null
+  },
+  {
+    "slug": "bsc-hons-health-and-social-care-top-up",
+    "image": null
+  },
+  {
+    "slug": "bsc-hons-health-wellbeing-and-social-care",
+    "image": null
+  },
+  {
+    "slug": "bsc-hons-health-wellbeing-and-social-care-level-6-direct-entry",
+    "image": null
+  },
+  {
+    "slug": "health-and-social-care-fdsc",
+    "image": null
+  },
+  {
+    "slug": "hnd-in-health-and-social-care-practice",
+    "image": null
+  },
+  {
+    "slug": "msc-social-care-health-and-wellbeing",
+    "image": null
+  },
+  {
+    "slug": "bsc-hons-mental-health-and-wellbeing",
+    "image": null
+  },
+  {
+    "slug": "bar-practice-course-bpc",
+    "image": null
+  },
+  {
+    "slug": "legal-practice-course-lpc",
+    "image": null
+  },
+  {
+    "slug": "llb-hons-law-accelerated",
+    "image": null
+  },
+  {
+    "slug": "llb-hons-law-senior-status",
+    "image": null
+  },
+  {
+    "slug": "llb-hons-law-with-foundation-year",
+    "image": null
+  },
+  {
+    "slug": "llm-in-professional-legal-practice-sqe1-and-sqe2",
+    "image": null
+  },
+  {
+    "slug": "llm-master-of-laws-general",
+    "image": null
+  },
+  {
+    "slug": "ma-law-conversion",
+    "image": null
+  },
+  {
+    "slug": "bsc-hons-business-and-healthcare-management",
+    "image": null
+  },
+  {
+    "slug": "bsc-hons-public-health",
+    "image": null
+  },
+  {
+    "slug": "bsc-hons-adult-nursing-blended",
+    "image": null
+  },
+  {
+    "slug": "bsc-hons-health-and-care-management",
+    "image": null
+  },
+  {
+    "slug": "bsc-hons-health-and-care-management-top-up",
+    "image": null
+  },
+  {
+    "slug": "bsc-hons-health-and-care-management-with-foundation-year",
+    "image": null
+  },
+  {
+    "slug": "bsc-hons-healthcare-leadership",
+    "image": null
+  },
+  {
+    "slug": "bsc-hons-nursing-practice-top-up",
+    "image": null
+  },
+  {
+    "slug": "postgraduate-certificate-in-international-relations-and-diplomacy",
+    "image": null
+  },
+  {
+    "slug": "level-5-diphe-health-and-care-management",
+    "image": null
+  },
+  {
+    "slug": "level-6-chartered-manager-degree-apprenticeship-bsc-hons-health-and-care-management-cmi",
+    "image": null
+  },
+  {
+    "slug": "master-of-business-administration-mba-health-and-social-care",
+    "image": null
+  },
+  {
+    "slug": "master-of-public-health-mph",
+    "image": null
+  },
+  {
+    "slug": "msc-global-health-management",
+    "image": null
+  },
+  {
+    "slug": "msc-health-and-care-management-top-up",
+    "image": null
+  },
+  {
+    "slug": "msc-public-health-and-community-wellbeing",
+    "image": null
+  },
+  {
+    "slug": "nursing-practice-msc",
+    "image": null
+  },
+  {
+    "slug": "public-health-msc",
+    "image": null
+  },
+  {
+    "slug": "llb-hons-law-with-international-relations",
+    "image": null
+  },
+  {
+    "slug": "llm-banking-and-debt-finance",
+    "image": null
+  },
+  {
+    "slug": "llm-employment-law",
+    "image": null
+  },
+  {
+    "slug": "llm-esg-law-and-regulation",
+    "image": null
+  },
+  {
+    "slug": "llm-healthcare-regulation",
+    "image": null
+  },
+  {
+    "slug": "llm-immigration-law",
+    "image": null
+  },
+  {
+    "slug": "llm-international-human-rights-law",
+    "image": null
+  },
+  {
+    "slug": "llm-international-law",
+    "image": null
+  },
+  {
+    "slug": "llm-media-law-privacy-and-defamation",
+    "image": null
+  },
+  {
+    "slug": "llm-mediation-and-alternative-dispute-resolution",
+    "image": null
+  },
+  {
+    "slug": "llm-medical-law-and-ethics",
+    "image": null
+  },
+  {
+    "slug": "msc-legal-technology",
+    "image": null
+  },
+  {
+    "slug": "pg-diploma-pg-certificate-legal-technology",
+    "image": null
+  },
+  {
+    "slug": "llm-international-business-law",
+    "image": null
+  },
+  {
+    "slug": "ba-hons-criminology-and-psychology-with-foundation-year",
+    "image": null
+  },
+  {
+    "slug": "ba-hons-business-management-and-law",
+    "image": null
+  },
+  {
+    "slug": "ba-hons-criminology",
+    "image": null
+  },
+  {
+    "slug": "ba-hons-criminology-with-foundation-year",
+    "image": null
+  },
+  {
+    "slug": "bsc-hons-business-and-law",
+    "image": null
+  },
+  {
+    "slug": "bsc-hons-criminology-with-law",
+    "image": null
+  },
+  {
+    "slug": "bsc-hons-policing-and-criminal-investigation",
+    "image": null
+  },
+  {
+    "slug": "llb-hons-law-with-business",
+    "image": null
+  },
+  {
+    "slug": "llb-hons-law-with-international-business",
+    "image": null
+  },
+  {
+    "slug": "llb-law-with-criminology",
+    "image": null
+  },
+  {
+    "slug": "llm-company-law",
+    "image": null
+  },
+  {
+    "slug": "llm-corporate-governance",
+    "image": null
+  },
+  {
+    "slug": "llm-international-corporate-governance",
+    "image": null
+  },
+  {
+    "slug": "llm-law-with-international-business",
+    "image": null
+  },
+  {
+    "slug": "ma-serious-and-violent-crime",
+    "image": null
+  },
+  {
+    "slug": "foundation-degree-applied-business-management-fda",
+    "image": null
+  },
+  {
+    "slug": "master-of-business-administration-mba",
+    "image": null
+  },
+  {
+    "slug": "ba-hons-business-and-management",
+    "image": null
+  },
+  {
+    "slug": "ba-hons-business-and-management-level-6-top-up",
+    "image": null
+  },
+  {
+    "slug": "ba-hons-business-management",
+    "image": null
+  },
+  {
+    "slug": "ba-hons-business-management-top-up",
+    "image": null
+  },
+  {
+    "slug": "ba-hons-business-management-with-foundation-year",
+    "image": null
+  },
+  {
+    "slug": "bsc-hons-business-management-top-up",
+    "image": null
+  },
+  {
+    "slug": "business-and-management-fda",
+    "image": null
+  },
+  {
+    "slug": "executive-mba-emba",
+    "image": null
+  },
+  {
+    "slug": "hnd-in-business",
+    "image": null
+  },
+  {
+    "slug": "level-6-chartered-manager-degree-apprenticeship-ba-hons-business-management-cmi",
+    "image": null
+  },
+  {
+    "slug": "mba-top-up",
+    "image": null
+  },
+  {
+    "slug": "mba-dissertation-60-credits-mba",
+    "image": null
+  },
+  {
+    "slug": "mba-top-up-90-credits-mba",
+    "image": null
+  },
+  {
+    "slug": "ba-hons-business-management-and-entrepreneurship",
+    "image": null
+  },
+  {
+    "slug": "bsc-hons-international-business-management",
+    "image": null
+  },
+  {
+    "slug": "msc-international-project-management",
+    "image": null
+  },
+  {
+    "slug": "ba-hons-business-management-marketing",
+    "image": null
+  },
+  {
+    "slug": "ba-hons-business-management-marketing-top-up",
+    "image": null
+  },
+  {
+    "slug": "ba-hons-business-management-marketing-with-foundation-year",
+    "image": null
+  },
+  {
+    "slug": "ba-hons-global-business-business-management-with-foundation-year",
+    "image": null
+  },
+  {
+    "slug": "ba-hons-global-business-and-entrepreneurship-with-foundation-year",
+    "image": null
+  },
+  {
+    "slug": "bsc-hons-business-and-marketing",
+    "image": null
+  },
+  {
+    "slug": "bsc-hons-project-management-with-foundation-year",
+    "image": null
+  },
+  {
+    "slug": "bsc-project-management-with-foundation-year",
+    "image": null
+  },
+  {
+    "slug": "international-business-management-msc",
+    "image": null
+  },
+  {
+    "slug": "level-6-project-manager-degree-apprenticeship-bsc-hons-apm",
+    "image": null
+  },
+  {
+    "slug": "master-of-business-administration-mba-international",
+    "image": null
+  },
+  {
+    "slug": "msc-business-transformation",
+    "image": null
+  },
+  {
+    "slug": "msc-global-business",
+    "image": null
+  },
+  {
+    "slug": "msc-international-marketing",
+    "image": null
+  },
+  {
+    "slug": "msc-project-management",
+    "image": null
+  },
+  {
+    "slug": "bsc-hons-business-and-human-resource-management",
+    "image": null
+  },
+  {
+    "slug": "ba-hons-business-management-hrm-top-up",
+    "image": null
+  },
+  {
+    "slug": "ba-hons-business-management-human-resource-management",
+    "image": null
+  },
+  {
+    "slug": "ba-hons-business-management-human-resource-management-with-foundation-year",
+    "image": null
+  },
+  {
+    "slug": "bsc-hons-business-and-data-analytics",
+    "image": null
+  },
+  {
+    "slug": "bsc-hons-digital-marketing",
+    "image": null
+  },
+  {
+    "slug": "bsc-hons-digital-marketing-with-foundation-year",
+    "image": null
+  },
+  {
+    "slug": "msc-strategic-digital-marketing",
+    "image": null
+  },
+  {
+    "slug": "msc-strategic-human-resource-management",
+    "image": null
+  },
+  {
+    "slug": "bsc-hons-business-and-financial-management",
+    "image": null
+  },
+  {
+    "slug": "ba-hons-accounting-and-financial-management-top-up",
+    "image": null
+  },
+  {
+    "slug": "ba-hons-business-management-accounting-finance",
+    "image": null
+  },
+  {
+    "slug": "ba-hons-business-management-accounting-finance-top-up",
+    "image": null
+  },
+  {
+    "slug": "bsc-hons-accounting-financial-management",
+    "image": null
+  },
+  {
+    "slug": "bsc-hons-accounting-and-finance-with-foundation-year",
+    "image": null
+  },
+  {
+    "slug": "bsc-hons-accounting-and-financial-systems",
+    "image": null
+  },
+  {
+    "slug": "executive-mba-finance",
+    "image": null
+  },
+  {
+    "slug": "msc-accounting-and-finance",
+    "image": null
+  },
+  {
+    "slug": "msc-accounting-and-finance-top-up",
+    "image": null
+  },
+  {
+    "slug": "msc-accounting-and-financial-management",
+    "image": null
+  }
+]
