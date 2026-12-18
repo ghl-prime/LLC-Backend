@@ -1,0 +1,226 @@
+[
+  {
+    "kind": "category",
+    "slug": "business-and-management",
+    "field": "image.src",
+    "old": "https://files.leadconnectorhq.com/file/6b20c08a96391cdf19e2e48f/students-outdoors.webp"
+  },
+  {
+    "kind": "category",
+    "slug": "health-and-social-care",
+    "field": "image.src",
+    "old": "https://files.leadconnectorhq.com/file/6b20c083a157ae6c9d8b515f/courses-foundation-degree-health-and-care-management-fdsc.webp"
+  },
+  {
+    "kind": "page",
+    "slug": "about-us",
+    "field": "sections.aboutHero.image.src",
+    "old": "https://files.leadconnectorhq.com/file/6b20c0da96391cdf19e2f17c/about-hero-campus-steps.webp"
+  },
+  {
+    "kind": "page",
+    "slug": "about-us",
+    "field": "sections.aboutHero.image.alt",
+    "old": "Student with books sitting on sunny university campus steps"
+  },
+  {
+    "kind": "page",
+    "slug": "about-us",
+    "field": "sections.aboutOverview.paragraphs.firstBefore",
+    "old": "Founded in 2017, the "
+  },
+  {
+    "kind": "page",
+    "slug": "about-us",
+    "field": "sections.aboutOverview.paragraphs.firstAfter",
+    "old": " serves as an educational representative for several prestigious colleges and universities, facilitating student recruitment across the globe. Our role involves guiding potential students in making well-informed decisions about their choice of study and assisting them in navigating the formalities associated with applying for admission to their preferred institutions."
+  },
+  {
+    "kind": "page",
+    "slug": "about-us",
+    "field": "sections.aboutOverview.paragraphs.second",
+    "old": "We are dedicated to offering independent and honest advice to prospective students regarding colleges, universities, and their respective programmes."
+  },
+  {
+    "kind": "page",
+    "slug": "about-us",
+    "field": "sections.studentPortfolio.image.src",
+    "old": "https://files.leadconnectorhq.com/file/6b20c0e996391cdf19e2f4fc/about-student-portfolio.webp"
+  },
+  {
+    "kind": "page",
+    "slug": "about-us",
+    "field": "sections.studentPortfolio.image.alt",
+    "old": "Diverse group of UK-bound university students"
+  },
+  {
+    "kind": "page",
+    "slug": "blog",
+    "field": "sections.blogHero.image.src",
+    "old": "https://files.leadconnectorhq.com/file/6b20c157fd32cd4cdbb3916a/blog-hero.webp"
+  },
+  {
+    "kind": "page",
+    "slug": "blog",
+    "field": "sections.blogHero.image.alt",
+    "old": "University students exploring London"
+  },
+  {
+    "kind": "page",
+    "slug": "course-detail",
+    "field": "sections.courseDetailPage.hero.image.src",
+    "old": "https://files.leadconnectorhq.com/file/6b20c0f096391cdf19e2f64b/courses-course-hero.webp"
+  },
+  {
+    "kind": "page",
+    "slug": "course-detail",
+    "field": "sections.courseDetailPage.hero.image.alt",
+    "old": "Students in a meeting room"
+  },
+  {
+    "kind": "page",
+    "slug": "home",
+    "field": "sections.heroBanner.slides",
+    "old": [
+      {
+        "src": "https://files.leadconnectorhq.com/file/6b20c0d1924ea573a0df6cc7/hero-hero-campus.webp",
+        "alt": "",
+        "position": "object-[60%_45%]"
+      },
+      {
+        "src": "https://files.leadconnectorhq.com/file/6b20c0d296391cdf19e2efa5/hero-hero-lecture.webp",
+        "alt": "",
+        "position": "object-[70%_30%]"
+      },
+      {
+        "src": "https://files.leadconnectorhq.com/file/6b20c0d3924ea573a0df6d39/hero-hero-students.webp",
+        "alt": "",
+        "position": "object-[50%_30%]"
+      },
+      {
+        "src": "https://files.leadconnectorhq.com/file/6b20c0d596391cdf19e2f00d/hero-hero-library.webp",
+        "alt": "",
+        "position": "object-[70%_50%]"
+      },
+      {
+        "src": "https://files.leadconnectorhq.com/file/6b20c0d696391cdf19e2f08b/hero-hero-medical.webp",
+        "alt": "",
+        "position": "object-[50%_35%]"
+      }
+    ]
+  },
+  {
+    "kind": "page",
+    "slug": "international-foundation-year",
+    "field": "sections.ifyHero.title",
+    "old": "International Foundation Year"
+  },
+  {
+    "kind": "page",
+    "slug": "international-foundation-year",
+    "field": "sections.ifyHero.text",
+    "old": "Accelerate your journey to an undergraduate degree at universities worldwide!"
+  },
+  {
+    "kind": "page",
+    "slug": "international-foundation-year",
+    "field": "sections.ifyStudyLocation.image.src",
+    "old": "https://files.leadconnectorhq.com/file/6b20c14008b5b4cd198ba0eb/international-foundation-year-where-can-you-study.webp"
+  },
+  {
+    "kind": "page",
+    "slug": "international-foundation-year",
+    "field": "sections.ifyStudyLocation.image.alt",
+    "old": "Graduate in a gown holding a diploma in front of a university building"
+  },
+  {
+    "kind": "page",
+    "slug": "medical-foundation",
+    "field": "sections.medicalHero.image.src",
+    "old": "https://files.leadconnectorhq.com/file/6b20c0f9fd32cd4cdbb38090/medical-foundation-hero.webp"
+  },
+  {
+    "kind": "page",
+    "slug": "medical-foundation",
+    "field": "sections.medicalHero.image.alt",
+    "old": "Medical foundation students"
+  },
+  {
+    "kind": "page",
+    "slug": "medical-foundation",
+    "field": "sections.medicalReadyCta.image.src",
+    "old": "https://files.leadconnectorhq.com/file/6b20c0faa157ae6c9d8b6302/medical-foundation-doctors.webp"
+  },
+  {
+    "kind": "page",
+    "slug": "medical-foundation",
+    "field": "sections.programmeAudience.image.src",
+    "old": "https://files.leadconnectorhq.com/file/6b20c113fd32cd4cdbb38526/medical-foundation-medical-team-hq.webp"
+  },
+  {
+    "kind": "page",
+    "slug": "medical-foundation",
+    "field": "sections.programmeAudience.image.alt",
+    "old": "Team of smiling doctors and medical staff in white coats and scrubs"
+  },
+  {
+    "kind": "page",
+    "slug": "services",
+    "field": "sections.contactStrip.backdrop.src",
+    "old": "https://files.leadconnectorhq.com/file/6b20c0c6fd32cd4cdbb3781a/shared-students-corridor.webp"
+  },
+  {
+    "kind": "page",
+    "slug": "services",
+    "field": "sections.contactStrip.backdrop.alt",
+    "old": "University students talking in a corridor"
+  },
+  {
+    "kind": "page",
+    "slug": "services",
+    "field": "sections.servicesHero.title",
+    "old": "Our Services"
+  },
+  {
+    "kind": "page",
+    "slug": "services",
+    "field": "sections.servicesIntro.image.src",
+    "old": "https://files.leadconnectorhq.com/file/6b20c153a157ae6c9d8b7377/services-partnerships-study.webp"
+  },
+  {
+    "kind": "page",
+    "slug": "services",
+    "field": "sections.servicesIntro.image.alt",
+    "old": "Advisor smiling with two students working on a laptop in a modern study space"
+  },
+  {
+    "kind": "page",
+    "slug": "services",
+    "field": "sections.servicesIntro.text",
+    "old": "We connect students with top UK universities and trusted partner institutions for successful placements."
+  },
+  {
+    "kind": "page",
+    "slug": "about-us",
+    "field": "sections.aboutOverview.matrix.0.description",
+    "old": "Connecting students with leading universities and colleges across the United Kingdom."
+  },
+  {
+    "kind": "page",
+    "slug": "about-us",
+    "field": "sections.aboutOverview.matrix.1.description",
+    "old": "Helping students make informed decisions about their study options and university choices in the UK."
+  },
+  {
+    "kind": "page",
+    "slug": "about-us",
+    "field": "sections.aboutOverview.matrix.2.description",
+    "old": "Assisting students in navigating the admission formalities smoothly."
+  },
+  {
+    "kind": "page",
+    "slug": "about-us",
+    "field": "sections.aboutOverview.matrix.3.description",
+    "old": "Providing transparent, unbiased guidance on UK universities, entry requirements, and available programmes."
+  }
+]
