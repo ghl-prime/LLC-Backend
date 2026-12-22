@@ -232,12 +232,21 @@ export const contactSource = (doc: ContactDoc): WebhookSource => ({
   meta: meta(doc, CONTACT_FORM_KEY, 'Contact form'),
 });
 
-export const careerSource = (doc: ContactDoc): WebhookSource => ({
-  formKey: CAREER_FORM_KEY,
-  formName: 'Career enquiries',
-  fields: fromRecord(CAREER_FIELDS, doc),
-  meta: meta(doc, CAREER_FORM_KEY, 'Career enquiries'),
-});
+/**
+ * The CV always travels as `cvUrl`: the uploaded file's link (GHL or VPS, wherever it was stored), else the link the
+ * applicant typed. It is also marked `always`, so it is sent even when the webhook's mapping leaves it out.
+ */
+export const careerSource = (doc: ContactDoc): WebhookSource => {
+  const uploaded = doc.attachment?.url ? attachmentLink(doc.attachment as { url: string }) : '';
+  const fields = fromRecord(CAREER_FIELDS, doc).map((f) => (f.key === 'cvUrl' && uploaded ? { ...f, value: uploaded } : f));
+  return {
+    formKey: CAREER_FORM_KEY,
+    formName: 'Career enquiries',
+    fields,
+    meta: meta(doc, CAREER_FORM_KEY, 'Career enquiries'),
+    always: ['cvUrl'],
+  };
+};
 
 export const genericSource = (
   doc: CommonDoc & {

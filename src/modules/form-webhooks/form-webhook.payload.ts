@@ -33,6 +33,8 @@ export interface WebhookSource {
   formName: string;
   fields: SourceField[];
   meta: Record<MetaKey, string>;
+  /** Field keys sent on every delivery, even when the webhook's config leaves them out (e.g. the career CV link). */
+  always?: string[];
 }
 
 export interface FieldMapping {
@@ -127,6 +129,20 @@ export const setPath = (target: Payload, path: string, value: PayloadValue): voi
 const isEmpty = (value: PayloadValue) => value === null || value === '';
 
 export const buildPayload = (config: PayloadConfig, source: WebhookSource): Payload => {
+  const body = buildConfigured(config, source);
+  for (const key of source.always ?? []) {
+    const field = source.fields.find((f) => f.key === key);
+    if (!field) continue;
+    const mapped =
+      config.mode === 'all'
+        ? true
+        : (config.mappings ?? []).some((m) => m.enabled !== false && m.target.trim() && m.source === `field:${key}`);
+    if (!mapped && !(key in body)) body[key] = field.value;
+  }
+  return body;
+};
+
+const buildConfigured = (config: PayloadConfig, source: WebhookSource): Payload => {
   const body: Payload = {};
   if (config.mode === 'all') {
     for (const field of source.fields) {
