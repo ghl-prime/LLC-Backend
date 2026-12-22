@@ -44,7 +44,7 @@ const CAREER_FIELDS: CatalogField[] = [
   { key: 'position', label: 'Position' },
   { key: 'experience', label: 'Experience' },
   { key: 'message', label: 'Message' },
-  { key: 'cvUrl', label: 'CV link' },
+  { key: 'cvUrl', label: 'CV (link or uploaded file)' },
   { key: 'agreedToTerms', label: 'Agreed to terms' },
 ];
 
@@ -232,12 +232,20 @@ export const contactSource = (doc: ContactDoc): WebhookSource => ({
   meta: meta(doc, CONTACT_FORM_KEY, 'Contact form'),
 });
 
-export const careerSource = (doc: ContactDoc): WebhookSource => ({
-  formKey: CAREER_FORM_KEY,
-  formName: 'Career enquiries',
-  fields: fromRecord(CAREER_FIELDS, doc),
-  meta: meta(doc, CAREER_FORM_KEY, 'Career enquiries'),
-});
+/**
+ * The visitor either shares a CV link (`cvUrl`) or uploads a file (`attachment`). Webhooks get the CV in `cvUrl` either
+ * way: an uploaded file is sent as its absolute download link, so a CRM mapped on the CV field always receives it.
+ */
+export const careerSource = (doc: ContactDoc): WebhookSource => {
+  const uploaded = doc.attachment?.url ? attachmentLink(doc.attachment as { url: string }) : '';
+  const cvUrl = typeof doc.cvUrl === 'string' && doc.cvUrl.trim() ? doc.cvUrl : uploaded;
+  return {
+    formKey: CAREER_FORM_KEY,
+    formName: 'Career enquiries',
+    fields: fromRecord(CAREER_FIELDS, { ...doc, cvUrl }),
+    meta: meta(doc, CAREER_FORM_KEY, 'Career enquiries'),
+  };
+};
 
 export const genericSource = (
   doc: CommonDoc & {
