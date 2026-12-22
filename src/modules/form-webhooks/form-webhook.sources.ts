@@ -233,17 +233,18 @@ export const contactSource = (doc: ContactDoc): WebhookSource => ({
 });
 
 /**
- * The visitor either shares a CV link (`cvUrl`) or uploads a file (`attachment`). Webhooks get the CV in `cvUrl` either
- * way: an uploaded file is sent as its absolute download link, so a CRM mapped on the CV field always receives it.
+ * The CV always travels as `cvUrl`: the uploaded file's link (GHL or VPS, wherever it was stored), else the link the
+ * applicant typed. It is also marked `always`, so it is sent even when the webhook's mapping leaves it out.
  */
 export const careerSource = (doc: ContactDoc): WebhookSource => {
   const uploaded = doc.attachment?.url ? attachmentLink(doc.attachment as { url: string }) : '';
-  const cvUrl = typeof doc.cvUrl === 'string' && doc.cvUrl.trim() ? doc.cvUrl : uploaded;
+  const fields = fromRecord(CAREER_FIELDS, doc).map((f) => (f.key === 'cvUrl' && uploaded ? { ...f, value: uploaded } : f));
   return {
     formKey: CAREER_FORM_KEY,
     formName: 'Career enquiries',
-    fields: fromRecord(CAREER_FIELDS, { ...doc, cvUrl }),
+    fields,
     meta: meta(doc, CAREER_FORM_KEY, 'Career enquiries'),
+    always: ['cvUrl'],
   };
 };
 

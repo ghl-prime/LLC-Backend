@@ -2,12 +2,15 @@ import { Schema } from 'mongoose';
 
 import { logger } from '@/core/logger.js';
 import { formAttachmentExtension } from '@/core/middleware/upload.js';
-import { generatedFilename, publicUrl, storage } from '@/services/storage/storage.js';
+import { storageSettingsService } from '@/modules/storage-settings/storage-settings.service.js';
+import { type StorageDriverName, generatedFilename, publicUrl, storage } from '@/services/storage/storage.js';
 
 /**
  * The optional file a visitor attaches to a public form (see `formAttachmentUpload`). Stored as uploaded (no image
- * processing, it may be a PDF or a scan) under UPLOAD_DIR/forms with a generated, unguessable name, as in the source
- * backend. The record keeps a host-relative URL; responses expand it with `publicUrl()`.
+ * processing, it may be a PDF or a scan) with a generated, unguessable name, through the driver picked in the admin
+ * Storage setting (same as media uploads): GoHighLevel (folder `forms`, absolute URL) or local disk (UPLOAD_DIR/forms,
+ * host-relative URL that responses expand with `publicUrl()`). If GoHighLevel fails the file is kept locally, so a
+ * visitor's submission is never lost.
  */
 export const ATTACHMENT_DIR = 'forms';
 
@@ -18,8 +21,10 @@ export interface Attachment {
   name: string;
   size: number;
   mimetype: string;
-  /** Storage key (`forms/<name>`), used to delete the file. */
+  /** Storage key (`forms/<name>` locally, the GHL file id), used to delete the file. */
   key: string;
+  /** Driver that stored the file; records without it are local. */
+  driver?: StorageDriverName;
 }
 
 /** Optional sub-document on submission models; records without it stay valid. */
@@ -31,6 +36,7 @@ export const attachmentField = {
       size: { type: Number, default: 0 },
       mimetype: { type: String, default: '' },
       key: { type: String, default: '' },
+      driver: { type: String, enum: ['local', 'ghl'], default: 'local' },
     },
     { _id: false },
   ),
@@ -53,18 +59,29 @@ const displayName = (originalname: string): string =>
 
 /** Writes the file (call only once the rest of the submission has been validated). */
 export const storeAttachment = async (file: IncomingAttachment): Promise<Attachment> => {
-  const stored = await storage.put({
+  const input = {
     buffer: file.buffer,
     filename: generatedFilename(formAttachmentExtension(file.originalname) ?? ''),
     mimetype: file.mimetype,
     dir: ATTACHMENT_DIR,
-  });
+  };
+  let driver = await storageSettingsService.activeDriver(ATTACHMENT_DIR);
+  let stored;
+  try {
+    stored = await driver.put(input);
+  } catch (error) {
+    if (driver.name === 'local') throw error;
+    logger.warn({ err: error }, 'Could not store form attachment in GoHighLevel; storing locally');
+    driver = storage;
+    stored = await driver.put(input);
+  }
   return {
     url: stored.url,
     name: displayName(file.originalname),
     size: file.size,
     mimetype: file.mimetype,
     key: stored.key,
+    driver: driver.name,
   };
 };
 
@@ -73,7 +90,7 @@ export const removeAttachment = async (attachment: Partial<Attachment> | null | 
   const key = attachment?.key;
   if (!key) return;
   try {
-    await storage.remove(key);
+    await storageSettingsService.driverFor(attachment.driver).remove(key);
   } catch (error) {
     logger.warn({ err: error, key }, 'Could not delete form attachment');
   }
