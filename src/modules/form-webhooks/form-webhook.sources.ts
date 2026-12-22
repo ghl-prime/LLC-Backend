@@ -44,7 +44,7 @@ const CAREER_FIELDS: CatalogField[] = [
   { key: 'position', label: 'Position' },
   { key: 'experience', label: 'Experience' },
   { key: 'message', label: 'Message' },
-  { key: 'cvUrl', label: 'CV link' },
+  { key: 'cvUrl', label: 'CV (link or uploaded file)' },
   { key: 'agreedToTerms', label: 'Agreed to terms' },
 ];
 
