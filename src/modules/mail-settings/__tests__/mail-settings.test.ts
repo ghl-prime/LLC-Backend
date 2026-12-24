@@ -1,8 +1,8 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 
 const { createTransport, sendMail, verify } = vi.hoisted(() => {
-  const sendMail = vi.fn(async () => ({}));
-  const verify = vi.fn(async () => true);
+  const sendMail = vi.fn(() => Promise.resolve({}));
+  const verify = vi.fn(() => Promise.resolve(true));
   return { sendMail, verify, createTransport: vi.fn(() => ({ sendMail, verify })) };
 });
 vi.mock('nodemailer', () => ({ default: { createTransport } }));
@@ -18,10 +18,10 @@ let saved: Record<string, unknown> | null = null;
 beforeEach(() => {
   saved = null;
   mailSettingsService.invalidate();
-  vi.spyOn(MailSetting, 'findOne').mockImplementation(() => ({ lean: async () => saved }) as never);
-  vi.spyOn(MailSetting, 'updateOne').mockImplementation((async (_filter: unknown, update: { $set: Record<string, unknown> }) => {
+  vi.spyOn(MailSetting, 'findOne').mockImplementation(() => ({ lean: () => Promise.resolve(saved) }) as never);
+  vi.spyOn(MailSetting, 'updateOne').mockImplementation(((_filter: unknown, update: { $set: Record<string, unknown> }) => {
     saved = { ...(saved ?? {}), ...update.$set };
-    return { acknowledged: true };
+    return Promise.resolve({ acknowledged: true });
   }) as never);
 });
 
@@ -64,16 +64,10 @@ describe('mailSettingsService', () => {
   });
 
   it('rejects SMTP without host, username or password, naming the fields', async () => {
-    await expect(
-      mailSettingsService.update({ ...smtp, host: '', user: '', pass: '' }, userId),
-    ).rejects.toMatchObject({
-      statusCode: 400,
-      details: [
-        { path: 'host', message: expect.any(String) },
-        { path: 'user', message: expect.any(String) },
-        { path: 'pass', message: expect.any(String) },
-      ],
-    });
+    const error: unknown = await mailSettingsService.update({ ...smtp, host: '', user: '', pass: '' }, userId).catch((e: unknown) => e);
+    expect(error).toMatchObject({ statusCode: 400 });
+    const details = (error as { details: { path: string }[] }).details;
+    expect(details.map((d) => d.path)).toEqual(['host', 'user', 'pass']);
   });
 });
 

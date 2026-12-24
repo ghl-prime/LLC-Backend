@@ -38,7 +38,9 @@ const getBox = (): SecretBox =>
       settingsKey: env.SETTINGS_ENCRYPTION_KEY,
       jwtSecret: env.JWT_ACCESS_SECRET,
       production: isProduction,
-      warn: (message) => logger.warn(message),
+      warn: (message) => {
+        logger.warn(message);
+      },
     }),
   ));
 
@@ -54,7 +56,7 @@ const decrypt = (payload: string | null | undefined, aad: string): string => {
 };
 
 const toConfig = (doc: Awaited<ReturnType<typeof findDoc>>): MailConfig => ({
-  provider: (doc?.provider as MailProviderName | undefined) ?? 'none',
+  provider: doc?.provider ?? 'none',
   host: doc?.host ?? '',
   port: doc?.port ?? 587,
   secure: doc?.secure ?? false,
