@@ -26,4 +26,9 @@ const mailSettingSchema = new Schema(
 );
 
 export type MailSettingRecord = InferSchemaType<typeof mailSettingSchema>;
-export const MailSetting = model('MailSetting', mailSettingSchema);
+/**
+ * Stored as the `key: 'mail'` document of the existing `sitesettings` collection (next to `key: 'site'`), not a
+ * collection of its own: the shared Atlas cluster is at its 500-collection limit, so a new collection cannot be
+ * created. Every query on that collection filters by `key`, so the two documents never mix.
+ */
+export const MailSetting = model('MailSetting', mailSettingSchema, 'sitesettings');
