@@ -85,7 +85,9 @@ describe('mailer with dashboard settings', () => {
   it('checks the certificate when "automatic" is chosen', async () => {
     await mailSettingsService.update({ ...smtp, allowSelfSigned: false }, userId);
     await send({ to: 'a@example.com', subject: 'Hi', text: 'Hello' });
-    expect(createTransport).toHaveBeenCalledWith(expect.not.objectContaining({ tls: expect.anything() }));
+    const options = (createTransport.mock.calls.at(-1) as unknown as [Record<string, unknown>])[0];
+    expect(options).toMatchObject({ host: 'mail.example.com' });
+    expect(options).not.toHaveProperty('tls');
   });
 
   it('falls back to the environment, which is off in tests, while the provider is "none"', async () => {
