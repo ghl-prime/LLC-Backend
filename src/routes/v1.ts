@@ -22,6 +22,7 @@ import {
 import { formWebhookAdminRoutes } from '@/modules/form-webhooks/form-webhook.routes.js';
 import { galleryAdminRoutes, galleryPublicRoutes } from '@/modules/gallery/gallery.routes.js';
 import { healthRoutes } from '@/modules/health/health.routes.js';
+import { mailSettingsAdminRoutes } from '@/modules/mail-settings/mail-settings.routes.js';
 import { mediaAdminRoutes } from '@/modules/media/media.routes.js';
 import { navigationAdminRoutes, navigationPublicRoutes } from '@/modules/navigation/navigation.routes.js';
 import { pageSeoAdminRoutes, pageSeoPublicRoutes } from '@/modules/page-seo/page-seo.routes.js';
@@ -65,6 +66,7 @@ const adminApi = Router()
   .use('/form-webhooks', admin, formWebhookAdminRoutes)
   .use('/settings', settingsAdminRoutes)
   .use('/storage-settings', storageSettingsAdminRoutes)
+  .use('/mail-settings', mailSettingsAdminRoutes)
   .use('/users', userAdminRoutes)
   // AI / search visibility tracker: manual entry is editor+, everything else admin+ (enforced inside the router)
   .use('/visibility', editor, visibilityAdminRoutes);

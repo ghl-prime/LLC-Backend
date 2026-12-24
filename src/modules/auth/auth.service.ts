@@ -57,7 +57,7 @@ const resetLinkBase = () => env.ADMIN_URL ?? env.FRONTEND_URL ?? 'http://localho
 
 /** Same reply whether or not the account exists. */
 const forgotPassword = async (emailAddress: string) => {
-  if (!isMailConfigured()) {
+  if (!(await isMailConfigured())) {
     throw new AppError(
       503,
       'Password reset emails are not set up. Ask an administrator to reset your password.',
