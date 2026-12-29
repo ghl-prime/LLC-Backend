@@ -22,6 +22,7 @@ import {
 import { formWebhookAdminRoutes } from '@/modules/form-webhooks/form-webhook.routes.js';
 import { galleryAdminRoutes, galleryPublicRoutes } from '@/modules/gallery/gallery.routes.js';
 import { healthRoutes } from '@/modules/health/health.routes.js';
+import { intakeAdminRoutes, intakePublicRoutes } from '@/modules/intakes/intake.routes.js';
 import { mailSettingsAdminRoutes } from '@/modules/mail-settings/mail-settings.routes.js';
 import { mediaAdminRoutes } from '@/modules/media/media.routes.js';
 import { navigationAdminRoutes, navigationPublicRoutes } from '@/modules/navigation/navigation.routes.js';
@@ -58,6 +59,7 @@ const adminApi = Router()
   .use('/navigation', editor, navigationAdminRoutes)
   .use('/testimonials', editor, testimonialAdminRoutes)
   .use('/gallery', editor, galleryAdminRoutes)
+  .use('/intakes', editor, intakeAdminRoutes)
   .use('/media', editor, mediaAdminRoutes)
   // Personal data, settings, accounts (admin+)
   .use('/contacts', admin, contactAdminRoutes)
@@ -84,6 +86,7 @@ export const apiV1 = Router()
   .use('/blog', blogPublicRoutes)
   .use('/testimonials', testimonialPublicRoutes)
   .use('/gallery', galleryPublicRoutes)
+  .use('/intakes', intakePublicRoutes)
   .use('/contact', contactPublicRoutes)
   .use('/career-enquiries', careerEnquiryPublicRoutes)
   .use('/forms', formSubmissionPublicRoutes)
