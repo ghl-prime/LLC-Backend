@@ -15,6 +15,7 @@ import {
   courseCategoryPublicRoutes,
 } from '@/modules/course-categories/course-category.routes.js';
 import { courseAdminRoutes, coursePublicRoutes } from '@/modules/courses/course.routes.js';
+import { customCodeAdminRoutes, customCodePublicRoutes } from '@/modules/custom-code/custom-code.routes.js';
 import {
   formSubmissionAdminRoutes,
   formSubmissionPublicRoutes,
@@ -67,6 +68,7 @@ const adminApi = Router()
   .use('/settings', settingsAdminRoutes)
   .use('/storage-settings', storageSettingsAdminRoutes)
   .use('/mail-settings', mailSettingsAdminRoutes)
+  .use('/custom-code', customCodeAdminRoutes)
   .use('/users', userAdminRoutes)
   // AI / search visibility tracker: manual entry is editor+, everything else admin+ (enforced inside the router)
   .use('/visibility', editor, visibilityAdminRoutes);
@@ -76,6 +78,7 @@ export const apiV1 = Router()
   .use('/auth', authRoutes)
   // Public website API
   .use('/settings', settingsPublicRoutes)
+  .use('/custom-code', customCodePublicRoutes)
   .use('/navigation', navigationPublicRoutes)
   .use('/pages', pagePublicRoutes)
   .use('/seo', pageSeoPublicRoutes)
